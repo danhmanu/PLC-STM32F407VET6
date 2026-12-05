@@ -61,17 +61,40 @@ def sync(path, paths, node_net):
             nf.SetFPID(pcbnew.LIB_ID(lib, name))
             nf.SetReference(r)
             nf.SetValue(fp.GetValue())
-            nf.SetPosition(fp.GetPosition())
-            if fp.IsFlipped():
-                nf.Flip(nf.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
-            nf.SetOrientation(fp.GetOrientation())
             nf.Reference().SetTextSize(fp.Reference().GetTextSize())
             nf.Reference().SetTextThickness(fp.Reference().GetTextThickness())
+            pos, orient, flipped = fp.GetPosition(), fp.GetOrientation(), fp.IsFlipped()
             b.RemoveNative(fp)
-            b.Add(nf)
+            b.Add(nf)                      # Flip() can footprint da thuoc board (khong thi crash)
+            if flipped:
+                nf.Flip(nf.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
+            nf.SetOrientation(orient)
+            nf.SetPosition(pos)
             swapped.append((r, have, want))
     if swapped:
         print("  doi footprint:", swapped)
+    # them footprint moi co trong so do (dat tam ngoai board, ben trai, de script dat linh kien sap xep lai)
+    have_refs = {fp.GetReference() for fp in b.GetFootprints()}
+    added = []
+    for r, want in sorted(paths["#values"].items()):
+        if not r.startswith("#fp:") or r[4:] in have_refs or not want:
+            continue
+        r = r[4:]
+        lib, name = want.split(":", 1)
+        libdir = os.path.join(FPDIR, lib + ".pretty")
+        if lib == "PLC":
+            libdir = os.path.join(HERE, "..", "kicad", "PLC.pretty")
+        nf = pcbnew.FootprintLoad(libdir, name)
+        nf.SetFPID(pcbnew.LIB_ID(lib, name))
+        nf.SetReference(r)
+        nf.SetValue(paths["#values"][r])
+        nf.SetPosition(pcbnew.VECTOR2I(pcbnew.FromMM(20.0), pcbnew.FromMM(50.0 + 4.0 * len(added))))
+        nf.Reference().SetTextSize(pcbnew.VECTOR2I(pcbnew.FromMM(0.8), pcbnew.FromMM(0.8)))
+        nf.Reference().SetTextThickness(pcbnew.FromMM(0.13))
+        b.Add(nf)
+        added.append(r)
+    if added:
+        print("  them footprint:", added)
     # anh xa net cu -> net moi theo pad
     votes = defaultdict(Counter)
     for fp in b.GetFootprints():

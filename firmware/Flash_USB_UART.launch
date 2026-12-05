@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.ui.externaltools.ProgramLaunchConfigurationType">
+    <booleanAttribute key="org.eclipse.debug.ui.ATTR_LAUNCH_IN_BACKGROUND" value="false"/>
+    <stringAttribute key="org.eclipse.ui.externaltools.ATTR_LOCATION" value="C:\ST\STM32CubeIDE_2.2.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.win32_2.2.500.202603051304\tools\bin\STM32_Programmer_CLI.exe"/>
+    <stringAttribute key="org.eclipse.ui.externaltools.ATTR_TOOL_ARGUMENTS" value="-c port=${string_prompt:Cong COM cua CH340 (giu BOOT, bam RESET truoc khi nap):COM5} br=115200 -w &quot;${project_loc:PLC_OR_Firmware}\${string_prompt:Cau hinh (Release/Debug):Release}\PLC_OR_Firmware.bin&quot; 0x08000000 -v -s 0x08000000"/>
+    <stringAttribute key="org.eclipse.ui.externaltools.ATTR_WORKING_DIRECTORY" value="${project_loc:PLC_OR_Firmware}"/>
+    <booleanAttribute key="org.eclipse.ui.externaltools.ATTR_BUILD_SCOPE" value="false"/>
+    <stringAttribute key="org.eclipse.ui.externaltools.ATTR_RUN_BUILD_KINDS" value="full,incremental,"/>
+</launchConfiguration>

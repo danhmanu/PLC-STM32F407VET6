@@ -1,0 +1,60 @@
+﻿STT,Nhóm,Tên gọi,Linh kiện / thông số,Mã đặt mua,Chức năng trên mạch,SL/bo,SL cần (1 bo),SL đặt (có dự phòng),Vị trí trên bo,Ghi chú
+1,IC,IC ổn áp tuyến tính (LDO),LDO 3.3V 1A,AMS1117-3.3 (SOT-223),"Hạ 5V → 3.3V cấp cho MCU, module Ethernet, CH340",1,1,1,U102,
+2,IC,IC chuyển USB sang UART,USB-UART (thạch anh trong),CH340C (SOIC-16),"Cho máy tính nói chuyện với MCU qua cổng COM ảo: nạp code, debug, cấu hình",1,1,1,U302,Đúng bản C (không cần thạch anh ngoài)
+3,IC,IC nguồn xung (buck),"Buck 5V 3A, vào tới 60V",LM2596HVS-5.0 (TO-263-5),"Hạ áp 24V → 5V hiệu suất cao, chịu được xung tới 60V",1,1,1,U101,BẮT BUỘC bản HVS (60V); LM2596S thường chỉ 40V sẽ hỏng
+4,IC,Opto (bộ ghép quang),Opto cách ly ngõ ra,PC817C SMD 4 chân gull-wing (PC817X3NIP / tương đương),Cách ly điện giữa MCU (3.3V) và phía ngõ ra 24V; MCU bật LED trong opto → opto mở MOSFET,16,16,21,U501-U516,"Thân DIP-4 chân bẻ dán, khoảng chân 9.53mm"
+5,IC,IC điện áp chuẩn,Điện áp chuẩn 3.0V 0.2% cho ADC,REF3030AIDBZR (SOT-23),"Tạo điện áp chuẩn 3.000V chính xác cho ADC (VREF+), đo analog không phụ thuộc nguồn 3.3V",1,1,1,U201,
+6,IC,Vi điều khiển (MCU),Vi điều khiển STM32F407VET6,STM32F407VET6 (LQFP-100),"Bộ não PLC: chạy chương trình, đọc 10 kênh ADC, điều khiển 16 ngõ ra, giao tiếp Ethernet (SPI) và USB-UART",1,1,1,U200,"Mua nguồn uy tín, tránh hàng remark"
+7,IC,IC chống tĩnh điện (TVS array),Chống tĩnh điện USB,USBLC6-2SC6 (SOT-23-6),Bảo vệ đường D+/D− và VBUS của cổng USB khỏi phóng tĩnh điện,1,1,1,U301,
+8,Module,Module Ethernet,Module Ethernet W5500 Lite (có RJ45),W5500 Lite (USR-ES1 / tương đương),"Mạng LAN: Modbus TCP. Module có sẵn chip W5500, thạch anh, biến áp và RJ45",1,1,1,J401,
+9,Bán dẫn,Transistor NPN,Transistor NPN,"MMBT3904 (SOT-23, mã in 1AM)",Q301/Q302: mạch tự vào chế độ nạp code — dùng DTR/RTS của CH340 để reset MCU và kéo chân BOOT0,2,2,7,"Q301,Q302",
+10,Bán dẫn,Transistor PNP,Transistor PNP,"MMBT3906 (SOT-23, mã in 2A)",Đóng/ngắt đường kéo BOOT0 lên 3.3V trong mạch tự nạp code (qua jumper AUTO-BOOT),1,1,6,Q303,
+11,Bán dẫn,MOSFET kênh N,MOSFET N 60V 2A ngõ ra,"SI2308BDS (SOT-23, mã in A8)","Khóa đóng/ngắt tải ngõ ra (relay, van, đèn…) kiểu kéo xuống (sink, NPN), tối đa 2A",16,16,21,Q501-Q516,
+12,Bán dẫn,Diode TVS (chống sét lan truyền),TVS 33V 600W hai chiều,SMBJ33CA (SMB),D102: kẹp xung quá áp trên ngõ vào 24V. D533: kẹp xung trên nguồn 24V cấp cho ngõ ra,2,2,7,"D102,D533",
+13,Bán dẫn,Diode TVS,TVS 5V 200W hai chiều,SMF5.0CA (SOD-123FL),"Kẹp xung / tĩnh điện trên từng ngõ vào analog, bảo vệ chân ADC của MCU",10,10,15,D701-D710,
+14,Bán dẫn,Diode Schottky,Schottky 40V 1A (OR nguồn 5V),SS14 (SMA),"Diode OR: lấy 5V từ buck hoặc từ USB (VBUS), nguồn nào cao hơn sẽ cấp, hai nguồn không chạy ngược vào nhau",2,2,7,"D105,D106",
+15,Bán dẫn,Diode Schottky,Schottky 40V 1A dập xung ngõ ra,SS14 (SOD-123FL),"Dập xung điện áp ngược khi ngắt tải cảm (cuộn relay, van điện từ), bảo vệ MOSFET",16,16,21,"D501,D503,D505,D507,D509,D511,D513,D515,D517,D519,D521,D523,D525,D527,D529,D531",Khác vỏ với D105/D106
+16,Bán dẫn,Diode Schottky,Schottky 100V 3A,SS310 (SMA),D101: chống cắm ngược cực nguồn 24V. D104: diode thả trôi của mạch buck (dẫn dòng cuộn cảm khi IC ngắt),2,2,7,"D101,D104",
+17,LED,LED báo,LED xanh lá 0603,LED 0603 green,D103: báo có nguồn 24V. D107: báo có 3.3V. D201: LED RUN (MCU đang chạy),3,3,8,"D103,D107,D201","Gộp chung với D107, D201"
+18,LED,LED báo,LED báo ngõ ra 0603,LED 0603 green,Sáng khi ngõ ra tương ứng Q1..Q16 đang đóng,16,16,21,"D502,D504,D506,D508,D510,D512,D514,D516,D518,D520,D522,D524,D526,D528,D530,D532",Q1..Q16 dùng chung 1 màu (xanh lá hoặc vàng)
+19,LED,LED báo,LED đỏ 0603,LED 0603 red,LED ERR: báo lỗi do chương trình MCU điều khiển,1,1,6,D202,
+20,Cuộn cảm,Cuộn cảm công suất,Cuộn cảm công suất 33µH 3A bọc kín,"CDRH127 / SMD1260 33µH (in ""330"")",Cuộn tích/xả năng lượng của mạch buck LM2596,1,1,1,L101,Loại dùng trong module LM2596
+21,Cuộn cảm,Hạt ferrite,Ferrite bead 600Ω@100MHz,Ferrite 600R 0805,Tách nguồn analog +3.3VA (cho ADC) khỏi nhiễu số của +3V3,1,1,6,FB102,
+22,Cuộn cảm,Hạt ferrite (ferrite bead),Ferrite bead 600Ω@100MHz ≥2A,Ferrite 600R 2A 1206,Chặn nhiễu cao tần trên đường nguồn 24V vào,1,1,6,FB101,
+23,Cầu chì,Cầu chì tự phục hồi (PTC),PTC tự phục hồi 50mA 30V,1206L005/30 (1206),"Giới hạn dòng mỗi ngõ vào analog, bảo vệ điện trở shunt khi nối nhầm 24V",10,10,15,F701-F710,
+24,Cầu chì,Cầu chì tự phục hồi (PTC),PTC tự phục hồi 0.5A 60V,1812L050/60 (1812),F501: bảo vệ nguồn 24V cấp vào khối ngõ ra. F711: bảo vệ nguồn 24V cấp cho cảm biến 4-20mA (vòng dòng),2,2,2,"F501,F711",
+25,Cầu chì,Cầu chì tự phục hồi (PTC),PTC tự phục hồi 0.5A 6V+ (USB),SMD1206P050TF (1206),Bảo vệ cổng USB máy tính nếu board chạm chập trên VBUS,1,1,1,F301,
+26,Cầu chì,Cầu chì tự phục hồi (PTC),PTC tự phục hồi 1.1A 33V,SMD1812P110TF/33 (1812),"Ngắt khi nguồn vào quá dòng/chạm chập, nguội lại thì tự dẫn lại",1,1,1,F101,
+27,Thạch anh,Thạch anh,Thạch anh 8MHz SMD 3225 4 chân,8MHz 3225 CL 12pF,Tạo xung nhịp 8MHz chính xác cho MCU (PLL nhân lên 168MHz),1,1,6,Y201,Tụ C201/C202 20pF hợp với thạch anh CL ~12pF
+28,Tụ,Tụ gốm (tụ thoát / decoupling),Tụ gốm 100nF 50V X7R,100nF 0603,Đặt sát chân nguồn của từng IC để lọc nhiễu cao tần; C701-C710 cùng điện trở 4.7k tạo bộ lọc RC cho ngõ vào ADC,24,24,29,"C108,C111,C113,C203-C208,C211,C215,C216,C303,C402,C701-C710",
+29,Tụ,Tụ gốm,Tụ gốm 100nF 100V X7R,100nF/100V 0805,"Tụ thoát cao tần đặt sát chân VIN của LM2596, giảm gai nhiễu khi IC đóng cắt",1,1,6,C106,
+30,Tụ,Tụ gốm,Tụ gốm 100nF 50V X7R,100nF/50V 0805,C104: lọc cao tần nguồn +24V. C502: lọc cao tần nguồn 24V của khối ngõ ra,2,2,7,"C104,C502",
+31,Tụ,Tụ gốm,Tụ gốm 10µF 25V X5R,10µF 0805,"Tụ lọc nguồn: 5V vào AMS1117, +3.3VA analog, 3.3V của CH340 và module W5500",4,4,9,"C109,C112,C304,C401",
+32,Tụ,Tụ gốm,Tụ gốm 10µF 50V X5R,10µF/50V 1206,Tụ lọc nguồn 24V cấp cho khối 16 ngõ ra,1,1,6,C501,
+33,Tụ,Tụ gốm,Tụ gốm 10µF 50V X7R,10µF/50V 1210,Tụ lọc nguồn +24V sau ferrite (cùng ferrite tạo bộ lọc LC),1,1,6,C103,
+34,Tụ,Tụ gốm,Tụ gốm 1µF 16V X7R,1µF 0603,C210: lọc nguồn analog +3.3VA. C214: lọc VREF 3.0V. C302: lọc VBUS của USB,3,3,8,"C210,C214,C302",
+35,Tụ,Tụ gốm,Tụ gốm 1µF 100V X7R,1µF/100V 1206,"Lọc nhiễu cao tần ngay sau diode chống ngược, trước ferrite",1,1,6,C102,
+36,Tụ,Tụ gốm,Tụ gốm 2.2µF 16V X5R (VCAP STM32),2.2µF 0805,Tụ VCAP1/VCAP2 bắt buộc cho bộ ổn áp lõi 1.2V bên trong STM32F4,2,2,7,"C212,C213",
+37,Tụ,Tụ gốm C0G,Tụ gốm 20pF 50V C0G/NP0,20pF 0603,"Tụ tải của thạch anh 8MHz, giúp dao động khởi động và đúng tần số",2,2,7,"C201,C202",
+38,Tụ,Tụ hóa low-ESR,Tụ nhôm dán 220µF 16V low-ESR,220µF/16V SMD 6.3x7.7mm,"Tụ ra của mạch buck: san phẳng 5V, ESR của tụ giúp vòng hồi tiếp LM2596 ổn định",1,1,6,C107,Không thay bằng tụ gốm (LM2596 cần ESR)
+39,Tụ,Tụ gốm,Tụ gốm 22µF 16V X5R,22µF 1206,Tụ ra của AMS1117 (giữ LDO ổn định) và dự trữ dòng cho 3.3V,1,1,6,C110,
+40,Tụ,Tụ gốm cao áp,Tụ gốm 4.7nF 250V X7R,4.7nF/250V 1206,"Nối vỏ (shield) cổng USB-C xuống GND theo cao tần (cùng R303 1M), xả nhiễu/tĩnh điện",1,1,6,C301,
+41,Tụ,Tụ gốm,Tụ gốm 4.7µF 16V X5R,4.7µF 0805,Tụ lọc nguồn chung VDD của MCU,1,1,6,C209,
+42,Tụ,Tụ hóa (tụ nhôm),Tụ nhôm dán 47µF 63V,47µF/63V SMD 8x10mm,"C101: tụ lọc nguồn 24V đầu vào. C105: tụ đầu vào của mạch buck, cấp dòng xung",2,2,7,"C101,C105",
+43,Điện trở,Điện trở dán,Điện trở 10kΩ 1%,10k 0603,"Kéo lên / kéo xuống: BOOT0, BOOT1, INT/RST của W5500, gate MOSFET, ngõ ra opto, LED ngõ ra, và mạch tự nạp code",56,56,62,"R201,R202,R304-R307,R401,R402,R502-R504,R506-R508,R510-R512,R514-R516,R518-R520,R522-R524,R526-R528,R530-R532,R534-R536,R538-R540,R542-R544,R546-R548,R550-R552,R554-R556,R558-R560,R562-R564",
+44,Điện trở,Điện trở shunt chính xác,Điện trở shunt 120Ω 0.1% 25ppm 1W,120R 0.1% 2512,Biến dòng 4-20mA thành điện áp: 20mA × 120Ω = 2.40V cho ADC đọc,10,10,15,"R701,R705,R709,R713,R717,R721,R725,R729,R733,R737",Sai số 0.1% quyết định độ chính xác 4-20mA
+45,Điện trở,Điện trở dán,Điện trở 1MΩ 1%,1M 0603,Xả điện tích từ vỏ USB xuống GND (song song tụ C301),1,1,6,R303,
+46,Điện trở,Điện trở dán,Điện trở 1kΩ 1%,1k 0603,"Hạn dòng LED báo 3.3V, LED RUN/ERR; R308: nối jumper AUTO-BOOT vào BOOT0",4,4,9,"R102,R203,R204,R308",
+47,Điện trở,Điện trở dán,Điện trở 4.7kΩ 1%,4.7k 0603,"Cùng tụ 100nF tạo bộ lọc RC chống nhiễu cho ngõ vào ADC, hạn dòng vào chân MCU",10,10,15,"R704,R708,R712,R716,R720,R724,R728,R732,R736,R740",
+48,Điện trở,Điện trở dán,Điện trở 4.7kΩ 1% 1/4W,4.7k 1206,Hạn dòng cho LED báo nguồn 24V,1,1,6,R101,
+49,Điện trở,Điện trở dán,Điện trở 470Ω 1%,470R 0603,Hạn dòng LED bên trong opto PC817 (từ chân MCU 3.3V),16,16,21,"R501,R505,R509,R513,R517,R521,R525,R529,R533,R537,R541,R545,R549,R553,R557,R561",
+50,Điện trở,Điện trở dán,Điện trở 5.1kΩ 1% (CC USB-C),5.1k 0603,"Điện trở CC1/CC2 của cổng USB-C: báo cho bộ sạc/máy tính đây là thiết bị, để cấp 5V",2,2,7,"R301,R302",
+51,Đầu nối,Socket cái (header cái),Socket cái 1x6 2.54mm (cắm module W5500),Female header 1x6 2.54,Hàn lên board để cắm/rút module W5500,2,2,2,-,2 hàng cách nhau 20.32mm
+52,Đầu nối,Cổng USB Type-C,Cổng USB-C 16 chân dán,HRO TYPE-C-31-M-12,Cấp nguồn 5V và giao tiếp USB-UART với máy tính,1,1,1,J301,Đúng mã này để khớp footprint
+53,Đầu nối,Jumper (cầu nối),Jumper cap 2.54mm,Jumper cap 2.54,Cắm vào JP301 để bật tự nạp code,1,1,3,-,Cho JP301 AUTO-BOOT
+54,Đầu nối,Domino / cầu đấu dây,"Domino hàn PCB 10 cực, bước 3.81mm",Phoenix MKDS 1/10-3.81 / tương đương,J501/J502: 16 ngõ ra Q1-Q16 nối tải. J701: 10 ngõ vào analog AI1-AI10,3,3,3,"J501,J502,J701","Có thể ghép từ loại 2P/5P cài nhau, phải đúng bước 3.81mm"
+55,Đầu nối,Domino / cầu đấu dây,"Domino hàn PCB 2 cực, bước 3.81mm",Phoenix MKDS 1/2-3.81 / tương đương,Ngõ vào nguồn 24VDC,1,1,1,J101,
+56,Đầu nối,Domino / cầu đấu dây,"Domino hàn PCB 6 cực, bước 3.81mm",Phoenix MKDS 1/6-3.81 / tương đương,Nguồn 24V cho cảm biến và chân COM của ngõ vào analog / ngõ ra,1,1,1,J703,
+57,Đầu nối,Header đực + jumper,Header đực 1x2 2.54mm thẳng,Pin header 1x2 2.54,Cắm jumper để bật chức năng tự vào chế độ nạp code qua USB,1,1,1,JP301,Cắt từ thanh 1x40
+58,Đầu nối,Header đực (rào chân),Header đực 1x5 2.54mm thẳng (SWD),Pin header 1x5 2.54,Cổng SWD để nạp code và debug bằng ST-Link,1,1,1,J201,Cắt từ thanh 1x40
+59,Cơ khí,Nút nhấn,Nút nhấn 6x6mm dán 4 chân,Tact switch 6x6 SMD (B3S-1000 / TS-1187),SW201: RESET khởi động lại MCU. SW202: giữ BOOT + nhấn RESET để vào chế độ nạp code,2,2,2,"SW201,SW202",Gộp RESET + BOOT

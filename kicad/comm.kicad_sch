@@ -1,8 +1,8 @@
 (kicad_sch
-	(version 20260306)
+	(version 20250610)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "edb377e7-063f-48f3-93dd-31e284a2b3c0")
+	(uuid "b388ccdc-8d56-4450-af35-9c31f72a8125")
 	(paper "A3")
 	(title_block
 		(title "Ethernet - module W5500 Lite (Modbus TCP)")
@@ -12,6 +12,576 @@
 		(comment 1 "Sheet: Ethernet")
 	)
 	(lib_symbols
+		(symbol "PLC:W5500_Lite"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "W5500_Lite"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PLC:W5500_Lite_Module"
+				(at 0 -12.7 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://docs.wiznet.io/Product/Chip/Ethernet/W5500"
+				(at 0 -15.24 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Module W5500 Lite (W5500 + RJ45 co bien ap), SPI, 3.3V, 2 hang chan 1x6 cach 20.32mm"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "W5500 Ethernet module SPI Modbus TCP"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "W5500_Lite_0_1"
+				(rectangle
+					(start -10.16 8.89)
+					(end 10.16 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "W5500 Lite"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.5 1.5)
+						)
+					)
+				)
+				(text "RJ45"
+					(at 0 -6.35 0)
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+			)
+			(symbol "W5500_Lite_1_1"
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 3.8099999999999996 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 1.2699999999999996 0)
+					(length 2.54)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.2700000000000005 0)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -3.8100000000000005 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -12.7 -6.35 0)
+					(length 2.54)
+					(name "INT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 6.35 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 3.8099999999999996 180)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 1.2699999999999996 180)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -1.2700000000000005 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -3.8100000000000005 180)
+					(length 2.54)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -6.35 180)
+					(length 2.54)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -104,7 +674,8 @@
 			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -116,7 +687,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -307,582 +879,1221 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PLC:W5500_Lite"
-			(pin_names
-				(offset 1.016)
+	)
+	(text "ETHERNET: module W5500 Lite (W5500 + RJ45 co bien ap) cam vao 2 hang socket 1x6"
+		(exclude_from_sim no)
+		(at 40 40 0)
+		(effects
+			(font
+				(size 2 2)
 			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "W5500_Lite"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PLC:W5500_Lite_Module"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://docs.wiznet.io/Product/Chip/Ethernet/W5500"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Module W5500 Lite (W5500 + RJ45 co bien ap), SPI, 3.3V, 2 hang chan 1x6 cach 20.32mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "W5500 Ethernet module SPI Modbus TCP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "W5500_Lite_0_1"
-				(rectangle
-					(start -10.16 8.89)
-					(end 10.16 -8.89)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "W5500 Lite"
-					(at 0 0 0)
-					(effects
-						(font
-							(size 1.5 1.5)
-						)
-					)
-				)
-				(text "RJ45"
-					(at 0 -6.35 0)
-					(effects
-						(font
-							(size 1 1)
-						)
-					)
-				)
-			)
-			(symbol "W5500_Lite_1_1"
-				(pin power_in line
-					(at -12.7 6.35 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 3.81 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 1.27 0)
-					(length 2.54)
-					(name "MOSI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -1.27 0)
-					(length 2.54)
-					(name "SCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -3.81 0)
-					(length 2.54)
-					(name "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 -6.35 0)
-					(length 2.54)
-					(name "INT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 6.35 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 3.81 180)
-					(length 2.54)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 1.27 180)
-					(length 2.54)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 12.7 -1.27 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 -3.81 180)
-					(length 2.54)
-					(name "RST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -6.35 180)
-					(length 2.54)
-					(name "MISO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left bottom)
 		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		(uuid "7f2a2429-183b-406a-be7d-a7eb5d1d8652")
+	)
+	(symbol
+		(lib_id "PLC:W5500_Lite")
+		(at 160.02 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7b1dc833-700d-4338-b18d-0ce8da70e725")
+		(property "Reference" "J401"
+			(at 160.02 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
 		)
-		(symbol "power:GND"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		(property "Value" "W5500 Lite module"
+			(at 160.02 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		)
+		(property "Footprint" "PLC:W5500_Lite_Module"
+			(at 160.02 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		)
+		(property "Datasheet" "https://docs.wiznet.io/Product/Chip/Ethernet/W5500"
+			(at 160.02 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		)
+		(property "Description" "Module W5500 Lite (W5500 + RJ45 co bien ap), SPI, 3.3V, 2 hang chan 1x6 cach 20.32mm"
+			(at 160.02 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		)
+		(pin "1"
+			(uuid "d604dcd1-afe2-4751-a079-08853eb782ae")
+		)
+		(pin "2"
+			(uuid "9e60eb9c-982f-4bc3-a23f-0edac15d7096")
+		)
+		(pin "3"
+			(uuid "d1c0dea4-c5e9-4dbd-a3eb-6ccd0abe9ca2")
+		)
+		(pin "4"
+			(uuid "7bf37202-ba8b-42b9-a033-20a599e76561")
+		)
+		(pin "5"
+			(uuid "ae70d983-37c6-4296-9ed7-121ed15b711b")
+		)
+		(pin "6"
+			(uuid "cabe106b-54f6-4bec-9803-086c1f00cb30")
+		)
+		(pin "7"
+			(uuid "e43440d3-b9c8-43ac-83d7-ce1892f4d5e0")
+		)
+		(pin "8"
+			(uuid "050aec02-5dcf-4d80-b494-0bccd49c61f3")
+		)
+		(pin "9"
+			(uuid "90a7a4f7-1e21-4bfb-8c1a-e71a1722895e")
+		)
+		(pin "10"
+			(uuid "daa97382-de2b-42a0-954b-0affa0127c16")
+		)
+		(pin "11"
+			(uuid "782ff1d8-caa1-430e-a475-fc7d39066afc")
+		)
+		(pin "12"
+			(uuid "665f2533-21e1-4b72-8050-692eafab68ec")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "J401")
+					(unit 1)
 				)
 			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		)
+	)
+	(wire
+		(pts
+			(xy 147.32 114.3)
+			(xy 142.24 114.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ed7f987d-642b-4754-9d27-b90bc6e83b37")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14ad1de0-1a07-46ca-8a5c-0b3dfdd0c9bd")
+		(property "Reference" "#PWR0112"
+			(at 142.24 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
+		)
+		(property "Value" "GND"
+			(at 139.04 114.3 0)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
+		)
+		(property "Footprint" ""
+			(at 142.24 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
-			(embedded_fonts no)
+		)
+		(property "Datasheet" ""
+			(at 142.24 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a08300a-eb17-4982-9265-056057953ed7")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 147.32 116.84)
+			(xy 142.24 116.84)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d4ab4e95-94c3-4375-b26a-9190f31bf29d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 116.84 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "534922b4-ee43-40b9-b9bd-737feaa61fb4")
+		(property "Reference" "#PWR0113"
+			(at 142.24 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.04 116.84 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65d0c139-538a-4161-9255-95eca9b6402c")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172.72 114.3)
+			(xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b1d572c0-d129-4340-b3e5-5b6a71f0f4a8")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 114.3 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7be7a9cb-55f5-4e95-ac4c-b4b02676d29c")
+		(property "Reference" "#PWR0114"
+			(at 177.8 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 181 114.3 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3428b46e-175c-4269-8ea7-9429626569c3")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172.72 116.84)
+			(xy 177.8 116.84)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4ccc274a-9355-456e-835c-ef2c931384f9")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 116.84 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e24f4b6d-82dd-46d4-b5a3-ae39eabedfac")
+		(property "Reference" "#PWR0115"
+			(at 177.8 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 181 116.84 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c9585c4-e521-4807-9eb6-9fa9288a222f")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172.72 119.38)
+			(xy 177.8 119.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "cd37bfc8-7651-4ce6-ab9b-677310bdb640")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 119.38 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7966197d-d989-43e2-b2b0-b9f9eddd4f16")
+		(property "Reference" "#PWR0116"
+			(at 177.8 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 181 119.38 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58a40803-fe06-4af2-b944-b041bd864e80")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 172.72 121.92)
+		(uuid "9d1363d0-9ba9-41e6-b6b3-54c6724621b5")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 200.66 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be491006-e74c-4bcf-a666-4cc952bcf077")
+		(property "Reference" "C401"
+			(at 203.7 103.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 203.7 105.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 201.6252 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 200.66 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa2f315d-3d8b-4892-b8e7-24b9e157f019")
+		)
+		(pin "2"
+			(uuid "51aa43b7-80c9-4f6a-b640-546d60e83e16")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "C401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 100.33)
+			(xy 200.66 97.79)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "efe14cce-a3bd-46c5-9bd2-b945483cad52")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 200.66 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "026c0405-5600-40c5-9c79-1d57be18aeb0")
+		(property "Reference" "#PWR0117"
+			(at 200.66 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 200.66 94.59 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af03ebd2-58ce-4302-9ea2-a9430ac0dc96")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 107.95)
+			(xy 200.66 110.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c96eb22e-2a9c-407e-bc9b-7015e2c59b96")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "544ba5d8-afe8-4401-8586-0d05bd06e4fe")
+		(property "Reference" "#PWR0118"
+			(at 200.66 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 113.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee3939e7-bde3-4a16-b41c-c9e2769f46e1")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 210.82 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "34a47a3a-9cdd-4ccc-8d30-bebc969fcf60")
+		(property "Reference" "C402"
+			(at 213.86 103.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 214.22 105.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 211.7852 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 210.82 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ad5fea7-30fa-4e8b-9a49-1014580cf8ef")
+		)
+		(pin "2"
+			(uuid "e9ebb3be-1a5f-4aff-97ff-ddfd45df0bb4")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "C402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 210.82 100.33)
+			(xy 210.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "065eada6-f860-47c6-bb62-8acb7727de77")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 210.82 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec56e9d3-4674-4c97-ac54-56725b899bf5")
+		(property "Reference" "#PWR0119"
+			(at 210.82 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 210.82 94.59 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3346ea5-f1bd-48ab-812c-4cb04720ad64")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 210.82 107.95)
+			(xy 210.82 110.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "673c3138-5f7b-426d-96b7-adaf9443f939")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 210.82 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0098d0c8-9053-4b7c-aae4-8b087287d840")
+		(property "Reference" "#PWR0120"
+			(at 210.82 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 113.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c76a4ae2-ce6f-4bf2-b268-334473743573")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 110.49 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "59f8286a-c0eb-43b5-817b-103e22b8cfad")
+		(property "Reference" "R401"
+			(at 113.53 98.06 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 113.17 100.06 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 108.712 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 110.49 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96235140-a8b0-487f-8665-6214a6de53f8")
+		)
+		(pin "2"
+			(uuid "b9e61c9c-2cd7-4f4d-ab5d-26d53fc262af")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "R401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 110.49 95.25)
+			(xy 110.49 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "691b7da2-5a19-4e3f-a611-a24ce485bb50")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 110.49 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6e64da1-6df8-4391-ba7a-72f2aa0b675d")
+		(property "Reference" "#PWR0121"
+			(at 110.49 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 110.49 89.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e6b24cd-d6fc-411f-bd52-f7e62176b762")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 120.65 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b73a878d-6366-4f90-bc9a-b78bea9711c3")
+		(property "Reference" "R402"
+			(at 123.69 98.06 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 123.33 100.06 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.872 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 120.65 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69b31863-4a9b-4843-9d23-3d5b68762e83")
+		)
+		(pin "2"
+			(uuid "44e1a60c-db4d-46aa-aea3-3ce352993797")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "R402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 120.65 95.25)
+			(xy 120.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "af8f88dd-5d77-4172-953f-cfa6b30c622a")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 120.65 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66ac3e38-49dc-471e-836e-c8b58465468d")
+		(property "Reference" "#PWR0122"
+			(at 120.65 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 120.65 89.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1845a39-810e-4b94-b2a4-40da14292fbd")
+		)
+		(instances
+			(project "PLC_STM32_Modbus"
+				(path "/0cba1a91-7266-4303-a78a-88e74faddb2a/886cb250-adfc-4b39-a6c1-e4ddba1935db"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(text "MODULE W5500 LITE – ETHERNET 10/100 + TCP/IP PHẦN CỨNG"
@@ -897,44 +2108,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "b02231b1-5396-4ae8-b29b-8e1bdd43037f")
-	)
-	(text "C401 10µF + C402 100nF: lọc nguồn 3.3V cho module, đặt sát chân 3V3 của\nsocket. W5500 hút ~130mA dạng xung khi phát → cần tụ dự trữ gần module."
-		(exclude_from_sim no)
-		(at 217.85 103.12 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.05 1.05)
-				(color 0 0 132 1)
-			)
-			(justify left top)
-		)
-		(uuid "caa8ce63-fca3-45ad-8476-26cefeb2a9b7")
-	)
-	(text "R401, R402 10k kéo lên INT, RST: giữ mức 1 khi MCU chưa khởi động (module\nkhông reset ngẫu nhiên). INT tích cực mức thấp."
-		(exclude_from_sim no)
-		(at 46.97 96.52 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.05 1.05)
-				(color 0 0 132 1)
-			)
-			(justify left top)
-		)
-		(uuid "caa998d1-6115-44ec-928a-7a7df8e8ab8c")
-	)
-	(text "ETHERNET: module W5500 Lite (W5500 + RJ45 co bien ap) cam vao 2 hang socket 1x6"
-		(exclude_from_sim no)
-		(at 40 40 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb9f6744-b8d1-4aef-923c-72f65f8b5668")
+		(uuid "7c8ad317-8a53-4b13-a7b0-7d1f500e0ebb")
 	)
 	(text "Trên module có sẵn: chip W5500, thạch anh 25MHz, điện trở phối hợp 49.9Ω, tụ TOCAP/1V2O và jack RJ45 có biến áp cách\nly – board chính chỉ cần cấp 3.3V và nối SPI.\n8 socket phần cứng = tối đa 8 kết nối Modbus TCP đồng thời (cổng 502).\nGiao tiếp MCU: SPI2 – PB12 = CS, PB13 = SCLK, PB14 = MISO, PB15 = MOSI (≤ 21MHz), PD8 = RST, PD9 = INT.\nLắp: 2 hàng socket cái 1×6 bước 2.54mm, cách nhau 20.32mm; RJ45 hướng ra mép board. Hàn header vào module với chân\nhướng xuống (linh kiện và RJ45 ở mặt trên)."
 		(exclude_from_sim no)
@@ -947,321 +2121,121 @@
 			)
 			(justify left top)
 		)
-		(uuid "fdc3d521-dd58-48ff-b8d0-2d6be1ddeb4e")
+		(uuid "affbcbd3-ba93-436b-a588-59748aedaae8")
 	)
-	(no_connect
-		(at 172.72 121.92)
-		(uuid "910b0d59-af57-47f8-9d69-79f69147d0aa")
-	)
-	(wire
-		(pts
-			(xy 147.32 116.84) (xy 142.24 116.84)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "1290cb32-d33e-4566-b43c-87bd008d6b55")
-	)
-	(wire
-		(pts
-			(xy 210.82 100.33) (xy 210.82 97.79)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "20255601-1dab-470b-a855-8528609ac6ca")
-	)
-	(wire
-		(pts
-			(xy 147.32 119.38) (xy 142.24 119.38)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "3448829b-c736-46d9-b427-57c90ad181d5")
-	)
-	(wire
-		(pts
-			(xy 147.32 127) (xy 142.24 127)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "3858f9fe-35d3-4cd6-9d52-15f6ed715ddb")
-	)
-	(wire
-		(pts
-			(xy 147.32 124.46) (xy 142.24 124.46)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "4316a691-4879-448b-9dbc-232d6cd0c0ee")
-	)
-	(wire
-		(pts
-			(xy 200.66 100.33) (xy 200.66 97.79)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "47466b5a-d3c2-4fbe-a560-a852fac5267b")
-	)
-	(wire
-		(pts
-			(xy 172.72 119.38) (xy 177.8 119.38)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "49a259fb-e31b-49c5-a972-98453b334cb3")
-	)
-	(wire
-		(pts
-			(xy 110.49 102.87) (xy 110.49 105.41)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "53dbbbb4-1a20-429c-822e-46e9601e9ea4")
-	)
-	(wire
-		(pts
-			(xy 172.72 127) (xy 177.8 127)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "70408255-5e32-45a8-8b2f-846219a8b428")
-	)
-	(wire
-		(pts
-			(xy 200.66 107.95) (xy 200.66 110.49)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "7d717d59-9bb4-4cf9-9ac4-fc687ff46b2a")
-	)
-	(wire
-		(pts
-			(xy 147.32 114.3) (xy 142.24 114.3)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "9de8ca04-1545-4bf4-a005-7a5bad2f179b")
-	)
-	(wire
-		(pts
-			(xy 172.72 116.84) (xy 177.8 116.84)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "a1ddc1bf-0c40-40ef-8416-2632176da40b")
-	)
-	(wire
-		(pts
-			(xy 210.82 107.95) (xy 210.82 110.49)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "c727c366-d48a-4924-a294-fb24a4aeab42")
-	)
-	(wire
-		(pts
-			(xy 110.49 95.25) (xy 110.49 92.71)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "cae00cb3-07c7-4b18-bf87-cae6b5b3397a")
-	)
-	(wire
-		(pts
-			(xy 172.72 124.46) (xy 177.8 124.46)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "d025d1d8-917c-487d-9aa1-f054d3f6eb2c")
-	)
-	(wire
-		(pts
-			(xy 147.32 121.92) (xy 142.24 121.92)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "d7bb1403-62e5-4f89-b582-35e27277e8af")
-	)
-	(wire
-		(pts
-			(xy 172.72 114.3) (xy 177.8 114.3)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "e643c18f-1f87-451a-80f1-fedcdcff6fcc")
-	)
-	(wire
-		(pts
-			(xy 120.65 102.87) (xy 120.65 105.41)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "ebb76981-1903-432e-8dfa-271f906e33f8")
-	)
-	(wire
-		(pts
-			(xy 120.65 95.25) (xy 120.65 92.71)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "f18b63e4-ccdd-4a60-911b-2a902a83a26b")
-	)
-	(global_label "ETH_INT"
-		(shape passive)
-		(at 142.24 127 180)
-		(fields_autoplaced yes)
+	(text "C401 10µF + C402 100nF: lọc nguồn 3.3V cho module, đặt sát chân 3V3 của\nsocket. W5500 hút ~130mA dạng xung khi phát → cần tụ dự trữ gần module."
+		(exclude_from_sim no)
+		(at 217.85 103.12 0)
 		(effects
 			(font
-				(size 1 1)
+				(face "Arial")
+				(size 1.05 1.05)
+				(color 0 0 132 1)
 			)
-			(justify right)
+			(justify left top)
 		)
-		(uuid "229e1210-53aa-4a97-83b0-66e38d44fe01")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.24 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e0150d9f-63d0-4f38-9b0a-3604ed35a8fb")
 	)
-	(global_label "ETH_INT"
-		(shape passive)
-		(at 110.49 105.41 270)
-		(fields_autoplaced yes)
+	(text "R401, R402 10k kéo lên INT, RST: giữ mức 1 khi MCU chưa khởi động (module\nkhông reset ngẫu nhiên). INT tích cực mức thấp."
+		(exclude_from_sim no)
+		(at 46.97 96.52 0)
 		(effects
 			(font
-				(size 1 1)
+				(face "Arial")
+				(size 1.05 1.05)
+				(color 0 0 132 1)
 			)
-			(justify right)
+			(justify left top)
 		)
-		(uuid "53501cd2-8fea-4bb8-801b-f992c83d598a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "bff00778-1dac-48f1-a955-48785431b4ee")
 	)
-	(global_label "ETH_CS"
-		(shape passive)
-		(at 142.24 124.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
+	(wire
+		(pts
+			(xy 147.32 119.38)
+			(xy 142.24 119.38)
 		)
-		(uuid "5d121736-5b28-4cdd-889b-356d437833df")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.24 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+		(stroke
+			(width 0)
+			(type solid)
 		)
+		(uuid "6e6425cb-ab0f-4d03-a526-998cbf47623a")
 	)
-	(global_label "ETH_RST"
-		(shape passive)
-		(at 177.8 124.46 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
+	(wire
+		(pts
+			(xy 147.32 121.92)
+			(xy 142.24 121.92)
 		)
-		(uuid "6db4a21b-e153-4fc3-a06b-c4d9813d95f3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.8 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+		(stroke
+			(width 0)
+			(type solid)
 		)
+		(uuid "507ef908-1e6d-426f-9dc8-0b3f9e279cde")
 	)
-	(global_label "ETH_MISO"
-		(shape passive)
-		(at 177.8 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
+	(wire
+		(pts
+			(xy 147.32 124.46)
+			(xy 142.24 124.46)
 		)
-		(uuid "908c43cb-82da-4623-ac61-06a585c2f706")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.8 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+		(stroke
+			(width 0)
+			(type solid)
 		)
+		(uuid "2523f7cc-96a8-47dd-80c6-d2f6c711e2e3")
+	)
+	(wire
+		(pts
+			(xy 147.32 127)
+			(xy 142.24 127)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "bb7c773e-05e0-40da-9d91-7083ecbcce34")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46)
+			(xy 177.8 124.46)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4e52e130-56bf-4675-bd5c-6069b2895fd6")
+	)
+	(wire
+		(pts
+			(xy 172.72 127)
+			(xy 177.8 127)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "7392f25d-0124-45d9-a8f3-68d3c5922dd5")
+	)
+	(wire
+		(pts
+			(xy 110.49 102.87)
+			(xy 110.49 105.41)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "24343f06-1ba1-4393-8f90-aae0b71350b9")
+	)
+	(wire
+		(pts
+			(xy 120.65 102.87)
+			(xy 120.65 105.41)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "23f89273-c054-45de-8e73-2868627b6f46")
 	)
 	(global_label "ETH_MOSI"
 		(shape passive)
@@ -1273,36 +2247,10 @@
 			)
 			(justify right)
 		)
-		(uuid "ac06dc70-45f7-4efa-9308-f75e433f0966")
+		(uuid "727ff4de-0885-4eb7-9bd5-fd27eb2b89ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 142.24 119.38 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ETH_RST"
-		(shape passive)
-		(at 120.65 105.41 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "de98f0f2-bfa5-42b5-aaba-66c53c291c79")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.65 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1321,12 +2269,10 @@
 			)
 			(justify right)
 		)
-		(uuid "e4fa6cf9-9403-4f66-840b-ecd271aeafc3")
+		(uuid "4d2ab73d-e343-466e-9203-921b863df582")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 142.24 121.92 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1335,1276 +2281,137 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 120.65 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0526ee24-e911-4416-ac52-79438bcf07be")
-		(property "Reference" "R402"
-			(at 123.69 98.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
+	(global_label "ETH_CS"
+		(shape passive)
+		(at 142.24 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
 			)
+			(justify right)
 		)
-		(property "Value" "10k"
-			(at 123.33 100.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.872 99.06 0)
+		(uuid "79830982-5bf9-40c9-af20-7de1ca4d1373")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 124.46 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 120.65 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c12a9b3b-1c56-427c-a5e6-5ad121d67f16")
-		)
-		(pin "2"
-			(uuid "9138c08f-e68f-430b-a311-f2bf77abb058")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "R402")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 200.66 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "156a8438-ea8c-49ea-a86f-836a7a8966ac")
-		(property "Reference" "C401"
-			(at 203.7 103.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
+	(global_label "ETH_INT"
+		(shape passive)
+		(at 142.24 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
 			)
+			(justify right)
 		)
-		(property "Value" "10uF"
-			(at 203.7 105.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 201.6252 107.95 0)
+		(uuid "7a07dbfe-21a6-409a-9bc0-1fcef7f45149")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 127 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 200.66 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6771b256-3e41-4906-9049-7415da95de88")
-		)
-		(pin "2"
-			(uuid "540ad301-de18-47b4-8c12-368baa01b3d3")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "C401")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 210.82 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18910e75-8cb4-454b-8fa3-8863b4cd9745")
-		(property "Reference" "C402"
-			(at 213.86 103.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
+	(global_label "ETH_RST"
+		(shape passive)
+		(at 177.8 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
 			)
+			(justify left)
 		)
-		(property "Value" "100nF"
-			(at 214.22 105.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 211.7852 107.95 0)
+		(uuid "5401cec7-c531-4c7f-9c22-92901ec99e6f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 124.46 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 210.82 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb6b7f2a-0408-448e-9369-88e4d0b8b2e5")
-		)
-		(pin "2"
-			(uuid "25392a47-5522-4184-9d4c-e0065d9cadbd")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "C402")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
-	(symbol
-		(lib_id "PLC:W5500_Lite")
-		(at 160.02 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28e6e377-828a-4545-a048-eaa6727c6f76")
-		(property "Reference" "J401"
-			(at 160.02 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(global_label "ETH_MISO"
+		(shape passive)
+		(at 177.8 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
 			)
+			(justify left)
 		)
-		(property "Value" "W5500 Lite module"
-			(at 160.02 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PLC:W5500_Lite_Module"
-			(at 160.02 133.35 0)
+		(uuid "8549a177-27ef-40f1-8dd2-3e0fc610cfe6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 127 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" "https://docs.wiznet.io/Product/Chip/Ethernet/W5500"
-			(at 160.02 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Module W5500 Lite (W5500 + RJ45 co bien ap), SPI, 3.3V, 2 hang chan 1x6 cach 20.32mm"
-			(at 160.02 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81667cc7-e39f-4bc3-9267-7f485fc17658")
-		)
-		(pin "2"
-			(uuid "d054b403-8b80-4c3a-a813-611eaed19bee")
-		)
-		(pin "3"
-			(uuid "e3dc18e7-47d4-4dfc-be86-0dbd654acf2c")
-		)
-		(pin "4"
-			(uuid "baa00a08-85f8-4e05-aa7f-670af859b909")
-		)
-		(pin "5"
-			(uuid "63d70bf9-16e5-41ef-bce9-432be5633394")
-		)
-		(pin "6"
-			(uuid "fda0dddf-46eb-4c6d-bf70-86e1cbbd2119")
-		)
-		(pin "7"
-			(uuid "31993782-5cec-4bfa-b210-32dafdb9f43d")
-		)
-		(pin "8"
-			(uuid "63b3b781-40e5-4e0f-b721-4db0f84231d4")
-		)
-		(pin "9"
-			(uuid "ee1ae808-82c8-4f31-b2ed-709afd29e322")
-		)
-		(pin "10"
-			(uuid "a7a16ec8-9f32-4819-9385-633a3e87b5f5")
-		)
-		(pin "11"
-			(uuid "c6c199f6-b5b8-42fc-8093-5d93f6ace948")
-		)
-		(pin "12"
-			(uuid "f2c714e5-e602-4ef3-a0ad-747d3e986b7f")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "J401")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 110.49 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3a705204-c25e-43e0-9900-2cb8cf59c119")
-		(property "Reference" "R401"
-			(at 113.53 98.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
+	(global_label "ETH_INT"
+		(shape passive)
+		(at 110.49 105.41 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
 			)
+			(justify right)
 		)
-		(property "Value" "10k"
-			(at 113.17 100.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 108.712 99.06 0)
+		(uuid "83cab036-e2f7-413b-8275-e33e95100511")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 105.41 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 110.49 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "28358d52-c5fe-4063-8468-d29266a91ec8")
-		)
-		(pin "2"
-			(uuid "6554d728-b59f-4997-aee3-38860a2f3f86")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "R401")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 120.65 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4c22ca72-c373-40fb-beb9-fb540af27131")
-		(property "Reference" "#PWR0122"
-			(at 120.65 92.71 0)
+	(global_label "ETH_RST"
+		(shape passive)
+		(at 120.65 105.41 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c52fa8e1-7baa-4b8f-aa1c-5fa0d49f1174")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 105.41 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 120.65 89.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe4c671b-8a75-44d8-8d65-40c602d4d16c")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0122")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 110.49 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "57d96947-9f3d-46d1-a572-e79582e09f36")
-		(property "Reference" "#PWR0121"
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 110.49 89.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "637bab23-311d-4702-a608-a741e73ff4ea")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 210.82 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b38b96e-84c7-4022-861a-b87980e2899e")
-		(property "Reference" "#PWR0119"
-			(at 210.82 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 210.82 94.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 210.82 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ff05987-b329-4e79-ad2b-a29ac35fc4d1")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 200.66 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "75df03b2-f424-465d-be0b-7d3438698a29")
-		(property "Reference" "#PWR0118"
-			(at 200.66 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66 113.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6031803c-015d-44e5-92ca-6e7bf5e5c1c7")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0118")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 177.8 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "860ed960-9733-4f0e-9323-aee668c31ed7")
-		(property "Reference" "#PWR0114"
-			(at 177.8 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 181 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 177.8 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9210cbb-75a9-4515-9737-56d0bd7e25bd")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 200.66 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "874cb243-9994-4452-a392-46ef94b5a619")
-		(property "Reference" "#PWR0117"
-			(at 200.66 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 200.66 94.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "af1d8099-edb8-46e5-bfae-5d2c1df030a1")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 210.82 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b3f048a3-3529-4f52-a018-a03b0e0bcd22")
-		(property "Reference" "#PWR0120"
-			(at 210.82 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 113.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 210.82 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab65e3dd-a82f-4207-981f-a3321b0d531a")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 177.8 119.38 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c08ccf8e-d182-4d20-a999-08cad005c6b9")
-		(property "Reference" "#PWR0116"
-			(at 177.8 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 181 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 177.8 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9840b1d3-8408-4130-a346-db6813d907fa")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 142.24 114.3 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c33df930-a5a2-4313-bcdf-5d5a19c435d9")
-		(property "Reference" "#PWR0112"
-			(at 142.24 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.04 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 142.24 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 142.24 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3394a063-ead4-4a88-a595-d8fc4c0b37ee")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 142.24 116.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da1c5516-4a37-4bf9-863d-14fa7175e73f")
-		(property "Reference" "#PWR0113"
-			(at 142.24 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.04 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 142.24 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 142.24 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f225863-ca1c-4791-a062-8fef48699e44")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 177.8 116.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ef1595a8-cbad-4f1d-8532-58c6c9a71314")
-		(property "Reference" "#PWR0115"
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 181 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1456775f-b996-44e4-932d-8aeac1a8ac0d")
-		)
-		(instances
-			(project "PLC_STM32_Modbus"
-				(path "/2be3e191-9af5-421c-aa34-3e3c37fa6c43/5bab3073-e547-497e-8c6e-44a83d621d1b"
-					(reference "#PWR0115")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(embedded_fonts no)
 )

@@ -461,8 +461,9 @@ def layout(B, comps):
         done([f"D{502 + 2 * k}", f"R{504 + 4 * k}", f"D{501 + 2 * k}", f"R{502 + 4 * k}", f"Q{500 + n}",
               f"R{503 + 4 * k}", f"R{501 + 4 * k}", f"U{500 + n}"])
     # loc nguon relay (V+/COM) giua 2 cau dau
-    fails = B.pack(["D533", "C501", "C502"], B.bbox("J501")[2] + 0.4, 0.6, B.bbox("J502")[0] - 0.4, 8.6)
-    done(["D533", "C501", "C502"])
+    fails = B.pack(["D533", "C501"], B.bbox("J501")[2] + 0.4, 0.6, B.bbox("J502")[0] - 0.4, 8.6)
+    fails += B.pack(["F501", "C502"], B.bbox("J501")[2] + 0.4, 0.6, B.bbox("J502")[0] - 0.4, 8.6, bottom=True)
+    done(["D533", "C501", "F501", "C502"])
 
     # ---- dau noi mep board
     B.put_bbox("J401", 270, right=W + 0.25, top=37.6)           # module W5500 Lite, RJ45 mo ra phai
@@ -485,13 +486,13 @@ def layout(B, comps):
     rest = B.pack(usb, B.bbox("J301")[2] + 0.5, 38.2, B.bbox("Y201")[0] - 0.5, 60.5)
     fails += B.pack(rest, 0.5, B.bbox("J301")[3] + 0.5, 12.0, 60.5)
     done(usb)
-    usb_bot = ["J201"] + R("C", 301, 304) + R("F", 301, 301)
+    usb_bot = R("C", 301, 304) + R("F", 301, 301)
     fails += B.pack(usb_bot, B.bbox("J301")[2] + 0.6, 38.2, 33.0, 60.0, bottom=True, sort=True)
     done(usb_bot)
 
-    # nut nhan + LED trang thai: giua MCU va module Ethernet, phia tren
-    ui = ["SW201", "SW202", "U201", "FB102", "R201", "R202", "D201", "R203", "D202", "R204"]
-    fails += B.pack(ui, B.bbox("U200")[2] + 0.5, 38.2, B.bbox("J401")[0] - 0.5, 45.5, sort=True)
+    # nut nhan 6x6 + LED trang thai + header SWD 1x5 (xuyen lo): giua MCU va module Ethernet, phia tren
+    ui = ["SW201", "SW202", "J201", "U201", "FB102", "R201", "R202", "D201", "R203", "D202", "R204"]
+    fails += B.pack(ui, B.bbox("U200")[2] + 0.5, 38.2, B.bbox("J401")[0] - 0.5, 50.5, sort=True)
     done(ui)
 
     # tu/tro cua module (mat duoi, ben trong khung module) - vi tri chinh xac do gen/place_module.py dat
@@ -505,22 +506,40 @@ def layout(B, comps):
         done([f"D{701 + k}"])
     B.put("F711", 52.5, 66.0, 0)                       # PTC 0.5A nguon nuoi cam bien (1812)
     done(["F711"])
-    ana_top = [f"R{701 + 4 * k}" for k in range(10)] + [f"R{704 + 4 * k}" for k in range(10)]
-    fails += B.pack(ana_top, 0.6, 62.6, 56.0, 71.6)
+    ana_top = [f"R{701 + 4 * k}" for k in range(10)]   # shunt 2512: 1 hang dung
+    fails += B.pack(ana_top, 0.6, 62.6, 49.0, 71.6)
     done(ana_top)
-    ana_bot = [f"C{701 + k}" for k in range(10)]
-    fails += B.pack(ana_bot, 1.0, 63.0, 56.0, 81.0, bottom=True)
+    ana_bot = [f"F{701 + k}" for k in range(10)] + [f"R{704 + 4 * k}" for k in range(10)] + \
+        [f"C{701 + k}" for k in range(10)]
+    fails += B.pack(ana_bot, 1.0, 63.0, 56.0, 81.0, bottom=True, sort=True)
     done(ana_bot)
 
-    # nguon
-    pw_top = ["L101", "F101", "D101", "D102", "C101", "C102", "FB101", "C103", "C105", "U101", "D104",
-              "C108", "D105", "D106", "U102", "L102", "D103", "D107"]
-    pw_top = [r for r in pw_top if r in refs and r not in placed]
-    fails += B.pack(pw_top, 75.5, 61.2, W - 0.6, 82.4, sort=True)   # khoi nguon lui xuong 1.2mm nhuong cho module
-    done(pw_top)
-    pw_bot = [r for r in ["C104", "C106", "C107", "C112", "C114", "R101", "R102", "C110", "C111", "C113", "C109"]
-              if r in refs]
-    fails += B.pack(pw_bot, 76.0, 61.7, W - 1.0, 82.2, bottom=True)
+    # nguon: linh kien lon dat tay thanh 1 hang tren (khoi nguon lui xuong 1.2mm nhuong cho module)
+    PY0 = 61.4
+    XR = W - 0.6 - 10.6                                                  # cot phai: chuoi bao ve vao, tren J101
+    pw_right = ["F101", "D102", "D101", "FB101"]
+    fails += B.pack(pw_right, XR, PY0, W - 0.6, B.bbox("J101")[1] - 0.3)
+    done(pw_right)
+    B.put_bbox("U101", 90, right=XR - 0.4, top=PY0)                      # LM2596 TO-263, chan quay xuong
+    B.put_bbox("L101", 0, right=B.bbox("U101")[0] - 0.4, top=PY0)        # 33uH sat chan VIN/OUT
+    B.put_bbox("C105", 0, right=B.bbox("L101")[0] - 0.4, top=PY0)        # tu hoa vao buck
+    B.put_bbox("C107", 0, right=B.bbox("C105")[0] - 0.4, top=PY0)        # 220uF ra buck
+    B.put_bbox("D104", 90, right=B.bbox("U101")[0] - 0.3, top=B.bbox("L101")[3] + 0.4)   # tha troi canh chan OUT
+    done(["U101", "L101", "C105", "C107", "D104"])
+    pw_left = ["C101", "U102", "D103", "D107"]                          # duoi C105/C107
+    fails += B.pack(pw_left, 56.5, max(B.bbox(r)[3] for r in ("C105", "C107")) + 0.4,
+                    B.bbox("C105")[2], 82.4, sort=True)
+    pw_mid = ["D105", "D106"]                                            # diode OR 5V, duoi L101
+    fails += B.pack(pw_mid, B.bbox("L101")[0], B.bbox("L101")[3] + 0.4, B.bbox("D104")[0] - 0.4, 82.4,
+                    prefer_narrow=True)
+    done(pw_left + pw_mid)
+    # tu 100nF loc cao tan VIN buck: mat duoi, ngay duoi chan VIN (pin 1) cua LM2596
+    if not B.under("U101", "C106", 1, inset=0.0):
+        fails.append("C106")
+    done(["C106"])
+    pw_bot = [r for r in ["C102", "C103", "C104", "C108", "C109", "C110", "C111", "C112", "C113",
+                          "R101", "R102"] if r in refs]
+    fails += B.pack(pw_bot, 56.5, 61.7, W - 1.0, 82.2, bottom=True, sort=True)
     done(pw_bot)
 
     # fan-out nguon cho QFP (sau khi da dat linh kien mat tren), roi moi dat tu mat duoi

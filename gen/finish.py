@@ -46,19 +46,24 @@ def _seg_dist(px, py, ax, ay, bx, by):
     return ((px - qx) ** 2 + (py - qy) ** 2) ** 0.5
 
 
-def obstacles(b):
-    """Danh sach vat can dong (mm): ('s', ax, ay, bx, by, halfw, net) va ('c', x, y, r, net)."""
+def obstacles(b, layer=None):
+    """Danh sach vat can dong (mm): ('s', ax, ay, bx, by, halfw, net) va ('c', x, y, r, net).
+    layer: chi lay day/pad tren lop do (via va lo khoan luon tinh)."""
     T = pcbnew.ToMM
     obs = []
     for t in b.GetTracks():
         if t.GetClass() == "PCB_VIA":
             obs.append(("c", T(t.GetPosition().x), T(t.GetPosition().y), T(t.GetWidth(pcbnew.F_Cu)) / 2, t.GetNetname()))
-        else:
+        elif layer is None or t.GetLayer() == layer:
             obs.append(("s", T(t.GetStart().x), T(t.GetStart().y), T(t.GetEnd().x), T(t.GetEnd().y),
                         T(t.GetWidth()) / 2, t.GetNetname()))
     for fp in b.GetFootprints():
         for pad in fp.Pads():
             bb = pad.GetBoundingBox()
+            if layer is not None and not pad.IsOnLayer(layer):
+                if pad.GetDrillSize().x > 0:
+                    obs.append(("c", T(pad.GetPosition().x), T(pad.GetPosition().y), T(pad.GetDrillSize().x) / 2 + 0.1, "#hole"))
+                continue
             x0, y0, x1, y1 = T(bb.GetX()), T(bb.GetY()), T(bb.GetRight()), T(bb.GetBottom())
             hw = min(x1 - x0, y1 - y0) / 2
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
@@ -119,6 +124,75 @@ def stitch(b, netname, rect, pitch=3.0, via_d=0.6, drill=0.3):
     return added
 
 
+def join_islands(b, netnames, pitch=0.25, via_d=0.6, drill=0.3):
+    """Noi cac dao vung dong (F/B) bi tach roi bang via: thu cac diem nam tron trong 1 dao F va 1 dao B
+    cua cung net, giu via neu so ket noi thieu giam. Freerouting coi GND/COM_OUT la plane nen khong tu noi."""
+    T = pcbnew.ToMM
+    obs = obstacles(b)
+    r = via_d / 2 + 0.05
+    added = 0
+    for netname in netnames:
+        isl = {}
+        for z in b.Zones():
+            if z.GetNetname() != netname:
+                continue
+            for lay in (pcbnew.F_Cu, pcbnew.B_Cu):
+                if z.IsOnLayer(lay):
+                    p = z.GetFilledPolysList(lay)
+                    for i in range(p.OutlineCount()):
+                        bb = p.Outline(i).BBox()
+                        isl.setdefault(lay, []).append(
+                            (p, i, T(bb.GetX()), T(bb.GetY()), T(bb.GetRight()), T(bb.GetBottom())))
+
+        def inside(p, i, x, y):
+            for dx, dy in ((0, 0),):          # chi can tam via cham dao; fill lai se om quanh via
+                v = pcbnew.VECTOR2I(MM(x + dx), MM(y + dy))
+                if not p.Outline(i).PointInside(v):
+                    return False
+                for h in range(p.HoleCount(i)):
+                    if p.Hole(i, h).PointInside(v):
+                        return False
+            return True
+
+        cands = {}
+        for fi, (pf, i, ax0, ay0, ax1, ay1) in enumerate(isl.get(pcbnew.F_Cu, [])):
+            for bi, (pb, j, bx0, by0, bx1, by1) in enumerate(isl.get(pcbnew.B_Cu, [])):
+                x0, y0, x1, y1 = max(ax0, bx0), max(ay0, by0), min(ax1, bx1), min(ay1, by1)
+                if x0 >= x1 or y0 >= y1:
+                    continue
+                y = y0 + r
+                found = None
+                while y <= y1 - r and not found:
+                    x = x0 + r
+                    while x <= x1 - r:
+                        if inside(pf, i, x, y) and inside(pb, j, x, y) and free_spot(obs, x, y, via_d / 2, netname):
+                            found = (x, y)
+                            break
+                        x += pitch
+                    y += pitch
+                if found:
+                    cands[(fi, bi)] = found
+        net = b.FindNet(netname)
+        b.BuildConnectivity()
+        base = b.GetConnectivity().GetUnconnectedCount(True)
+        for (x, y) in cands.values():
+            v = pcbnew.PCB_VIA(b)
+            v.SetPosition(pcbnew.VECTOR2I(MM(x), MM(y)))
+            v.SetWidth(MM(via_d))
+            v.SetDrill(MM(drill))
+            v.SetNet(net)
+            b.Add(v)
+            b.BuildConnectivity()
+            n = b.GetConnectivity().GetUnconnectedCount(True)
+            if n < base:
+                base = n
+                added += 1
+                obs.append(("c", x, y, via_d / 2, netname))
+            else:
+                b.RemoveNative(v)
+    return added
+
+
 def fixups(b):
     """Dong bo field voi so do, lo bat vit 'board only', co chu silk >= 0.8mm, rule clearance."""
     t = kisch.parse(open(os.path.join(HERE, "plc.net"), encoding="utf8").read())
@@ -145,6 +219,7 @@ def fixups(b):
         r.SetTextThickness(MM(0.13))
     ds = b.GetDesignSettings()
     ds.m_HoleClearance = MM(0.18)
+    ds.m_TrackMinWidth = MM(0.15)       # Freerouting thu hep 0.15mm khi luon giua chan (JLC: >= 0.1mm)
     ns = ds.m_NetSettings
     ns.GetNetClassByName("Power").SetClearance(MM(0.2))
 
@@ -178,7 +253,7 @@ def main():
             n += 1
         print("merged", extra, n)
     fixups(b)
-    # day cong suat vao chan SOT-23-6 cua LMR16006: thu hep con 0.5mm gan IC de du khoang cach
+    # day cong suat vao chan TO-263-5 cua LM2596 (buoc 1.7mm): thu hep con 0.5mm gan IC de du khoang cach
     u = b.FindFootprintByReference("U101")
     pads = [p.GetPosition() for p in u.Pads()]
     for t in b.GetTracks():
@@ -227,6 +302,12 @@ def main():
             removed += 1
     print("stitch vias:", len(vias) - removed)
     pcbnew.ZONE_FILLER(b).Fill(b.Zones())
+    for _ in range(2):
+        j = join_islands(b, ["GND", "/16 ngo ra transistor/COM_OUT"])
+        pcbnew.ZONE_FILLER(b).Fill(b.Zones())
+        print("island vias:", j)
+        if not j:
+            break
     b.BuildConnectivity()
     print("unrouted:", b.GetConnectivity().GetUnconnectedCount(True))
     pcbnew.SaveBoard(PCB, b)

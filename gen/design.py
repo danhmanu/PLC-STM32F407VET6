@@ -22,7 +22,7 @@ DSMA = "Diode_SMD:D_SMA"
 DSMB = "Diode_SMD:D_SMB"
 DSMC = "Diode_SMD:D_SMC"
 JMP2 = "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-BTN = "Button_Switch_SMD:SW_SPST_PTS810"
+BTN = "Button_Switch_SMD:SW_SPST_B3S-1000"          # nut nhan 6x6 SMD thong dung
 TB = "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-{n}-3.81_1x{n:02d}_P3.81mm_Horizontal"
 PTC1206 = "Fuse:Fuse_1206_3216Metric"
 PTC0805 = "Fuse:Fuse_0805_2012Metric"
@@ -90,23 +90,21 @@ def decap_row(sh, base, x, y, net, vals, gnd="GND", dx=10.16, fp=C0603):
 # =================================================================== POWER
 def sheet_power():
     sh = Sheet("Nguon 24VDC", "power.kicad_sch", "Nguon: loc 24VDC, buck 5V, LDO 3.3V, ref 3.0V")
-    sh.text(20, 22, "NGUON VAO 24VDC: cau chi -> chong nguoc -> TVS -> loc common-mode -> loc LC -> +24V", 2.0)
+    sh.text(20, 22, "NGUON VAO 24VDC: cau chi PTC -> TVS -> chong nguoc -> loc LC -> +24V", 2.0)
     # input terminal
     sh.place("Connector:Screw_Terminal_01x02", ref("J", 100), "24VDC IN", 30, 60, 0,
-             {1: "VIN_RAW", 2: "GND_IN"}, footprint=fp_ok(tb(2)), mirror="y")
-    sh.place("Device:Fuse", ref("F", 100), "PTC MF-MSMF050-2 0.5A/60V", 50, 50, 90, {1: "VIN_RAW", 2: "VIN_F"},
+             {1: "VIN_RAW", 2: "GND"}, footprint=fp_ok(tb(2)), mirror="y")
+    sh.place("Device:Fuse", ref("F", 100), "PTC 1.1A/33V (1812)", 50, 50, 90, {1: "VIN_RAW", 2: "VIN_F"},
              footprint=fp_ok("Fuse:Fuse_1812_4532Metric"))
-    sh.place("Device:D_Schottky", ref("D", 100), "SS110 (100V/1A)", 70, 50, 180, {2: "VIN_F", 1: "VIN_P"},
+    # TVS dat TRUOC diode chong nguoc: kep ca xung duong lan xung am, diode khong phai chiu xung
+    sh.place("Device:D_Schottky", ref("D", 100), "SS310 (100V/3A)", 85, 50, 180, {2: "VIN_F", 1: "VIN_P"},
              footprint=fp_ok(DSMA))
-    sh.place("Device:D_TVS", ref("D", 100), "SMBJ33CA", 85, 62, 90, {2: "VIN_P", 1: "GND_IN"},
+    sh.place("Device:D_TVS", ref("D", 100), "SMBJ33CA", 67, 62, 90, {2: "VIN_F", 1: "GND"},
              footprint=fp_ok(DSMB))
-    sh.place("Filter:Choke_CommonMode_FerriteCore_1234", ref("L", 100), "CMC TDK ACM7060-701-2PL", 105, 60, 0,
-             {1: "VIN_P", 2: "VIN_CM", 3: "GND_IN", 4: "GND"},
-             footprint=fp_ok("Inductor_SMD:L_CommonModeChoke_TDK_ACM7060"))
-    CP(sh, 100, "47uF/50V", 125, 62, "VIN_CM", "GND", fp="Capacitor_SMD:CP_Elec_6.3x7.7")
-    C(sh, 100, "1uF/50V", 135, 62, "VIN_CM", "GND", fp=C1206)
-    sh.place("Device:FerriteBead", ref("FB", 100), "BLM31PG601SN1 3A", 150, 50, 90, {1: "VIN_CM", 2: "+24V"},
-             footprint=fp_ok("Inductor_SMD:L_1206_3216Metric"))
+    CP(sh, 100, "47uF/63V", 110, 62, "VIN_P", "GND", fp="Capacitor_SMD:CP_Elec_8x10")
+    C(sh, 100, "1uF/100V", 125, 62, "VIN_P", "GND", fp=C1206)
+    sh.place("Device:FerriteBead", ref("FB", 100), "Ferrite 600R@100MHz 2A (1206)", 145, 50, 90,
+             {1: "VIN_P", 2: "+24V"}, footprint=fp_ok("Inductor_SMD:L_1206_3216Metric"))
     C(sh, 100, "10uF/50V", 165, 62, "+24V", "GND", fp="Capacitor_SMD:C_1210_3225Metric")
     C(sh, 100, "100nF/50V", 175, 62, "+24V", "GND", fp=C0805)
     R(sh, 100, "4.7k", 190, 58, "+24V", "PWR_LED_A", fp=R1206)
@@ -115,17 +113,19 @@ def sheet_power():
     PWRFLAG(sh, 215, 50, "GND")
 
     # buck 24 -> 5V
-    sh.text(20, 105, "BUCK 24V -> 5V (LMR16006Y, 60V, 0.6A, 2.1MHz)", 2.0)
-    C(sh, 100, "2.2uF/50V", 40, 135, "+24V", "GND", fp=C1206)
-    C(sh, 100, "100nF/50V", 50, 135, "+24V", "GND", fp=C0805)
-    sh.place("Regulator_Switching:LMR16006YQ5", ref("U", 100), "LMR16006YQ5", 85, 135, 0,
-             {5: "+24V", 4: "+24V", 2: "GND", 1: "BUCK_CB", 6: "BUCK_SW", 3: "+5V_BUCK"})
-    C(sh, 100, "100nF", 115, 122, "BUCK_CB", "BUCK_SW")
-    sh.place("Diode:SS16", ref("D", 100), "SS16", 125, 145, 270, {1: "BUCK_SW", 2: "GND"})
-    sh.place("Device:L", ref("L", 100), "10uH 1A", 140, 130, 90, {1: "BUCK_SW", 2: "+5V_BUCK"},
-             footprint=fp_ok("Inductor_SMD:L_Bourns-SRN4018"))
-    C(sh, 100, "22uF", 155, 140, "+5V_BUCK", "GND", fp=C1206)
-    C(sh, 100, "22uF", 165, 140, "+5V_BUCK", "GND", fp=C1206)
+    sh.text(20, 105, "BUCK 24V -> 5V (LM2596HVS-5.0, vao 4.5-60V, 3A, 150kHz)", 2.0)
+    CP(sh, 100, "47uF/63V", 40, 135, "+24V", "GND", fp="Capacitor_SMD:CP_Elec_8x10")
+    C(sh, 100, "100nF/100V", 50, 135, "+24V", "GND", fp=C0805)
+    # LM2596HVS-5.0 cung chan voi LM2596S-5 (TO-263-5): 1 VIN, 2 OUT, 3 GND, 4 FB, 5 ~ON/OFF
+    sh.place("Regulator_Switching:LM2596S-5", ref("U", 100), "LM2596HVS-5.0", 85, 135, 0,
+             {1: "+24V", 2: "BUCK_SW", 3: "GND", 4: "+5V_BUCK", 5: "GND"},
+             footprint=fp_ok("Package_TO_SOT_SMD:TO-263-5_TabPin3"))
+    sh.place("Diode:SS310", ref("D", 100), "SS310 (100V/3A)", 120, 145, 270, {1: "BUCK_SW", 2: "GND"},
+             footprint=fp_ok(DSMA))
+    sh.place("Device:L", ref("L", 100), "33uH 3A (CDRH127 12x12)", 140, 130, 90, {1: "BUCK_SW", 2: "+5V_BUCK"},
+             footprint=fp_ok("Inductor_SMD:L_Bourns_SRR1260"))
+    CP(sh, 100, "220uF/16V low-ESR", 155, 140, "+5V_BUCK", "GND", fp="Capacitor_SMD:CP_Elec_6.3x7.7")
+    C(sh, 100, "100nF", 165, 140, "+5V_BUCK", "GND")
     # OR-ing with USB VBUS
     sh.place("Diode:SS14", ref("D", 100), "SS14", 185, 130, 180, {2: "+5V_BUCK", 1: "+5V"})
     sh.place("Diode:SS14", ref("D", 100), "SS14", 185, 150, 180, {2: "VBUS", 1: "+5V"})
@@ -160,7 +160,7 @@ def sheet_mcu():
              10: "GND", 20: "GND", 22: "+3.3VA", 21: "VREF_3V0", 49: "VCAP1", 73: "VCAP2",
              12: "OSC_IN", 13: "OSC_OUT", 14: "NRST", 94: "BOOT0", 37: "BOOT1",
              51: "ETH_CS", 52: "ETH_SCK", 53: "ETH_MISO", 54: "ETH_MOSI", 55: "ETH_RST", 56: "ETH_INT",
-             68: "UART1_TX", 69: "UART1_RX", 72: "SWDIO", 76: "SWCLK", 89: "SWO",
+             68: "UART1_TX", 69: "UART1_RX", 72: "SWDIO", 76: "SWCLK",
              59: "LED_RUN", 60: "LED_ERR"}
     for i, p in enumerate(DO_PINS):
         conns[p] = f"DO{i + 1}"
@@ -204,10 +204,10 @@ def sheet_mcu():
     R(sh, 200, "10k", 243.84, 142.24, "BOOT1", "GND")
 
     # SWD (canh phai, quay ve phia MCU)
-    sh.text(250, 100, "SWD debug (ST-Link)", 1.5)
-    sh.place("Connector:Conn_ARM_JTAG_SWD_10", ref("J", 200), "SWD", 264.16, 124.46, 0,
-             {1: "+3V3", 2: "SWDIO", 3: "GND", 4: "SWCLK", 6: "SWO", 7: "NC", 8: "NC", 9: "GND", 10: "NRST"},
-             footprint=fp_ok("Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"), mirror="y")
+    sh.text(250, 100, "SWD debug (ST-Link V2): 3V3 SWDIO SWCLK GND NRST", 1.5)
+    sh.place("Connector_Generic:Conn_01x05", ref("J", 200), "SWD", 264.16, 124.46, 0,
+             {1: "+3V3", 2: "SWDIO", 3: "SWCLK", 4: "GND", 5: "NRST"},
+             footprint=fp_ok("Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"), mirror="y")
 
     # LED trang thai (PD12/PD13, canh trai)
     sh.text(120, 172, "LED trang thai", 1.5)
@@ -221,7 +221,7 @@ def sheet_mcu():
              "PA0-PA3, PC0-PC5 -> AI1..AI10 (ADC1 12-bit)",
              "SPI2 PB12(CS) PB13 PB14 PB15 -> W5500, PD8 RST, PD9 INT",
              "USART1 PA9/PA10 -> CH340C (bootloader UART)",
-             "PA13/PA14/PB3 -> SWD, PD12/PD13 -> LED"]
+             "PA13/PA14 -> SWD, PD12/PD13 -> LED"]
     for i, n in enumerate(notes):
         sh.text(290, 167 + i * 6, n, 1.5)
     return sh
@@ -233,7 +233,7 @@ def sheet_usb():
     sh.place("Connector:USB_C_Receptacle_USB2.0_16P", ref("J", 300), "USB-C", 50, 90, 0,
              {"A4": "VBUS_C", "A5": "CC1", "B5": "CC2", "A6": "USB_DP", "B6": "USB_DP", "A7": "USB_DM",
               "B7": "USB_DM", "A8": "NC", "B8": "NC", "A1": "GND", "SH": "USB_SHIELD"},
-             footprint=fp_ok("Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"))
+             footprint=fp_ok("Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"))
     R(sh, 300, "5.1k", 90, 80, "CC1", "GND")
     R(sh, 300, "5.1k", 100, 80, "CC2", "GND")
     R(sh, 300, "1M", 40, 130, "USB_SHIELD", "GND")
@@ -299,11 +299,11 @@ def out_channel(sh, n, X, Y):
     sh.path(rin.p(2), op.p(a_pin))
     rc = R(sh, 500, "10k", X + 30.48, Y - 7.62, vo, None)
     sh.path(op.p(c_pin), rc.p(2))
-    q = sh.place("Transistor_FET:DMN6075S", ref("Q", 500), "DMN6075S", X + 43.18, Y + 5.08, 0, {2: com})
+    q = sh.place("Transistor_FET:DMN6075S", ref("Q", 500), "SI2308 (60V/2A)", X + 43.18, Y + 5.08, 0, {2: com})
     rg = R(sh, 500, "10k", X + 35.56, Y + 8.89, None, com)
     sh.path(op.p(e_pin), rg.p(1))
     sh.path(rg.p(1), q.p(1))
-    d = sh.place("Diode:SS16", ref("D", 500), "SS16FL", X + 45.72, Y - 3.81, 270, {1: vo}, footprint=fp_ok(SOD123F))
+    d = sh.place("Diode:SS14", ref("D", 500), "SS14 (SOD-123FL)", X + 45.72, Y - 3.81, 270, {1: vo}, footprint=fp_ok(SOD123F))
     rl = R(sh, 500, "10k", X + 58.42, Y - 11.43, vo, None)
     led = sh.place("Device:LED", ref("D", 500), f"Q{n}", X + 58.42, Y - 3.81, 90, {}, footprint=fp_ok(LED0603))
     sh.path(rl.p(2), led.p(2))
@@ -329,12 +329,15 @@ def sheet_outputs():
         base = k * 8
         # chan 10..3 = Y1..Y8 (tu trai qua phai khi xoay 180 tren PCB), chan 2 = V+, chan 1 = COM
         cn = {10 - i: f"Y{base + i + 1}" for i in range(8)}
-        cn[2] = "V24_OUT"
+        cn[2] = "VOUT_IN"
         cn[1] = "COM_OUT"
         sh.place("Connector:Screw_Terminal_01x10", ref("J", 500), f"OUT {base + 1}-{base + 8}", bx + 60 * k, by + 20,
                  0, cn, footprint=fp_ok(tb(10)))
     sh.text(bx - 10, by + 60, "Loc / bao ve nguon ngo ra", 1.8)
-    sh.place("Device:D_TVS", ref("D", 500), "SMBJ33A", bx, by + 85, 90, {2: "V24_OUT", 1: "COM_OUT"}, footprint=fp_ok(DSMB))
+    # PTC chan dong khi dau nguoc V+/COM (diode dap + diode than MOSFET se ngan mach nguon tai)
+    sh.place("Device:Polyfuse", ref("F", 500), "PTC 0.5A/60V (1812)", bx + 10, by + 70, 90,
+             {1: "VOUT_IN", 2: "V24_OUT"}, footprint=fp_ok("Fuse:Fuse_1812_4532Metric"))
+    sh.place("Device:D_TVS", ref("D", 500), "SMBJ33CA", bx, by + 85, 90, {2: "V24_OUT", 1: "COM_OUT"}, footprint=fp_ok(DSMB))
     C(sh, 500, "10uF/50V", bx + 15, by + 85, "V24_OUT", "COM_OUT", fp=C1206)
     C(sh, 500, "100nF/50V", bx + 25, by + 85, "V24_OUT", "COM_OUT", fp=C0805)
     return sh
@@ -342,18 +345,20 @@ def sheet_outputs():
 
 # =================================================================== ANALOG
 def ai_channel(sh, n, X, Y):
-    """Chi 4-20mA: TVS 5V -> shunt 120R 0.1% (20mA -> 2.40V) -> loc 4.7k/100nF -> ADC (khong PTC)."""
+    """Chi 4-20mA: PTC 50mA -> TVS 5V -> shunt 120R 0.1% (20mA -> 2.40V) -> loc 4.7k/100nF -> ADC."""
     X, Y = kisch.snap(X), kisch.snap(Y)
     k = n - 1
+    sh.place("Device:Polyfuse", f"F{701 + k}", "PTC 50mA/30V", X + 2.54, Y, 90,
+             {1: f"AI{n}_IN", 2: f"AI{n}_P"}, footprint=fp_ok(PTC1206))
     tvs = sh.place("Device:D_TVS", f"D{701 + k}", "SMF5.0CA", X + 15.24, Y + 3.81, 90, {1: "GND"},
                    footprint=fp_ok(SOD123F))
-    rsh = sh.place("Device:R", f"R{701 + 4 * k}", "120 0.1% 25ppm", X + 22.86, Y + 3.81, 0, {2: "GND"},
-                   footprint=fp_ok(R1206))
+    rsh = sh.place("Device:R", f"R{701 + 4 * k}", "120 0.1% 25ppm 1W", X + 22.86, Y + 3.81, 0, {2: "GND"},
+                   footprint=fp_ok("Resistor_SMD:R_2512_6332Metric"))
     rf = sh.place("Device:R", f"R{704 + 4 * k}", "4.7k", X + 30.48, Y, 90, {}, footprint=fp_ok(R0603))
     cf = sh.place("Device:C", f"C{701 + k}", "100nF", X + 38.1, Y + 3.81, 0, {2: "GND"}, footprint=fp_ok(C0603))
     sh.path(tvs.p(2), rsh.p(1))
     sh.path(rsh.p(1), rf.p(1))
-    sh.label_at(f"AI{n}_IN", *rsh.p(1), (0, -1))
+    sh.label_at(f"AI{n}_P", *rsh.p(1), (0, -1))
     sh.path(rf.p(2), cf.p(1))
     end = sh.path(cf.p(1), (X + 45.72, Y))
     sh.label_at(f"AI{n}_ADC", *end, (1, 0))
@@ -370,7 +375,7 @@ def sheet_analog():
     sh.place("Connector:Screw_Terminal_01x10", "J701", "AI 1-10 (4-20mA)", 250, 60, 0,
              {i + 1: f"AI{i + 1}_IN" for i in range(10)}, footprint=fp_ok(tb(10)), mirror="y")
     sh.text(225, 105, "Nguon cap cho cam bien 2 day (24V loop) + chan chung GND", 1.5)
-    sh.place("Device:Polyfuse", "F711", "MF-MSMF050-2 0.5A/60V", 250, 125, 90, {1: "+24V", 2: "V24_LOOP"},
+    sh.place("Device:Polyfuse", "F711", "PTC 0.5A/60V (1812)", 250, 125, 90, {1: "+24V", 2: "V24_LOOP"},
              footprint=fp_ok("Fuse:Fuse_1812_4532Metric"))
     sh.place("Connector:Screw_Terminal_01x06", "J703", "AI PWR/COM", 250, 150, 0,
              {1: "V24_LOOP", 2: "V24_LOOP", 3: "V24_LOOP", 4: "GND", 5: "GND", 6: "GND"},

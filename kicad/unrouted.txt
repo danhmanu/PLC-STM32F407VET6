@@ -1,27 +1,11 @@
-# 26 ket noi chua di day (can di tay trong PCB Editor)
-Pad 1 [/Nguon 24VDC/VIN_RAW] of F101 on F.Cu <-> PTH pad 1 [/Nguon 24VDC/VIN_RAW] of J101
-Pad 20 [GND] of U200 on F.Cu <-> Pad 2 [GND] of C204 on B.Cu
-Zone 'GND_F.Cu' [GND] on F.Cu, priority 0 <-> Zone 'GND_F.Cu' [GND] on F.Cu, priority 0
-Track [+3V3] on F.Cu, length 0.4551 mm <-> Track [+3V3] on B.Cu, length 8.4683 mm
-Pad 6 [+3V3] of U200 on F.Cu <-> Pad 11 [+3V3] of U200 on F.Cu
-Track [+3V3] on F.Cu, length 0.5500 mm <-> Pad 6 [+3V3] of U200 on F.Cu
-Track [+3V3] on B.Cu, length 0.8750 mm <-> Track [+3V3] on B.Cu, length 1.8031 mm
-Track [+3V3] on F.Cu, length 0.8807 mm <-> Track [+3V3] on F.Cu, length 0.8807 mm
-Track [+3V3] on B.Cu, length 1.9260 mm <-> Track [+3V3] on B.Cu, length 1.7500 mm
-Via [+3V3] on F.Cu - B.Cu <-> Track [+3V3] on F.Cu, length 1.2352 mm
-Pad 2 [UART1_RX] of U302 on F.Cu <-> Pad 69 [UART1_RX] of U200 on F.Cu
-Pad 3 [UART1_TX] of U302 on F.Cu <-> Pad 68 [UART1_TX] of U200 on F.Cu
-Pad 2 [VBUS] of D106 on F.Cu <-> Track [VBUS] on F.Cu, length 0.7402 mm
-Pad 59 [/MCU STM32F407VET6/LED_RUN] of U200 on F.Cu <-> Pad 1 [/MCU STM32F407VET6/LED_RUN] of R203 on F.Cu
-Track [+24V] on F.Cu, length 7.7210 mm <-> Pad 5 [+24V] of U101 on F.Cu
-Pad 1 [DO1] of R501 on F.Cu <-> Pad 98 [DO1] of U200 on F.Cu
-Pad B9 [/USB nap code/VBUS_C] of J301 on F.Cu <-> Pad A9 [/USB nap code/VBUS_C] of J301 on F.Cu
-Pad 1 [/USB nap code/VBUS_C] of F301 on B.Cu <-> Pad B9 [/USB nap code/VBUS_C] of J301 on F.Cu
-Pad A5 [/USB nap code/CC1] of J301 on F.Cu <-> Pad 1 [/USB nap code/CC1] of R301 on F.Cu
-Pad 1 [/Nguon 24VDC/BUCK_CB] of C107 on B.Cu <-> Track [/Nguon 24VDC/BUCK_CB] on F.Cu, length 6.8648 mm
-Track [NRST] on B.Cu, length 8.3494 mm <-> Pad 14 [NRST] of U200 on F.Cu
-Track [AI5_ADC] on B.Cu, length 1.8000 mm <-> Pad 15 [AI5_ADC] of U200 on F.Cu
-Track [AI6_ADC] on B.Cu, length 1.8000 mm <-> Pad 16 [AI6_ADC] of U200 on F.Cu
-Pad 18 [AI8_ADC] of U200 on F.Cu <-> Pad 2 [AI8_ADC] of R732 on B.Cu
-Pad 53 [ETH_MISO] of U200 on F.Cu <-> PTH pad 12 [ETH_MISO] of J401
-Pad 54 [ETH_MOSI] of U200 on F.Cu <-> PTH pad 3 [ETH_MOSI] of J401
+# 8 ket noi chua di day - can noi tay trong PCB Editor (router Interactive, che do Shove)
+# toa do theo goc board (mm, goc tren-trai = 0,0)
+
+GND                    U200.99 (F.Cu, 38.5/45.3), C208.2 (B.Cu, 38.8/45.3)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+GND                    R717.2 (F.Cu, 39.8/64.6), C703.2 (B.Cu, 40.7/66.5), C702.2 (B.Cu, 37.3/66.5)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+GND                    R725.2 (F.Cu, 7.4/68.9), C709.2 (B.Cu, 6.7/68.4)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+GND                    C704.2 (B.Cu, 44.1/66.5)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+GND                    C213.2 (B.Cu, 51.7/50.5)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+GND                    C301.2 (B.Cu, 13.3/39.4)  | pad GND bi day net khac vay kin -> keo day ngan + via xuong vung GND
+Q1_B                   R304.2 (F.Cu, 11.8/50.7)  | R304.2 -> Q301.1 (B cua transistor auto-boot)
+AI7_ADC                U200.17 (F.Cu, 36.3/55.0)  | chan 17 U200 bi day AI6/AI8 kep -> dung Shove de noi toi R728/C707

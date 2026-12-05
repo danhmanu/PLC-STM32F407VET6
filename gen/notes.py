@@ -33,14 +33,15 @@ def blk(sh, refs, title, items, width=95, at=None):
 # ----------------------------------------------------------------------------- ROOT
 def root(sh):
     lines = _wrap([
-        "• Nguồn 24VDC → bảo vệ (PTC, chống ngược, TVS) + lọc nhiễu → buck 5V → LDO 3.3V; +3.3VA riêng cho ADC.",
+        "• Nguồn 24VDC → bảo vệ (PTC, TVS, chống ngược) + lọc LC → buck LM2596HVS-5.0 → LDO 3.3V; +3.3VA riêng "
+        "cho ADC.",
         "• MCU STM32F407VET6 (168MHz): 16 ngõ ra DO1–DO16, 10 ngõ vào 4–20mA (ADC 12-bit, VREF 3.000V), "
         "SPI2 → W5500.",
         "• Ethernet: module W5500 Lite (có sẵn RJ45): Modbus TCP cổng 502, tối đa 8 kết nối. Coil 00001–00016 = DO1–DO16; "
         "Input Register 30001–30010 = AI1–AI10.",
         "• USB-C + CH340C: nạp chương trình qua bootloader UART (tự vào boot bằng DTR/RTS), cổng debug.",
         "• 16 ngõ ra: opto PC817 (cách ly 5kV) + MOSFET 60V/2.5A, kiểu sink, nguồn tải V+/COM riêng 12–30V.",
-        "• 10 ngõ vào 4–20mA: TVS + shunt 120Ω + lọc RC; J703 cấp 24V (PTC 0.5A) nuôi cảm biến 2 dây.",
+        "• 10 ngõ vào 4–20mA: PTC 50mA + TVS + shunt 120Ω + lọc RC; J703 cấp 24V (PTC 0.5A) nuôi cảm biến 2 dây.",
         "• Ghi chú chi tiết (tác dụng, cách tính giá trị) đặt ngay cạnh từng linh kiện ở các trang con.",
     ], 360, 1.6)
     sh.note(30, 125, "TỔNG QUAN HỆ THỐNG – PLC STM32F407 + W5500 (Modbus TCP)", lines, size=1.6, width=360)
@@ -48,41 +49,43 @@ def root(sh):
 
 # ----------------------------------------------------------------------------- POWER
 def power(sh):
-    blk(sh, ["J101", "F101", "D101", "D102", "L101", "C101", "C102", "FB101", "C103", "C104"],
+    blk(sh, ["J101", "F101", "D101", "D102", "C101", "C102", "FB101", "C103", "C104"],
         "KHỐI VÀO 24VDC – BẢO VỆ & LỌC NHIỄU",
-        ["Cầu chì → chống ngược → TVS → lọc common-mode → lọc LC → +24V cho toàn board."])
-    near(sh, ["F101"], ["F101 PTC 0.5A/60V: tự ngắt khi chập/quá tải, tự phục hồi. I_hold > tải ≈ 0.1A (buck) "
-                        "+ 0.25A (cảm biến) = 0.35A."])
-    near(sh, ["D101"], ["D101 SS110 (Schottky 100V): chống cấp ngược cực. Sụt ≈ 0.5V → P ≈ 0.5V × 0.35A ≈ 0.18W."])
-    near(sh, ["D102"], ["D102 TVS SMBJ33CA: kẹp xung sét/ESD. V_standoff 33V > 28.8V (24V+20%); "
-                        "V_clamp ≈ 53V < 60V (Vin max U101)."])
-    near(sh, ["L101"], ["L101 cuộn lọc common-mode: chặn nhiễu đồng pha trên cả 2 dây nguồn (cáp dài, biến tần)."])
-    near(sh, ["C101", "C102"], ["C101 47µF tụ hóa: dự trữ; ESR dập dao động LC khi cắm nóng. "
+        ["PTC → TVS → chống ngược → lọc LC → +24V cho toàn board. Không dùng cuộn common-mode: board không có "
+         "cực PE (đất vỏ) nên CMC gần như không có tác dụng; cần đạt EMC thì thêm cực PE + tụ Y."])
+    near(sh, ["F101"], ["F101 PTC 1.1A/33V: tự ngắt khi chập/quá tải, tự phục hồi. Tải ≈ 0.1A (buck) + 0.25A "
+                        "(cảm biến) = 0.35A; I_hold giảm còn ~0.75A ở 70°C → vẫn dư."])
+    near(sh, ["D102"], ["D102 TVS SMBJ33CA đặt TRƯỚC diode: kẹp cả xung dương và âm. V_standoff 33V > 28.8V "
+                        "(24V+20%); V_clamp ≈ 53V < 60V (Vin max U101)."])
+    near(sh, ["D101"], ["D101 SS310 (Schottky 100V/3A): chống cấp ngược cực. P ≈ 0.55V × 0.35A ≈ 0.2W."])
+    near(sh, ["C101", "C102"], ["C101 47µF/63V tụ hóa: dự trữ; ESR dập dao động LC khi cắm nóng. "
                                 "C102 1µF gốm: lọc cao tần."])
-    near(sh, ["FB101", "C103", "C104"], ["FB101 + C103 10µF + C104 100nF: lọc LC thông thấp, chặn nhiễu 2.1MHz "
-                                         "của buck dội ngược ra dây nguồn."])
+    near(sh, ["FB101", "C103", "C104"], ["FB101 + C103 10µF + C104 100nF: lọc LC, chặn hài cao tần (MHz) của "
+                                         "buck dội ngược ra dây nguồn."])
     near(sh, ["R101", "D103"], ["LED nguồn: I = (24V − 2V)/4.7kΩ ≈ 4.7mA; P_R = 22²/4.7k ≈ 0.1W → R 1206."])
 
-    blk(sh, ["C105", "C106", "U101", "C107", "D104", "L102", "C108", "C109"],
-        "BUCK 24V → 5V (LMR16006Y, 0.6A, f_sw = 2.1MHz)",
-        ["Hạ áp hiệu suất ~85%; D = Vout/Vin = 5/24 ≈ 0.21."])
-    near(sh, ["C105", "C106"], ["C105 2.2µF/50V + C106 100nF: tụ ngõ vào cấp dòng xung cho khóa đóng cắt, "
-                                "đặt sát VIN–GND."])
-    near(sh, ["U101"], ["~SHDN nối VIN → luôn chạy. FB nối thẳng ngõ ra (bản 5V cố định, không cần cầu chia)."])
-    near(sh, ["C107"], ["C107 100nF: tụ bootstrap lái MOSFET phía cao (datasheet)."])
-    near(sh, ["D104"], ["D104 SS16 (60V/1A): diode thả trôi, dẫn dòng cuộn cảm khi khóa ngắt."])
-    near(sh, ["L102"], ["L102 10µH: ΔI = (Vin−Vout)·D/(L·f) = 19V × 0.21/(10µH × 2.1MHz) ≈ 0.19A "
-                        "(≈ 30% I_out). I_sat ≥ 0.6 + ΔI/2 ≈ 0.7A."])
-    near(sh, ["C108", "C109"], ["C108, C109 22µF: gợn áp ΔV ≈ ΔI/(8·f·C) = 0.19/(8 × 2.1MHz × 44µF) ≈ 0.26mV."])
+    blk(sh, ["C105", "C106", "U101", "D104", "L101", "C107", "C108"],
+        "BUCK 24V → 5V (LM2596HVS-5.0, vào tới 60V, f_sw = 150kHz)",
+        ["IC rất phổ biến, bản HV chịu 60V (bản thường chỉ 40V – KHÔNG dùng). Hiệu suất ~80%; "
+         "D = 5/24 ≈ 0.21."])
+    near(sh, ["C105", "C106"], ["C105 47µF/63V + C106 100nF: tụ ngõ vào cấp dòng xung, đặt sát VIN–GND."])
+    near(sh, ["U101"], ["~ON/OFF nối GND → luôn chạy. FB nối thẳng ngõ ra (bản 5V cố định). Tab TO-263 = GND, "
+                        "đổ đồng tản nhiệt."])
+    near(sh, ["D104"], ["D104 SS310 (100V/3A): diode thả trôi, dẫn dòng cuộn cảm khi khóa ngắt; 100V > V_clamp 53V."])
+    near(sh, ["L101"], ["L101 33µH (CDRH127/SMD1260, loại dùng trong module LM2596): ΔI = (Vin−Vout)·D/(L·f) "
+                        "= 19V × 0.21/(33µH × 150kHz) ≈ 0.8A; tải nhẹ chạy gián đoạn (DCM) vẫn ổn định. "
+                        "I_sat ≥ 0.4 + ΔI/2 ≈ 0.8A → loại 3A dư nhiều."])
+    near(sh, ["C107", "C108"], ["C107 220µF low-ESR: LM2596 cần ESR để ổn định vòng hồi tiếp (datasheet). Gợn "
+                                "≈ ΔI·ESR ≈ 0.8A × 0.15Ω ≈ 120mV, LDO phía sau lọc tiếp. C108 100nF lọc cao tần."])
     near(sh, ["D105", "D106"], ["D105, D106 SS14: OR nguồn – lấy 5V từ buck hoặc USB (nạp code khi chưa có 24V), "
                                 "chặn dòng chảy ngược."])
 
-    blk(sh, ["C110", "U102", "C111", "C112"], "LDO 5V → 3.3V (AMS1117-3.3)",
+    blk(sh, ["C109", "U102", "C110", "C111"], "LDO 5V → 3.3V (AMS1117-3.3)",
         ["Tải 3.3V ≈ 260–300mA: STM32 ~100mA + W5500 ~130mA + CH340 + LED."])
     near(sh, ["U102"], ["Vin ≈ 4.65V ≥ 3.3V + 1.1V (dropout). P = (4.65 − 3.3) × 0.3A ≈ 0.4W → SOT-223 chịu được."])
-    near(sh, ["C110", "C111", "C112"], ["C110 10µF vào; C111 22µF ra (AMS1117 cần ≥ 22µF để ổn định); "
-                                        "C112 100nF lọc cao tần."])
-    near(sh, ["FB102", "C113", "C114"], ["FB102 (600Ω@100MHz) + C113 + C114: tách +3.3VA sạch cho VDDA, REF3030."])
+    near(sh, ["C109", "C110", "C111"], ["C109 10µF vào; C110 22µF ra (AMS1117 cần ≥ 22µF để ổn định); "
+                                        "C111 100nF lọc cao tần."])
+    near(sh, ["FB102", "C112", "C113"], ["FB102 (600Ω@100MHz) + C112 + C113: tách +3.3VA sạch cho VDDA, REF3030."])
     near(sh, ["R102", "D107"], ["LED 3.3V: I = (3.3V − 2.0V)/1kΩ ≈ 1.3mA."])
 
 
@@ -104,7 +107,7 @@ def mcu(sh):
                                  "bootloader UART."])
     near(sh, ["R202"], ["BOOT1 (PB2) = 0 qua R202 10k → chọn bootloader hệ thống."])
     near(sh, ["R203", "D201", "R204", "D202"], ["LED RUN/ERR: I = (3.3V − 2.0V)/1kΩ ≈ 1.3mA (GPIO ≤ 25mA)."])
-    near(sh, ["J201"], ["SWD (ST-Link): nạp và gỡ lỗi; VTref báo mức 3.3V."])
+    near(sh, ["J201"], ["SWD 1×5 2.54mm (3V3, SWDIO, SWCLK, GND, NRST): cắm thẳng dây ST-Link V2 để nạp, gỡ lỗi."])
 
 
 # ----------------------------------------------------------------------------- USB
@@ -155,10 +158,12 @@ def outputs(sh):
                                 "≥ 4.5V → V+ ≥ 10V). I_opto = 24V/20k = 1.2mA < 2.2mA → bão hòa."], width=46)
     near(sh, ["Q501"], ["MOSFET 60V/2.5A, R_on≈0.1Ω: P = 0.5²×0.1 = 25mW (relay 0.5A); tắt τ≈R_g·C_iss≈3µs."],
          width=36, at=(97.0, 30.0))
-    near(sh, ["D501"], ["SS16: dập xung ngược L·di/dt của cuộn relay về V+."], width=40)
+    near(sh, ["D501"], ["SS14: dập xung ngược L·di/dt của cuộn relay về V+."], width=40)
     near(sh, ["R504", "D502"], ["LED Qn: I = (24V − 2V)/10kΩ ≈ 2.2mA – báo trạng thái ngõ ra thực."], width=45)
-    near(sh, ["D533", "C501", "C502"], ["D533 TVS 33V + C501 10µF/50V + C502 100nF: bảo vệ và lọc nguồn tải V+."],
-         width=55)
+    near(sh, ["F501"], ["F501 PTC 0.5A: đấu ngược V+/COM thì diode dập + diode thân MOSFET ngắn mạch nguồn tải "
+                        "→ PTC ngắt. Dòng tải KHÔNG qua F501 (tải về COM), chỉ dòng LED/opto/dập xung."], width=55)
+    near(sh, ["D533", "C501", "C502"], ["D533 TVS SMBJ33CA (2 chiều) + C501 10µF/50V + C502 100nF: bảo vệ và lọc "
+                                        "nguồn tải V+."], width=55)
     near(sh, ["J501", "J502"], ["Nguồn relay 12–30V vào V+ (chân 2) / COM (chân 1). Tải nối giữa V+ và Yn. "
                                 "KHÔNG nối COM với GND board (mất cách ly). Giới hạn 30V: Vceo PC817 = 35V."],
          width=70)
@@ -166,16 +171,17 @@ def outputs(sh):
 
 # ----------------------------------------------------------------------------- ANALOG
 def analog(sh):
-    blk(sh, ["D701", "R701", "R704", "C701"], "KÊNH 4–20mA (10 kênh giống nhau)",
+    blk(sh, ["F701", "D701", "R701", "R704", "C701"], "KÊNH 4–20mA (10 kênh giống nhau)",
         ["Firmware: I(mA) = raw/4095 × 3000mV/120Ω. Dải 4–20mA ≈ 2600 mức ADC."], width=80)
-    near(sh, ["D701"], ["TVS SMF5.0CA: kẹp xung/quá áp > 5V. Không có cầu chì: đấu nhầm 24V vào AIn → "
-                        "200mA, 4.8W → cháy shunt."], width=55)
-    near(sh, ["R701"], ["Shunt 120Ω 0.1%: V = I·R; R ≤ 3.0V/24mA = 125Ω → 120Ω. 4mA → 0.48V, 20mA → 2.40V; "
-                        "P = 48mW."], width=55)
+    near(sh, ["F701"], ["F701 PTC 50mA: đấu nhầm 24V vào AIn → 200mA → PTC ngắt sau ~1s, tự phục hồi. Sụt áp "
+                        "thêm ≤ 24mA × ~50Ω ≈ 1.2V trên vòng, không ảnh hưởng phép đo (đo dòng)."], width=55)
+    near(sh, ["D701"], ["TVS SMF5.0CA: kẹp xung/quá áp > 5V (đặt sau PTC để PTC hạn dòng qua TVS)."], width=55)
+    near(sh, ["R701"], ["R701 (shunt mọi kênh) 120Ω 0.1% 2512 1W: R ≤ 3.0V/24mA = 125Ω. 4mA → 0.48V, "
+                        "20mA → 2.40V. Gói 1W chịu được 4.8W ~1s chờ PTC ngắt."], width=42, at=(30, 262))
     near(sh, ["R704", "C701"], ["RC 4.7k/100nF: f_c = 1/(2πRC) ≈ 340Hz; hạn dòng vào ADC ≈ 1mA khi quá áp."],
          width=50)
-    near(sh, ["J701"], ["J701: AI1–AI10 nối thẳng vào kênh (đã bỏ cầu chì từng kênh)."], width=50)
-    near(sh, ["F711"], ["F711 PTC 0.5A/60V (MF-MSMF050-2): bảo vệ nguồn 24V nuôi cảm biến; "
+    near(sh, ["J701"], ["J701: AI1–AI10 vào kênh qua PTC 50mA từng kênh."], width=50)
+    near(sh, ["F711"], ["F711 PTC 0.5A/60V: bảo vệ nguồn 24V nuôi cảm biến; "
                         "10 × 24mA = 240mA < 0.5A."], width=55)
     near(sh, ["J703"], ["Cảm biến 2 dây: V24_LOOP → (+) → (−) → AIn. 4 dây: ngõ ra mA → AIn, 0V cảm biến → GND."],
          width=55)

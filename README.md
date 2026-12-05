@@ -10,6 +10,7 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
 | `kicad/*.kicad_sch` | 6 trang mạch con (xem bảng dưới) |
 | `kicad/PLC_STM32_Modbus.pdf` | Bản in PDF toàn bộ mạch |
 | `kicad/BOM.csv` | Danh sách linh kiện (gom theo giá trị + footprint) |
+| `kicad/DatHang.csv` | Danh sách đặt hàng: mã mua cụ thể, SL/bo, SL đặt có dự phòng, ghi chú (tạo bằng `python gen/order.py <số bo>`) |
 | `kicad/erc.rpt` | Báo cáo ERC |
 | `kicad/PLC_STM32_Modbus.kicad_pcb` | Mạch in 2 lớp 100×80mm |
 | `kicad/fab/` | File sản xuất: Gerber + khoan (zip), file gắp đặt 2 mặt, PDF từng lớp, ảnh 3D |
@@ -22,12 +23,12 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
 
 | Trang | Nội dung chính |
 |---|---|
-| **Nguồn 24VDC** | PTC MF‑MSMF050 (0.5A/60V) → diode chống ngược SS110 → TVS SMBJ33CA → cuộn lọc common‑mode TDK ACM7060 → ferrite 3A + 47µF/10µF → **+24V**. Buck **LMR16006Y** (vào tới 60V) → 5V. Diode OR với VBUS của USB → **AMS1117‑3.3** → +3V3. Ferrite tách riêng **+3.3VA** cho ADC |
-| **MCU** | STM32F407VET6, thạch anh 8MHz, **REF3030 (3.000V) làm VREF+**, nút RESET/BOOT, cổng SWD 10 chân, LED RUN/ERR |
-| **USB nạp code** | USB‑C, USBLC6 chống tĩnh điện, polyfuse 500mA, **CH340C → USART1** (cổng bootloader của STM32), mạch tự vào bootloader bằng DTR/RTS (2×MMBT3904 + MMBT3906), jumper AUTO‑BOOT |
+| **Nguồn 24VDC** | PTC 1.1A/33V (1812) → TVS SMBJ33CA → diode chống ngược SS310 → 47µF/63V + ferrite 2A + 10µF → **+24V** (không dùng cuộn common‑mode vì board không có cực PE). Buck **LM2596HVS‑5.0** (TO‑263‑5, vào tới 60V, 150kHz, cuộn 33µH CDRH127, tụ 220µF) → 5V. Diode OR với VBUS của USB → **AMS1117‑3.3** → +3V3. Ferrite tách riêng **+3.3VA** cho ADC |
+| **MCU** | STM32F407VET6, thạch anh 8MHz, **REF3030 (3.000V) làm VREF+**, nút RESET/BOOT (tact 6×6 SMD), cổng SWD 1×5 2.54mm (cắm thẳng ST‑Link V2), LED RUN/ERR |
+| **USB nạp code** | USB‑C (HRO TYPE‑C‑31‑M‑12), USBLC6 chống tĩnh điện, polyfuse 500mA, **CH340C → USART1** (cổng bootloader của STM32), mạch tự vào bootloader bằng DTR/RTS (2×MMBT3904 + MMBT3906), jumper AUTO‑BOOT |
 | **Ethernet** | **Module W5500 Lite** (J401, có sẵn W5500 + thạch anh + biến áp + RJ45), cắm qua 2 hàng socket 1×6. Trên board chỉ còn tụ 10µF + 100nF cho 3V3 module và 2 trở kéo lên 10k cho INT/RST – Modbus TCP |
-| **16 ngõ ra transistor** | Mỗi kênh: opto **PC817 (SMD‑4, cách ly 5000 Vrms)** → **MOSFET DMN6075S (60V/2.5A)**, diode dập SS16, LED báo phía tải. Kiểu ngõ ra **sink (NPN)**: tải đấu giữa V+ và Yn |
-| **10 ngõ vào analog (chỉ 4–20mA)** | Mỗi kênh: TVS SMF5.0CA, **shunt 120Ω 0.1% 25ppm**, lọc RC 4.7k/100nF vào ADC (không có cầu chì từng kênh). Cầu đấu J703 cấp nguồn 24V nuôi cảm biến 2 dây, qua PTC F711 **0.5A/60V (MF‑MSMF050‑2, gói 1812)** |
+| **16 ngõ ra transistor** | Mỗi kênh: opto **PC817 (SMD‑4, cách ly 5000 Vrms)** → **MOSFET SI2308 (60V/2A, SOT‑23 GSD, Vgs≈12V qua cầu 10k/10k)**, diode dập SS14 (SOD‑123FL), LED báo phía tải. Kiểu ngõ ra **sink (NPN)**: tải đấu giữa V+ và Yn. Nguồn tải V+ qua PTC F501 0.5A + TVS 2 chiều SMBJ33CA (chống đấu ngược V+/COM) |
+| **10 ngõ vào analog (chỉ 4–20mA)** | Mỗi kênh: **PTC 50mA** (F701…F710), TVS SMF5.0CA, **shunt 120Ω 0.1% 2512 1W**, lọc RC 4.7k/100nF vào ADC. Cầu đấu J703 cấp nguồn 24V nuôi cảm biến 2 dây, qua PTC F711 **0.5A/60V (gói 1812)** |
 
 ## Cách đọc sơ đồ
 
@@ -68,9 +69,9 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
 | AI1…AI10 | PA0, PA1, PA2, PA3, PC0, PC1, PC2, PC3, PC4, PC5 (ADC1, 12‑bit) |
 | Module W5500 Lite (SPI2, tối đa 21MHz) | PB12 = CS, PB13 = SCK, PB14 = MISO, PB15 = MOSI, PD8 = RST, PD9 = INT |
 | USB/CH340C (USART1) | PA9 = TX, PA10 = RX |
-| SWD | PA13 = SWDIO, PA14 = SWCLK, PB3 = SWO |
+| SWD | PA13 = SWDIO, PA14 = SWCLK |
 | LED | PD12 = RUN, PD13 = ERR |
-| Còn trống | PA4–PA8, PA11, PA12, PA15, PB0, PB1, PB10, PB11, PC6–PC15, PD10, PD11, PD14, PD15, PE2–PE15 (đã đánh dấu NC) |
+| Còn trống | PA4–PA8, PA11, PA12, PA15, PB0, PB1, PB3, PB10, PB11, PC6–PC15, PD10, PD11, PD14, PD15, PE2–PE15 (đã đánh dấu NC) |
 
 ## Ngõ vào analog 4–20mA – công thức đổi
 
@@ -84,7 +85,7 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
   - **4 dây:** ngõ ra mA của cảm biến → AIn; chân 0V của cảm biến → GND (J703).
 - **Firmware:** `I(mA) = raw / 4095 × 3000 / 120`. Nên hiệu chuẩn offset/gain cho từng kênh và lưu vào Holding Register.
 - **Bảo vệ:** TVS 5V kẹp xung/quá áp; trở 4.7k giới hạn dòng vào chân ADC ở khoảng 1mA.
-- ⚠️ **Không có cầu chì từng kênh:** nếu đấu nhầm 24V thẳng vào chân AI, dòng 24V/120Ω = 200mA (4.8W) sẽ **cháy shunt 120Ω và TVS** của kênh đó. Chân ADC vẫn an toàn. Kiểm tra kỹ dây trước khi cấp điện.
+- **Đấu nhầm 24V vào chân AI:** dòng 24V/120Ω = 200mA → PTC 50mA của kênh ngắt sau khoảng 1s và tự phục hồi khi gỡ lỗi. Shunt dùng gói 2512 1W để chịu được 4.8W trong khoảng thời gian đó. PTC làm sụt thêm ≈ 1.2V trên vòng ở 24mA, không ảnh hưởng phép đo.
 
 ## Ngõ ra transistor
 
@@ -102,7 +103,7 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
    - Thả cả hai.
    - Có thể dùng `stm32flash` với tùy chọn `-i` (chuỗi GPIO DTR/RTS), hoặc script Python + pyserial.
 3. **Thủ công**: giữ **BOOT**, bấm rồi nhả **RESET**, sau đó nhả BOOT. Tiếp theo nạp bằng **STM32CubeProgrammer** (UART) hoặc Arduino IDE (STM32duino, upload method “Serial”).
-4. Cổng SWD (ST‑Link) để debug.
+4. Cổng SWD 1×5 2.54mm (3V3, SWDIO, SWCLK, GND, NRST): cắm thẳng dây ST‑Link V2 để nạp và debug.
 
 ## Bảng địa chỉ Modbus TCP gợi ý (cổng 502)
 
@@ -122,8 +123,11 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
 - **Cạnh trên – phía tải (cách ly):** cầu đấu ngõ ra J501/J502, bước 3.81mm. Từ trái sang phải: Y1…Y8, V+, COM | Y9…Y16, V+, COM. Ở giữa hai cầu đấu là TVS + tụ lọc nguồn relay.
 - **Cạnh dưới:** J701 (AI1…AI10, 4–20mA), J703 (24V loop ×3, GND ×3), J101 (24VDC IN: +, −).
 - **Cạnh trái:** USB‑C nạp code. **Cạnh phải:** module W5500 Lite, cổng LAN chĩa ra ngoài mép board (nhô ~2.5mm).
-- **Bên trong:** MCU ở giữa, module Ethernet bên phải, khối nguồn ở góc dưới phải (dịch xuống 1.2mm để nhường chỗ cho module), analog ở góc dưới trái. 4 lỗ bắt vít M3 ở 4 góc.
-- **Mặt dưới** chỉ có tụ/trở nhỏ (tụ lọc ngay dưới chân nguồn IC, cầu chia analog, cổng SWD) → cần **lắp ráp SMT 2 mặt**.
+- **Bên trong:** MCU ở giữa, module Ethernet bên phải. Hàng nút RESET/BOOT, cổng SWD 1×5 và LED RUN/ERR nằm giữa MCU và module.
+- **Khối nguồn (góc dưới phải):** PTC F101 → TVS D102 → Schottky D101 → ferrite FB101 sát J101; LM2596HVS (TO‑263‑5), cuộn 33µH 12×12mm, tụ hóa C105/C107/C101, AMS1117. C106 100nF đặt ngay dưới chân VIN của LM2596 (mặt dưới).
+- **Analog (góc dưới trái):** 10 shunt 120Ω 2512 (2 hàng), TVS SMF5.0CA; PTC F701…F710, cầu chia và tụ lọc ở mặt dưới.
+- 4 lỗ bắt vít M3 ở 4 góc.
+- **Mặt dưới** chỉ có tụ/trở/PTC nhỏ (tụ lọc ngay dưới chân nguồn IC, khối analog, tụ nguồn) → cần **lắp ráp SMT 2 mặt**.
 
 ### Lắp module W5500 Lite
 
@@ -140,7 +144,7 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
   - Vceo của PC817 là 35V, nên **nguồn relay tối đa 30V**.
   - Nên dùng PC817 có phân hạng CTR (B/C) cho chắc chắn.
 - **Footprint:** SMDIP‑4 W9.53mm (bản chân cánh, mã đuôi "S", ví dụ PC817XNNSZ0F hoặc EL817S). Mỗi kênh một opto, đặt vắt qua rãnh cách ly; khoảng cách giữa hai hàng pad ≈ 7.5mm.
-- **Đấu nối:** nguồn relay **+ → V+**, **0V → COM**, cuộn relay đấu giữa **V+** và **Yn**. Diode dập SS16 đã có sẵn trên board.
+- **Đấu nối:** nguồn relay **+ → V+**, **0V → COM**, cuộn relay đấu giữa **V+** và **Yn**. Diode dập SS14 đã có sẵn trên board.
 - **Điện áp relay hỗ trợ: 12–30V** (gate MOSFET được phân áp ≈ ½·V+). Relay 5V không dùng được với bộ trở hiện tại.
 - **Ngõ ra kiểu sink (NPN).** Nếu dùng module relay có sẵn mạch kích, chọn loại kích mức thấp / NPN.
 - **Trên PCB:**
@@ -156,28 +160,33 @@ Mạch nguyên lý KiCad 10 cho bộ PLC: điều khiển qua LAN bằng **Modbu
 | Supply (+3V3, +3.3VA, GND) | 0.3mm | 0.2mm |
 | Power (24V, 5V, VBUS, V24_OUT, COM_OUT, Y1…Y16) | 0.8mm | 0.2mm |
 
-- Via 0.6/0.3mm.
+- Via 0.6/0.3mm. Dây tối thiểu 0.15mm (Freerouting thu hẹp khi luồn giữa chân QFP; JLC làm được ≥ 0.1mm).
+- Mỗi pad SMD của GND/COM_OUT có sẵn 1 via fan‑out sát pad (khóa, đặt trước khi đi dây).
 - Via khâu (stitching) GND và COM_OUT theo lưới 3mm.
 - Dây và via cách mép board ≥ 0.45mm.
 
 ### Trạng thái đi dây – CẦN HOÀN THIỆN TRƯỚC KHI ĐẶT MẠCH
 
-- Freerouting + script đã đi phần lớn dây. **Còn 26 kết nối** cần nối tay; danh sách ở `kicad/unrouted.txt`:
-  - +3V3 (7) và GND (2) quanh chân nguồn STM32.
-  - Tín hiệu: ETH_MOSI, ETH_MISO (MCU → module), UART1_RX/TX, NRST, DO1, LED_RUN, AI5/6/8_ADC.
-  - USB: VBUS_C (2), CC1, VBUS. Nguồn: +24V, VIN_RAW, BUCK_CB.
-- **DRC hiện tại:**
-  - 0 lỗi điện (chập, khoảng cách, lỗ khoan). Không lệch so với sơ đồ nguyên lý.
-  - Còn vài cảnh báo "via hở", là via fan‑out +3V3 dưới STM32, thuộc chính các kết nối +3V3 chưa nối.
-  - Còn cảnh báo silkscreen (chữ chồng nhau).
-- **Cách hoàn thiện:** mở `PLC_STM32_Modbus.kicad_pcb`, dùng Interactive Router (phím **X**) nối từng đường theo ratsnest. Sau đó chạy DRC cho đến khi **Unconnected = 0**.
+- PCB đã đặt lại và đi dây lại toàn bộ theo sơ đồ mới. **Còn 8 kết nối** cần nối tay; danh sách kèm tọa độ ở `kicad/unrouted.txt`:
+  - **GND (6 cụm):** tụ/pad GND bị dây net khác vây kín: U200.99 + C208, R717/C702/C703, R725/C709, C704, C213, C301. Mỗi cụm chỉ cần một đoạn dây ngắn và một via xuống vùng GND.
+  - **Q1_B:** R304.2 → Q301.1 (mạch auto‑boot USB).
+  - **AI7_ADC:** chân 17 của U200 bị dây AI6/AI8 kẹp hai bên. Dùng chế độ **Shove** để đẩy dây và nối tới R728/C707.
+- **DRC hiện tại:** 0 lỗi đồng (không chập, khoảng cách, lỗ khoan, độ rộng dây). Chỉ còn cảnh báo silkscreen (chữ chồng nhau / đè pad).
+- **Cách hoàn thiện:** mở `PLC_STM32_Modbus.kicad_pcb`, dùng Interactive Router (phím **X**, chế độ Shove) nối từng đường theo ratsnest. Sau đó chạy DRC cho đến khi **Unconnected = 0**.
 - ⚠️ **Không gửi Gerber đi sản xuất khi DRC còn báo "unconnected".** Sau khi nối xong, chạy `sh gen/fab.sh` hoặc xuất Gerber trực tiếp trong KiCad.
 
 ### Tái tạo PCB bằng script
 
 ```bash
-"/c/Program Files/KiCad/10.0/bin/python.exe" gen/pcb.py                     # đặt linh kiện + fan-out + rãnh cách ly
-"/c/Program Files/KiCad/10.0/bin/python.exe" gen/finish.py gen/routing/pc817c.ses gen/routing/pc817d.ses   # nạp đường đi dây, đổ đồng, via khâu
+"/c/Program Files/KiCad/10.0/bin/kicad-cli.exe" sch export netlist --format kicadsexpr -o gen/plc.net kicad/PLC_STM32_Modbus.kicad_sch
+"/c/Program Files/KiCad/10.0/bin/python.exe" gen/pcb.py                     # đặt linh kiện + fan-out MCU + rãnh cách ly
+"/c/Program Files/KiCad/10.0/bin/python.exe" gen/place_module.py kicad/PLC_STM32_Modbus.kicad_pcb gen/placed.kicad_pcb
+"/c/Program Files/KiCad/10.0/bin/python.exe" gen/prefan.py gen/placed.kicad_pcb       # via GND/COM_OUT sát từng pad SMD (khóa)
+"/c/Program Files/KiCad/10.0/bin/python.exe" gen/export_dsn.py kicad/freerouting.dsn  # DSN (GND/COM_OUT là plane)
+java -jar freerouting-2.4.1.jar -de kicad/freerouting.dsn -do gen/routing/all.ses -mp 40 --gui.enabled=false   # ~1 giờ
+"/c/Program Files/KiCad/10.0/bin/python.exe" gen/finish.py gen/routing/all.ses        # nạp dây, đổ đồng, via khâu, nối đảo đồng
+NETS="GND;/16 ngo ra transistor/COM_OUT" R=8 CLR=0.21 "/c/Program Files/KiCad/10.0/bin/python.exe" gen/bridge.py   # nối cụm GND còn hở (DRC kiểm tra từng cầu)
+MSYS_NO_PATHCONV=1 "/c/Program Files/KiCad/10.0/bin/python.exe" gen/reroute.py freerouting-2.4.1.jar "<net>" ...  # đi lại vài net (tùy chọn)
 "/c/Program Files/KiCad/10.0/bin/python.exe" gen/make_lib.py                # tạo thư viện riêng PLC (ký hiệu + footprint W5500 Lite)
 "/c/Program Files/KiCad/10.0/bin/python.exe" gen/sync_pcb.py                # đồng bộ PCB theo netlist (thêm/bớt/đổi footprint)
 "/c/Program Files/KiCad/10.0/bin/python.exe" gen/place_module.py kicad/PLC_STM32_Modbus.kicad_pcb   # đặt module ở mép phải
@@ -198,7 +207,7 @@ sh gen/fab.sh                                                                # G
 ## Việc cần kiểm tra / làm tiếp trước khi làm PCB
 
 1. **Module W5500 Lite (J401)**: footprint tự vẽ `PLC:W5500_Lite_Module` theo bản vẽ 23×25mm (2 hàng 1×6, bước 2.54mm, hai hàng cách nhau 20.32mm). **In footprint tỉ lệ 1:1 và đặt module thật lên để đối chiếu** trước khi đặt mạch. Module cấp nguồn 3.3V (W5500 + PHY ≈ 130–150mA).
-2. **Cuộn lọc common‑mode**: TDK ACM7060‑701‑2PL. Kiểm tra lại dòng định mức và thứ tự chân 1‑2 / 3‑4 khớp footprint.
-3. **Cuộn cảm buck**: 10µH cho LMR16006Y (2.1MHz). Đối chiếu lại bảng chọn L/C trong datasheet TI.
-4. Footprint của các linh kiện dùng ký hiệu chung (R, C, LED, polyfuse…) đã gán sẵn (0603/0805/1206). Shunt 120Ω tiêu tán 48mW ở 20mA (đã chọn 1206 0.1% 25ppm để ổn định nhiệt).
+2. **PCB: còn 8 kết nối phải nối tay** (xem mục *Trạng thái đi dây* và `kicad/unrouted.txt`). Sau đó chạy DRC và xuất lại Gerber bằng `sh gen/fab.sh`.
+3. **Buck LM2596**: phải mua đúng bản **HVS** (60V). Bản LM2596S thường chỉ chịu 40V, sẽ hỏng khi TVS kẹp xung (~53V). Cuộn 33µH (CDRH127/SMD1260, ghi "330" — đúng loại trong module LM2596 bán sẵn) cần I_sat ≥ 1A, loại thông dụng là 3A; tụ ra 220µF phải là loại low‑ESR (không dùng tụ gốm thay thế, vì LM2596 cần ESR để ổn định).
+4. Footprint của các linh kiện dùng ký hiệu chung (R, C, LED, polyfuse…) đã gán sẵn (0603/0805/1206/1812/2512). PTC 50mA/30V từng kênh AI (gói 1206): kiểm tra điện trở nguội ≤ 50Ω.
 5. Chưa có ngõ vào số (DI). Nếu cần, còn trống PE2–PE14 cho 13 DI cách ly quang.

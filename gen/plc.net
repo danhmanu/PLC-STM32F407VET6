@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "F:\\RX\\Schematic-PCB\\PLC-Modbus-16coil-10inputanalog\\kicad\\PLC_STM32_Modbus.kicad_sch")
-		(date "2026-10-21T11:54:55")
+		(date "2026-12-03T16:58:48")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -55,7 +55,7 @@
 		(sheet
 			(number "2")
 			(name "/Nguon 24VDC/")
-			(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+			(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			(title_block
 				(title "Nguon: loc 24VDC, buck 5V, LDO 3.3V, ref 3.0V")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -103,7 +103,7 @@
 		(sheet
 			(number "3")
 			(name "/MCU STM32F407VET6/")
-			(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+			(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			(title_block
 				(title "Vi dieu khien STM32F407VET6")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -151,7 +151,7 @@
 		(sheet
 			(number "4")
 			(name "/USB nap code/")
-			(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+			(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			(title_block
 				(title "USB-C -> CH340C -> USART1 + mach tu dong vao bootloader")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -199,7 +199,7 @@
 		(sheet
 			(number "5")
 			(name "/Ethernet/")
-			(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+			(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			(title_block
 				(title "Ethernet - module W5500 Lite (Modbus TCP)")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -247,7 +247,7 @@
 		(sheet
 			(number "6")
 			(name "/16 ngo ra transistor/")
-			(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+			(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			(title_block
 				(title "16 ngo ra transistor (sink), cach ly quang")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -295,7 +295,7 @@
 		(sheet
 			(number "7")
 			(name "/10 ngo vao analog/")
-			(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+			(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			(title_block
 				(title "10 ngo vao analog 4-20mA")
 				(company "PLC STM32F407 + W5500 Modbus TCP")
@@ -344,12 +344,12 @@
 	(components
 		(comp
 			(ref "C101")
-			(value "47uF/50V")
-			(footprint "Capacitor_SMD:CP_Elec_6.3x7.7")
+			(value "47uF/63V")
+			(footprint "Capacitor_SMD:CP_Elec_8x10")
 			(description "Polarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:CP_Elec_6.3x7.7")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
@@ -379,9 +379,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "b4b7662a-c90d-4b9a-bb2e-73db111488ad")
+			(tstamps "2c3a2af1-8b97-4b82-9457-91034bb82b60")
 			(units
 				(unit
 					(name "A")
@@ -398,7 +398,7 @@
 		)
 		(comp
 			(ref "C102")
-			(value "1uF/50V")
+			(value "1uF/100V")
 			(footprint "Capacitor_SMD:C_1206_3216Metric")
 			(description "Unpolarized capacitor")
 			(fields
@@ -433,9 +433,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "acc33003-604b-4158-b08e-b14090754412")
+			(tstamps "f30d9a65-035b-4c53-af36-e12f3af78118")
 			(units
 				(unit
 					(name "A")
@@ -487,9 +487,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "e1e07a1b-d4b2-4fa0-af6b-0a046ac5fd08")
+			(tstamps "bdd7bd7c-9e9c-4db8-9c4c-b5a88010aee6")
 			(units
 				(unit
 					(name "A")
@@ -541,9 +541,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "e8dee7c1-cc1e-48b3-bff0-92a38ac07967")
+			(tstamps "53a7b271-281c-427a-9f34-8c94fd6c6cd3")
 			(units
 				(unit
 					(name "A")
@@ -560,22 +560,22 @@
 		)
 		(comp
 			(ref "C105")
-			(value "2.2uF/50V")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
-			(description "Unpolarized capacitor")
+			(value "47uF/63V")
+			(footprint "Capacitor_SMD:CP_Elec_8x10")
+			(description "Polarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Unpolarized capacitor")
+					(name "Description") "Polarized capacitor")
 			)
 			(libsource
 				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
 			)
 			(property
 				(name "Sheetname")
@@ -591,13 +591,13 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "C_*")
+				(value "CP_*")
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "4d8e9f74-b72a-4571-ab92-7014f5999cbf")
+			(tstamps "28dbba0d-ef23-444e-8ac3-1d29d007eda4")
 			(units
 				(unit
 					(name "A")
@@ -614,7 +614,7 @@
 		)
 		(comp
 			(ref "C106")
-			(value "100nF/50V")
+			(value "100nF/100V")
 			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "Unpolarized capacitor")
 			(fields
@@ -649,9 +649,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "e50c9c93-1f8d-40ff-8800-4ab770c7fe32")
+			(tstamps "c0616d58-d47d-454b-ac99-b4b0ca6470ab")
 			(units
 				(unit
 					(name "A")
@@ -668,22 +668,22 @@
 		)
 		(comp
 			(ref "C107")
-			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "Unpolarized capacitor")
+			(value "220uF/16V low-ESR")
+			(footprint "Capacitor_SMD:CP_Elec_6.3x7.7")
+			(description "Polarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_6.3x7.7")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Unpolarized capacitor")
+					(name "Description") "Polarized capacitor")
 			)
 			(libsource
 				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
 			)
 			(property
 				(name "Sheetname")
@@ -699,13 +699,13 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "C_*")
+				(value "CP_*")
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "ff4b82c0-760c-4ff9-b977-398384b00d3f")
+			(tstamps "fd55cbeb-ce44-44f8-a911-0d086703f9df")
 			(units
 				(unit
 					(name "A")
@@ -722,12 +722,12 @@
 		)
 		(comp
 			(ref "C108")
-			(value "22uF")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -757,9 +757,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "c8dbd388-fe80-42b7-bd24-ad89161fa1c1")
+			(tstamps "7e8fb3fb-b493-4eba-9568-e355b2e4a9ff")
 			(units
 				(unit
 					(name "A")
@@ -776,12 +776,12 @@
 		)
 		(comp
 			(ref "C109")
-			(value "22uF")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -811,9 +811,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "d8deaed6-f670-4dd2-8405-6321719c92b4")
+			(tstamps "2f45a59f-a595-412d-89f8-b7667b32ec35")
 			(units
 				(unit
 					(name "A")
@@ -830,60 +830,6 @@
 		)
 		(comp
 			(ref "C110")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Nguon 24VDC")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
-			)
-			(tstamps "2917be42-abf7-4eb8-b9d3-602f8fbda65c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C111")
 			(value "22uF")
 			(footprint "Capacitor_SMD:C_1206_3216Metric")
 			(description "Unpolarized capacitor")
@@ -919,9 +865,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "8a982761-6e1f-401a-8256-18fb4e6dca31")
+			(tstamps "076933d0-5f5d-4747-9514-1cf3abc741fc")
 			(units
 				(unit
 					(name "A")
@@ -937,7 +883,7 @@
 			)
 		)
 		(comp
-			(ref "C112")
+			(ref "C111")
 			(value "100nF")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "Unpolarized capacitor")
@@ -973,9 +919,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "0e144470-37d9-4a56-8338-eb9f5e40dae5")
+			(tstamps "f6ee2ac7-8028-4d6a-9b80-26425a46bc03")
 			(units
 				(unit
 					(name "A")
@@ -991,7 +937,7 @@
 			)
 		)
 		(comp
-			(ref "C113")
+			(ref "C112")
 			(value "10uF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "Unpolarized capacitor")
@@ -1027,9 +973,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "fd91df05-d605-4f78-9e5b-9d80628c5546")
+			(tstamps "fd0dddc3-6358-49e7-a214-6b0135b86ff2")
 			(units
 				(unit
 					(name "A")
@@ -1045,7 +991,7 @@
 			)
 		)
 		(comp
-			(ref "C114")
+			(ref "C113")
 			(value "100nF")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "Unpolarized capacitor")
@@ -1081,9 +1027,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "ece5ea64-af8e-4afd-9558-46e85d4e3402")
+			(tstamps "f3bcc815-2d95-41ae-be04-c7ca9594cb35")
 			(units
 				(unit
 					(name "A")
@@ -1100,7 +1046,7 @@
 		)
 		(comp
 			(ref "D101")
-			(value "SS110 (100V/1A)")
+			(value "SS310 (100V/3A)")
 			(footprint "Diode_SMD:D_SMA")
 			(description "Schottky diode")
 			(fields
@@ -1135,9 +1081,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "a2eae2db-8099-451c-a145-885396d5a0b8")
+			(tstamps "2d7181b8-1edb-47cd-a3dc-154319b94bf8")
 			(units
 				(unit
 					(name "A")
@@ -1189,9 +1135,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "1a5ad0d8-ceef-44c9-8c9d-50aee1684804")
+			(tstamps "598edb49-fdda-441d-be95-38d92b14cda7")
 			(units
 				(unit
 					(name "A")
@@ -1249,9 +1195,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "44f0d8d4-d07f-4af2-951e-ff801806c22c")
+			(tstamps "0f1bb7bb-8c83-4c5e-af5f-5a07336dd415")
 			(units
 				(unit
 					(name "A")
@@ -1268,22 +1214,22 @@
 		)
 		(comp
 			(ref "D104")
-			(value "SS16")
+			(value "SS310 (100V/3A)")
 			(footprint "Diode_SMD:D_SMA")
-			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(datasheet "https://www.microdiode.com/uploadfiles//PDF/SS32-THRU-SS3200-SMA.pdf")
+			(description "100V 3A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+					(name "Datasheet") "https://www.microdiode.com/uploadfiles//PDF/SS32-THRU-SS3200-SMA.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "100V 3A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS310")
+				(description "100V 3A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -1303,9 +1249,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "00aa5066-d439-467b-86b1-fe10720e52da")
+			(tstamps "dd129d33-de10-45fd-8db9-8003f35ad014")
 			(units
 				(unit
 					(name "A")
@@ -1357,9 +1303,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "2d2cfb8e-0bee-4e08-8f33-3c27f28b6cc2")
+			(tstamps "158bc8ba-80ee-4055-a5b7-e6d4dced292f")
 			(units
 				(unit
 					(name "A")
@@ -1411,9 +1357,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "d6f0741f-c652-4890-a7ff-4205e4e8477a")
+			(tstamps "2306824d-8fe2-4a08-b804-a51ff0c0650d")
 			(units
 				(unit
 					(name "A")
@@ -1471,9 +1417,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "95b26b4d-d441-45dc-95df-d264208f020e")
+			(tstamps "e6a14742-e224-4a9a-b3bd-2658f55e174c")
 			(units
 				(unit
 					(name "A")
@@ -1490,7 +1436,7 @@
 		)
 		(comp
 			(ref "F101")
-			(value "PTC MF-MSMF050-2 0.5A/60V")
+			(value "PTC 1.1A/33V (1812)")
 			(footprint "Fuse:Fuse_1812_4532Metric")
 			(description "Fuse")
 			(fields
@@ -1525,9 +1471,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "9e7f74ec-bd06-41ce-9e90-1db14b63aef3")
+			(tstamps "dbd1222b-60fc-4d2c-8cb2-f1bf3247f530")
 			(units
 				(unit
 					(name "A")
@@ -1544,7 +1490,7 @@
 		)
 		(comp
 			(ref "FB101")
-			(value "BLM31PG601SN1 3A")
+			(value "Ferrite 600R@100MHz 2A (1206)")
 			(footprint "Inductor_SMD:L_1206_3216Metric")
 			(description "Ferrite bead")
 			(fields
@@ -1579,9 +1525,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "c9d6d166-3465-440c-92f3-7253e0f35912")
+			(tstamps "28b3b6e0-7efb-49c0-9b91-1ebaf5d3539d")
 			(units
 				(unit
 					(name "A")
@@ -1633,9 +1579,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "0f65d107-d566-4ea8-9ff0-740e1f3f8631")
+			(tstamps "7c8688ef-a147-40d2-b4a2-75276814c076")
 			(units
 				(unit
 					(name "A")
@@ -1687,9 +1633,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "11a04caa-b6f7-4a17-9da9-32bd73fa3ca8")
+			(tstamps "43de5fcb-c35a-4676-9bc2-291bccef6878")
 			(units
 				(unit
 					(name "A")
@@ -1706,68 +1652,12 @@
 		)
 		(comp
 			(ref "L101")
-			(value "CMC TDK ACM7060-701-2PL")
-			(footprint "Inductor_SMD:L_CommonModeChoke_TDK_ACM7060")
-			(description "Generic common-mode choke, ferrite core, 1234 pin order")
-			(fields
-				(field
-					(name "Footprint") "Inductor_SMD:L_CommonModeChoke_TDK_ACM7060")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic common-mode choke, ferrite core, 1234 pin order")
-			)
-			(libsource
-				(lib "Filter")
-				(part "Choke_CommonMode_FerriteCore_1234")
-				(description "Generic common-mode choke, ferrite core, 1234 pin order")
-			)
-			(property
-				(name "Sheetname")
-				(value "Nguon 24VDC")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "signal line filter")
-			)
-			(sheetpath
-				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
-			)
-			(tstamps "8b2ffb31-6aa0-4266-95ab-320607571ec6")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L102")
-			(value "10uH 1A")
-			(footprint "Inductor_SMD:L_Bourns-SRN4018")
+			(value "33uH 3A (CDRH127 12x12)")
+			(footprint "Inductor_SMD:L_Bourns_SRR1260")
 			(description "Inductor")
 			(fields
 				(field
-					(name "Footprint") "Inductor_SMD:L_Bourns-SRN4018")
+					(name "Footprint") "Inductor_SMD:L_Bourns_SRR1260")
 				(field
 					(name "Datasheet")
 				)
@@ -1797,9 +1687,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "12fdd1bf-5797-467d-a54f-f3ec944ef6e6")
+			(tstamps "8b779c9d-0450-4a80-84e1-047a7fb0b233")
 			(units
 				(unit
 					(name "A")
@@ -1851,9 +1741,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "01ef3190-0785-42da-968a-468393827743")
+			(tstamps "a99614a1-b1e3-4c19-9a2c-77e1c42c69db")
 			(units
 				(unit
 					(name "A")
@@ -1905,9 +1795,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "e46e80b5-7e15-40c7-a8c1-5e6db52969af")
+			(tstamps "bc484e4b-75d4-4684-b3e6-5256e7ea3995")
 			(units
 				(unit
 					(name "A")
@@ -1924,22 +1814,22 @@
 		)
 		(comp
 			(ref "U101")
-			(value "LMR16006YQ5")
-			(footprint "Package_TO_SOT_SMD:SOT-23-6")
-			(datasheet "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
-			(description "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Fixed 5.0V output voltage, SOT-23-6 package")
+			(value "LM2596HVS-5.0")
+			(footprint "Package_TO_SOT_SMD:TO-263-5_TabPin3")
+			(datasheet "http://www.ti.com/lit/ds/symlink/lm2596.pdf")
+			(description "5V 3A Step-Down Voltage Regulator, TO-263")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+					(name "Footprint") "Package_TO_SOT_SMD:TO-263-5_TabPin3")
 				(field
-					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm2596.pdf")
 				(field
-					(name "Description") "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Fixed 5.0V output voltage, SOT-23-6 package")
+					(name "Description") "5V 3A Step-Down Voltage Regulator, TO-263")
 			)
 			(libsource
 				(lib "Regulator_Switching")
-				(part "LMR16006YQ5")
-				(description "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Fixed 5.0V output voltage, SOT-23-6 package")
+				(part "LM2596S-5")
+				(description "5V 3A Step-Down Voltage Regulator, TO-263")
 			)
 			(property
 				(name "Sheetname")
@@ -1951,38 +1841,35 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "simple-switcher buck step-down voltage-regulator")
+				(value "Step-Down Voltage Regulator 5V 3A")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?23*")
+				(value "TO?263*")
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "94c3c190-eeb9-4383-97f0-247539462b26")
+			(tstamps "f36dff51-1cc0-4744-9a1a-041021ac7bc8")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
+							(num "1")
+						)
+						(pin
 							(num "5")
+						)
+						(pin
+							(num "3")
 						)
 						(pin
 							(num "4")
 						)
 						(pin
 							(num "2")
-						)
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "3")
 						)
 					)
 				)
@@ -2025,9 +1912,9 @@
 			)
 			(sheetpath
 				(names "/Nguon 24VDC/")
-				(tstamps "/f3a7e9f4-7c84-454b-b44e-535cd5018950/")
+				(tstamps "/91fea8cc-20bc-408e-8800-da34863c44f3/")
 			)
-			(tstamps "a7232ddf-5f2d-4516-8034-35586393ee59")
+			(tstamps "c2b43716-16b1-4ef0-848e-831d42d7906c")
 			(units
 				(unit
 					(name "A")
@@ -2082,9 +1969,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "2c0c966b-152f-45a0-b0fc-6ad6e9fb87bc")
+			(tstamps "df9cf9d9-85a7-4c23-9686-25695854c9fb")
 			(units
 				(unit
 					(name "A")
@@ -2136,9 +2023,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "cd14b1c3-4fc9-44ae-99e1-e0c8c18d8030")
+			(tstamps "ed2e2bdc-0304-4a6d-9dfe-a62581971715")
 			(units
 				(unit
 					(name "A")
@@ -2190,9 +2077,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "b33c03fb-479b-4139-a7ac-26ed666e8f9d")
+			(tstamps "a6419dfc-39aa-43a0-a48c-da0fab73db12")
 			(units
 				(unit
 					(name "A")
@@ -2244,9 +2131,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "a0e163b6-f0d3-438f-a395-d1918284159b")
+			(tstamps "855744c6-0931-4582-9c84-a7854c9dd30f")
 			(units
 				(unit
 					(name "A")
@@ -2298,9 +2185,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "9d136876-295f-4bed-904b-5d1a181b5219")
+			(tstamps "50730cea-0910-4929-97ee-04183184db87")
 			(units
 				(unit
 					(name "A")
@@ -2352,9 +2239,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "a82ad9fd-0a67-4f49-be89-8081324d2df2")
+			(tstamps "824feb2f-37f3-42c6-9495-be5a87b329c1")
 			(units
 				(unit
 					(name "A")
@@ -2406,9 +2293,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "16b8d82f-8275-4316-a4de-4a322a6cca61")
+			(tstamps "7402da31-2eca-440f-bb89-47ca49583a64")
 			(units
 				(unit
 					(name "A")
@@ -2460,9 +2347,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "6c2047b8-ec61-4c46-9233-36f45a89be36")
+			(tstamps "d93d21c2-b99e-49f6-b6ba-4ae67f06c210")
 			(units
 				(unit
 					(name "A")
@@ -2514,9 +2401,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "665fb5c0-d77c-4ded-8f0d-7203e2158a00")
+			(tstamps "cf04c50b-6e45-4ab0-9aed-46688f1f1d31")
 			(units
 				(unit
 					(name "A")
@@ -2568,9 +2455,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "3dbd9be9-8b14-4546-aa6c-11d5a5b27b99")
+			(tstamps "c88566d3-8feb-4521-b463-5d008512633f")
 			(units
 				(unit
 					(name "A")
@@ -2622,9 +2509,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "5012e38b-6296-45be-9e85-3e4c743268cf")
+			(tstamps "0efa6450-f654-4d3e-a780-53512cc94a8a")
 			(units
 				(unit
 					(name "A")
@@ -2676,9 +2563,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "35069a6e-907b-4f3f-b65c-c74ad1cd317c")
+			(tstamps "c28abf5b-343f-4731-a046-1afbf0fff353")
 			(units
 				(unit
 					(name "A")
@@ -2730,9 +2617,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "69c3d930-f3fb-4b82-b267-557a948b4bed")
+			(tstamps "3f26db24-05c5-453a-9cdd-fe98d67a186f")
 			(units
 				(unit
 					(name "A")
@@ -2784,9 +2671,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "12591a5a-f9b3-48d8-a65c-c9d66b17d442")
+			(tstamps "2d0d056f-7a19-4967-a170-f97c10b99d50")
 			(units
 				(unit
 					(name "A")
@@ -2838,9 +2725,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "9e85edec-1fff-4816-bdf4-001e30f1c4bc")
+			(tstamps "98a689a4-515a-48db-8140-180dfc9a4b85")
 			(units
 				(unit
 					(name "A")
@@ -2892,9 +2779,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "a7f9d5d3-3a77-4dbb-bf07-7f6d7b2b14fc")
+			(tstamps "6db0c2ab-c701-40a7-b071-e54a7bbc1ec5")
 			(units
 				(unit
 					(name "A")
@@ -2952,9 +2839,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "3577176c-26ea-453d-be21-e5c499803a57")
+			(tstamps "eec81401-9244-4488-b714-734d1bbc4a87")
 			(units
 				(unit
 					(name "A")
@@ -3012,9 +2899,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "1a4a1b97-3319-460b-b1e6-aa09406ab62e")
+			(tstamps "1f5a65a9-5721-4bae-8b37-c1fb916ef892")
 			(units
 				(unit
 					(name "A")
@@ -3032,21 +2919,21 @@
 		(comp
 			(ref "J201")
 			(value "SWD")
-			(footprint "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD")
-			(datasheet "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
-			(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
+					(name "Datasheet")
+				)
 				(field
-					(name "Description") "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(libsource
-				(lib "Connector")
-				(part "Conn_ARM_JTAG_SWD_10")
-				(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+				(lib "Connector_Generic")
+				(part "Conn_01x05")
+				(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
 				(name "Sheetname")
@@ -3058,50 +2945,35 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "Cortex Debug Connector ARM SWD JTAG")
+				(value "connector")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "PinHeader?2x05?P1.27mm*")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "9af169a3-a508-427b-a94a-99add5c00adb")
+			(tstamps "de0a7e4e-8096-46b5-ba33-866b1aca923e")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "7")
-						)
-						(pin
-							(num "9")
-						)
-						(pin
 							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "10")
-						)
-						(pin
-							(num "4")
 						)
 						(pin
 							(num "2")
 						)
 						(pin
-							(num "6")
+							(num "3")
 						)
 						(pin
-							(num "8")
+							(num "4")
+						)
+						(pin
+							(num "5")
 						)
 					)
 				)
@@ -3144,9 +3016,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "3e52b734-b043-48de-bde4-2fef478be2cb")
+			(tstamps "9177da94-f957-438f-acea-a18fb26de05b")
 			(units
 				(unit
 					(name "A")
@@ -3198,9 +3070,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "1153983a-2357-4fc1-abcf-242633472287")
+			(tstamps "3f73736f-9024-45a4-bf1e-de06b574eade")
 			(units
 				(unit
 					(name "A")
@@ -3252,9 +3124,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "3af32d7a-df08-45a6-8db4-243952b118d0")
+			(tstamps "b820cbcd-1f4f-4168-8d51-2f6e1bae7dc9")
 			(units
 				(unit
 					(name "A")
@@ -3306,9 +3178,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "a331c2a0-63f5-45e7-a4c3-1bb8a1c2b927")
+			(tstamps "58e0e3b1-c619-422d-bbdc-373e2c1b3087")
 			(units
 				(unit
 					(name "A")
@@ -3326,11 +3198,11 @@
 		(comp
 			(ref "SW201")
 			(value "RESET")
-			(footprint "Button_Switch_SMD:SW_SPST_PTS810")
+			(footprint "Button_Switch_SMD:SW_SPST_B3S-1000")
 			(description "Push button switch, generic, two pins")
 			(fields
 				(field
-					(name "Footprint") "Button_Switch_SMD:SW_SPST_PTS810")
+					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3S-1000")
 				(field
 					(name "Datasheet")
 				)
@@ -3356,9 +3228,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "170b793f-ebaa-447b-b7a8-635aeb4ea781")
+			(tstamps "df11e891-f2b5-4dcb-a455-79f116fed95b")
 			(units
 				(unit
 					(name "A")
@@ -3376,11 +3248,11 @@
 		(comp
 			(ref "SW202")
 			(value "BOOT")
-			(footprint "Button_Switch_SMD:SW_SPST_PTS810")
+			(footprint "Button_Switch_SMD:SW_SPST_B3S-1000")
 			(description "Push button switch, generic, two pins")
 			(fields
 				(field
-					(name "Footprint") "Button_Switch_SMD:SW_SPST_PTS810")
+					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3S-1000")
 				(field
 					(name "Datasheet")
 				)
@@ -3406,9 +3278,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "acc9b6c3-84a1-4a11-9ad1-092f6d9399b2")
+			(tstamps "51bc9da7-ade2-40f9-8484-8b557302deb2")
 			(units
 				(unit
 					(name "A")
@@ -3460,9 +3332,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "4d573516-8b7e-45ac-9483-239d9cd315fc")
+			(tstamps "6cac1c41-7210-4731-a8ce-07fbd1edd42c")
 			(units
 				(unit
 					(name "A")
@@ -3808,9 +3680,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "f7e00b3c-54c2-4abc-ac34-b5bb17e22657")
+			(tstamps "872a7ede-4b0b-4e05-aefc-0808f132aef2")
 			(units
 				(unit
 					(name "A")
@@ -3865,9 +3737,9 @@
 			)
 			(sheetpath
 				(names "/MCU STM32F407VET6/")
-				(tstamps "/32e57938-8cec-4369-8206-8d5c8ef3065e/")
+				(tstamps "/805651cf-56ef-4c2d-b2c1-e662807fe704/")
 			)
-			(tstamps "48a2c08d-56f7-4d3a-97ae-9d04c045ae53")
+			(tstamps "f2cfb1f3-d5bf-4dd0-b679-37dea0c4b295")
 			(units
 				(unit
 					(name "A")
@@ -3925,9 +3797,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "ccef50ae-bccb-40a7-a20b-6b336cd5bab8")
+			(tstamps "b5e9b038-f676-4fd8-88e9-1cda5f345760")
 			(units
 				(unit
 					(name "A")
@@ -3979,9 +3851,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "034b155b-3391-47af-8733-607d2092e014")
+			(tstamps "7406b3d3-c901-46eb-be67-284bb15c3d4d")
 			(units
 				(unit
 					(name "A")
@@ -4033,9 +3905,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "ebfff31f-d45d-4ad7-a20b-4330448d5767")
+			(tstamps "60a793a4-c4c0-4de4-adce-6a7884757a41")
 			(units
 				(unit
 					(name "A")
@@ -4087,9 +3959,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "b7199aa3-9b5f-456d-8a25-c73bdaeedee3")
+			(tstamps "86dc56a2-70ae-47e6-8205-dc8b562bf79f")
 			(units
 				(unit
 					(name "A")
@@ -4141,9 +4013,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "553070d2-860c-4c62-a439-b6af63957644")
+			(tstamps "15f0bf44-5d6b-49c5-8372-b3bb65abdd88")
 			(units
 				(unit
 					(name "A")
@@ -4161,12 +4033,12 @@
 		(comp
 			(ref "J301")
 			(value "USB-C")
-			(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+			(footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
 			(datasheet "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
 			(description "USB 2.0-only 16P Type-C Receptacle connector")
 			(fields
 				(field
-					(name "Footprint") "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
 				(field
 					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
 				(field
@@ -4195,9 +4067,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "b05ec5d6-e48a-469a-a63a-eb0193232be0")
+			(tstamps "b3da29c1-e95f-4758-8466-5a6a494e7ec2")
 			(units
 				(unit
 					(name "A")
@@ -4294,9 +4166,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "7567559d-9d92-48d6-838a-40af4cf39839")
+			(tstamps "1be4767c-709d-42f1-86bb-ba415b96b49c")
 			(units
 				(unit
 					(name "A")
@@ -4360,9 +4232,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "ec80a454-269c-4c85-a2bd-a72a64eef91d")
+			(tstamps "d3a32063-7bfd-47fb-9e9e-9ee2a0e7e163")
 			(units
 				(unit
 					(name "A")
@@ -4429,9 +4301,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "0c8267bf-a457-47f9-b623-ba60eba6f29f")
+			(tstamps "5b85ef97-bdd4-481f-b8cc-bee925d9890f")
 			(units
 				(unit
 					(name "A")
@@ -4498,9 +4370,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "ca7d85cf-f42d-4bcc-be55-3a173fbd922f")
+			(tstamps "0a03dc64-788a-4f51-bdd8-8dab94f9ebbc")
 			(units
 				(unit
 					(name "A")
@@ -4555,9 +4427,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "9c776c3c-6bd7-4122-9c59-99d6d63b3c44")
+			(tstamps "2fd619ac-2145-4af2-b97d-1f14dd6456cf")
 			(units
 				(unit
 					(name "A")
@@ -4609,9 +4481,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "954a481f-2680-4240-a252-f33fc866192f")
+			(tstamps "a4373724-3dd8-48f2-9473-d8170f89284a")
 			(units
 				(unit
 					(name "A")
@@ -4663,9 +4535,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "c7042a47-c619-4bb3-99b0-5aaa4c4aff44")
+			(tstamps "cfce8369-c49d-479f-875b-d988537e0780")
 			(units
 				(unit
 					(name "A")
@@ -4717,9 +4589,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "eb7a9b1e-c1de-464a-b772-7549fbabc40d")
+			(tstamps "e64913d8-55c8-4787-a593-37683a786486")
 			(units
 				(unit
 					(name "A")
@@ -4771,9 +4643,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "0722e16e-cf81-4185-9801-08fe6b41969f")
+			(tstamps "21bf63f8-88d9-4817-843d-94837411eb49")
 			(units
 				(unit
 					(name "A")
@@ -4825,9 +4697,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "4467cf17-152b-4c3a-8692-9ab72b5b4cb5")
+			(tstamps "ebee7852-1d49-41c1-8ffe-24c9dadda68f")
 			(units
 				(unit
 					(name "A")
@@ -4879,9 +4751,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "11407843-2954-4b9f-b81e-167e9861e843")
+			(tstamps "4bf024a4-7eb1-4b53-9e8a-825e01b48f4a")
 			(units
 				(unit
 					(name "A")
@@ -4933,9 +4805,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "fe713009-9a8e-4ae7-b1ec-7ec1490c29dd")
+			(tstamps "a4f68f7d-3270-488d-b3b9-97379ea2a082")
 			(units
 				(unit
 					(name "A")
@@ -4987,9 +4859,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "fff163db-3eb1-4daa-937b-124d425706be")
+			(tstamps "51e825e1-25c3-4598-84ae-a7c79797b001")
 			(units
 				(unit
 					(name "A")
@@ -5053,9 +4925,9 @@
 			)
 			(sheetpath
 				(names "/USB nap code/")
-				(tstamps "/d6ae62fb-2540-48db-9968-68e84ef24fc1/")
+				(tstamps "/e3871b1a-0be5-4b7a-85c0-b214c9ce54ac/")
 			)
-			(tstamps "c4089245-399b-4970-a8d2-e82b6e51e181")
+			(tstamps "b8963c5a-2abe-40bd-b69b-3588952cbfb9")
 			(units
 				(unit
 					(name "A")
@@ -5149,9 +5021,9 @@
 			)
 			(sheetpath
 				(names "/Ethernet/")
-				(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+				(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			)
-			(tstamps "156a8438-ea8c-49ea-a86f-836a7a8966ac")
+			(tstamps "be491006-e74c-4bcf-a666-4cc952bcf077")
 			(units
 				(unit
 					(name "A")
@@ -5203,9 +5075,9 @@
 			)
 			(sheetpath
 				(names "/Ethernet/")
-				(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+				(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			)
-			(tstamps "18910e75-8cb4-454b-8fa3-8863b4cd9745")
+			(tstamps "34a47a3a-9cdd-4ccc-8d30-bebc969fcf60")
 			(units
 				(unit
 					(name "A")
@@ -5253,9 +5125,9 @@
 			)
 			(sheetpath
 				(names "/Ethernet/")
-				(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+				(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			)
-			(tstamps "28e6e377-828a-4545-a048-eaa6727c6f76")
+			(tstamps "7b1dc833-700d-4338-b18d-0ce8da70e725")
 			(units
 				(unit
 					(name "A")
@@ -5337,9 +5209,9 @@
 			)
 			(sheetpath
 				(names "/Ethernet/")
-				(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+				(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			)
-			(tstamps "3a705204-c25e-43e0-9900-2cb8cf59c119")
+			(tstamps "59f8286a-c0eb-43b5-817b-103e22b8cfad")
 			(units
 				(unit
 					(name "A")
@@ -5391,9 +5263,9 @@
 			)
 			(sheetpath
 				(names "/Ethernet/")
-				(tstamps "/5bab3073-e547-497e-8c6e-44a83d621d1b/")
+				(tstamps "/886cb250-adfc-4b39-a6c1-e4ddba1935db/")
 			)
-			(tstamps "0526ee24-e911-4416-ac52-79438bcf07be")
+			(tstamps "b73a878d-6366-4f90-bc9a-b78bea9711c3")
 			(units
 				(unit
 					(name "A")
@@ -5445,9 +5317,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "e342a9fb-f744-41e9-95f5-c933a82ecd6b")
+			(tstamps "53ad7c27-1dfb-4526-bb9a-8e1d01c1e44a")
 			(units
 				(unit
 					(name "A")
@@ -5499,9 +5371,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "e71be5ea-f871-46d9-903d-e653745172c8")
+			(tstamps "850f5d19-4639-4c87-8985-c5ca930dc8a5")
 			(units
 				(unit
 					(name "A")
@@ -5518,22 +5390,22 @@
 		)
 		(comp
 			(ref "D501")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -5553,9 +5425,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "926a8ad2-f269-4dcb-b984-7754cb9c3c8e")
+			(tstamps "cb256e3d-e6ca-4eb6-96f7-8f0cb9c38cba")
 			(units
 				(unit
 					(name "A")
@@ -5613,9 +5485,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "31b91184-6143-42ea-a021-6c9595990f1b")
+			(tstamps "52a2035b-0c03-4f71-bbe1-4681951bec40")
 			(units
 				(unit
 					(name "A")
@@ -5632,22 +5504,22 @@
 		)
 		(comp
 			(ref "D503")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -5667,9 +5539,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "4155ae5d-7903-4b39-b31c-734b9c336dc9")
+			(tstamps "7eadd953-e0e5-42f6-af6a-4abfef147e8c")
 			(units
 				(unit
 					(name "A")
@@ -5727,9 +5599,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "03e08a7d-e4dc-4dc3-9ba2-4b640ba4a527")
+			(tstamps "e438e8cb-cf8d-4138-8f16-7cf4430e3f2b")
 			(units
 				(unit
 					(name "A")
@@ -5746,22 +5618,22 @@
 		)
 		(comp
 			(ref "D505")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -5781,9 +5653,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "bf873228-f4b6-486e-82fd-cb3707722841")
+			(tstamps "d4fc5638-0ea1-4b81-9642-556582945165")
 			(units
 				(unit
 					(name "A")
@@ -5841,9 +5713,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "831b31be-f3d9-4ba5-b736-dbbf7679faf9")
+			(tstamps "121d9943-ed6b-4ae6-8772-2f4e71d265e5")
 			(units
 				(unit
 					(name "A")
@@ -5860,22 +5732,22 @@
 		)
 		(comp
 			(ref "D507")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -5895,9 +5767,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "70e0b334-e798-4515-8310-0d026f5cfcc2")
+			(tstamps "da49d0e0-1e23-47b0-a7bd-abfee386c57e")
 			(units
 				(unit
 					(name "A")
@@ -5955,9 +5827,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2ef4d747-7814-4534-9d65-e98b04346b98")
+			(tstamps "aa1f245e-c751-4526-a53d-3fa304c631f0")
 			(units
 				(unit
 					(name "A")
@@ -5974,22 +5846,22 @@
 		)
 		(comp
 			(ref "D509")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6009,9 +5881,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "8a4b8858-7651-4629-b6db-2f25adef37fd")
+			(tstamps "b2a13ee6-1618-4e70-bc88-964edf23adcf")
 			(units
 				(unit
 					(name "A")
@@ -6069,9 +5941,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "7e5b7469-f329-476d-af21-8360dfd3dba7")
+			(tstamps "af1ba1ee-015d-4181-84be-b16923efa3f9")
 			(units
 				(unit
 					(name "A")
@@ -6088,22 +5960,22 @@
 		)
 		(comp
 			(ref "D511")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6123,9 +5995,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b460d163-1f5b-4968-a0c1-bd8f940a96d7")
+			(tstamps "3dd99671-21dc-4229-a02a-588ee32639c6")
 			(units
 				(unit
 					(name "A")
@@ -6183,9 +6055,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "5c5999c9-746b-4fab-a8c4-1477895ba2f8")
+			(tstamps "20449027-185b-46c2-a49b-57666b230347")
 			(units
 				(unit
 					(name "A")
@@ -6202,22 +6074,22 @@
 		)
 		(comp
 			(ref "D513")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6237,9 +6109,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2bdffd15-0345-4282-add5-618a0287b73f")
+			(tstamps "e485f0c2-3cec-4e4b-86cf-27405ba65437")
 			(units
 				(unit
 					(name "A")
@@ -6297,9 +6169,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "5fb70dea-1fbb-453c-88cd-c11ccb6aec3f")
+			(tstamps "fcfd0e18-822a-4bf7-8b9a-19135d940c06")
 			(units
 				(unit
 					(name "A")
@@ -6316,22 +6188,22 @@
 		)
 		(comp
 			(ref "D515")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6351,9 +6223,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "0c27aed1-c89b-48bc-8a9a-5175eb37afa9")
+			(tstamps "6f426f96-3849-4cf6-8c20-67992392abe5")
 			(units
 				(unit
 					(name "A")
@@ -6411,9 +6283,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2df167d6-af6e-450d-9eb1-1c16e1b62656")
+			(tstamps "0ad5dea2-799e-4500-a075-379673bd0a9d")
 			(units
 				(unit
 					(name "A")
@@ -6430,22 +6302,22 @@
 		)
 		(comp
 			(ref "D517")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6465,9 +6337,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "6c18642d-7598-4c2b-a807-5003cb5dce2b")
+			(tstamps "7b67c6f9-9e4c-4c6a-a381-6e0441ffed2e")
 			(units
 				(unit
 					(name "A")
@@ -6525,9 +6397,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2738498e-bef1-4b7c-8369-fe0bd17a1602")
+			(tstamps "657dc0a9-5bc3-4200-b5c3-fd2a3be82734")
 			(units
 				(unit
 					(name "A")
@@ -6544,22 +6416,22 @@
 		)
 		(comp
 			(ref "D519")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6579,9 +6451,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f6e1f2e9-6d6a-4ec1-b3f7-8631c9fdb068")
+			(tstamps "40a28302-3cc8-4103-a18e-f1fd67b02776")
 			(units
 				(unit
 					(name "A")
@@ -6639,9 +6511,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "e6d1fb8d-999a-487f-86da-3ad989ba2bde")
+			(tstamps "77596347-8b2a-48a4-8a46-6843bfcbe48d")
 			(units
 				(unit
 					(name "A")
@@ -6658,22 +6530,22 @@
 		)
 		(comp
 			(ref "D521")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6693,9 +6565,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "5619e49a-e48b-4795-9ae5-9303c33d6577")
+			(tstamps "53003733-5473-4f3f-a7f6-6d9476e04ff1")
 			(units
 				(unit
 					(name "A")
@@ -6753,9 +6625,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ccc13fc7-bcef-48a2-9971-10372172a7ce")
+			(tstamps "01c23309-db6c-492a-ad05-64e16edf0d73")
 			(units
 				(unit
 					(name "A")
@@ -6772,22 +6644,22 @@
 		)
 		(comp
 			(ref "D523")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6807,9 +6679,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f073f3bc-a3ce-4797-812d-348823eb2c62")
+			(tstamps "d67aaade-ad91-4586-98b2-84e525b6ac36")
 			(units
 				(unit
 					(name "A")
@@ -6867,9 +6739,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b24ed550-658c-4c3f-8cc2-4727f187cc71")
+			(tstamps "1bf4fedf-76d4-4bdd-94c6-af40cf97ae08")
 			(units
 				(unit
 					(name "A")
@@ -6886,22 +6758,22 @@
 		)
 		(comp
 			(ref "D525")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -6921,9 +6793,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "c4ce4b35-e4e2-4473-a9b6-ecf3e6a1597b")
+			(tstamps "8e525bea-bdba-4881-b843-cca0af42b103")
 			(units
 				(unit
 					(name "A")
@@ -6981,9 +6853,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "909d251b-ee10-4e59-b976-b1f3464d9ae7")
+			(tstamps "2a623610-4c84-4eb8-b7ff-436d6ec47190")
 			(units
 				(unit
 					(name "A")
@@ -7000,22 +6872,22 @@
 		)
 		(comp
 			(ref "D527")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -7035,9 +6907,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "79e0dedc-4489-459c-b7a5-4b3ac47c7ed6")
+			(tstamps "d521f481-68f6-47af-bba5-f7e5de6e597f")
 			(units
 				(unit
 					(name "A")
@@ -7095,9 +6967,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "1df381e6-f103-4696-80ce-46f0bb3b0128")
+			(tstamps "86b9356c-1b16-431a-a941-d73bb2ddc8de")
 			(units
 				(unit
 					(name "A")
@@ -7114,22 +6986,22 @@
 		)
 		(comp
 			(ref "D529")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -7149,9 +7021,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "20cd1ca3-fdcf-43c0-9413-de5ad2d16504")
+			(tstamps "9552ef76-745c-4008-b349-bf373f73c948")
 			(units
 				(unit
 					(name "A")
@@ -7209,9 +7081,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "497bb2a4-deef-43f5-b272-14ac934e1672")
+			(tstamps "7d8843b4-bbdd-4209-910a-def2ac645650")
 			(units
 				(unit
 					(name "A")
@@ -7228,22 +7100,22 @@
 		)
 		(comp
 			(ref "D531")
-			(value "SS16FL")
+			(value "SS14 (SOD-123FL)")
 			(footprint "Diode_SMD:D_SOD-123F")
 			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "60V 1A Schottky Diode, SMA")
+			(description "40V 1A Schottky Diode, SMA")
 			(fields
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
 					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "40V 1A Schottky Diode, SMA")
 			)
 			(libsource
 				(lib "Diode")
-				(part "SS16")
-				(description "60V 1A Schottky Diode, SMA")
+				(part "SS14")
+				(description "40V 1A Schottky Diode, SMA")
 			)
 			(property
 				(name "Sheetname")
@@ -7263,9 +7135,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b304cf61-626e-4510-b024-49f1412e6331")
+			(tstamps "a4559c86-3fa5-4331-9272-fd50ea47be55")
 			(units
 				(unit
 					(name "A")
@@ -7323,9 +7195,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ea2c70bf-9241-40ab-8ff2-dd640d2fa3e3")
+			(tstamps "5f7877ef-3194-4689-b691-220ae90b78f7")
 			(units
 				(unit
 					(name "A")
@@ -7342,7 +7214,7 @@
 		)
 		(comp
 			(ref "D533")
-			(value "SMBJ33A")
+			(value "SMBJ33CA")
 			(footprint "Diode_SMD:D_SMB")
 			(description "Bidirectional transient-voltage-suppression diode")
 			(fields
@@ -7377,9 +7249,63 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "0ad80c79-51c2-4c3b-987e-cfafd6058a29")
+			(tstamps "4955477f-4aeb-4d23-9021-dcacc045f527")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F501")
+			(value "PTC 0.5A/60V (1812)")
+			(footprint "Fuse:Fuse_1812_4532Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "16 ngo ra transistor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "outputs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/16 ngo ra transistor/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
+			)
+			(tstamps "af165895-afb2-4358-9f34-b3328b6828ad")
 			(units
 				(unit
 					(name "A")
@@ -7431,9 +7357,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "03054856-6ea1-4816-beb7-806b40fd52c9")
+			(tstamps "b9e146ce-982c-429f-9e03-a088d76a371b")
 			(units
 				(unit
 					(name "A")
@@ -7509,9 +7435,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2be05a69-f438-4f4b-ae6d-7cbc447812be")
+			(tstamps "c197fcbc-e574-40af-b5cd-f358127cf689")
 			(units
 				(unit
 					(name "A")
@@ -7552,7 +7478,7 @@
 		)
 		(comp
 			(ref "Q501")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7587,9 +7513,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ca344410-cd06-4106-9c7f-801b16e34fcc")
+			(tstamps "5ea8265d-03f9-4fb4-ae4a-bcfdce668bd8")
 			(units
 				(unit
 					(name "A")
@@ -7609,7 +7535,7 @@
 		)
 		(comp
 			(ref "Q502")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7644,9 +7570,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9bf4c7c3-d2d9-4683-a869-b402907337aa")
+			(tstamps "e5170690-91c2-4fe4-b638-cba6899cccaf")
 			(units
 				(unit
 					(name "A")
@@ -7666,7 +7592,7 @@
 		)
 		(comp
 			(ref "Q503")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7701,9 +7627,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "10afbd67-6a72-45cf-92ea-2eba1ff8fdc0")
+			(tstamps "2cb51d97-a276-40e3-a074-1a0465182f66")
 			(units
 				(unit
 					(name "A")
@@ -7723,7 +7649,7 @@
 		)
 		(comp
 			(ref "Q504")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7758,9 +7684,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2eefd6ef-9dac-4488-b692-14ce3fa07955")
+			(tstamps "4bc6a94b-7520-4b4e-914c-dbbbf21ff2dd")
 			(units
 				(unit
 					(name "A")
@@ -7780,7 +7706,7 @@
 		)
 		(comp
 			(ref "Q505")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7815,9 +7741,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "6972a702-f125-457e-a58a-48a78f7eda32")
+			(tstamps "7ee54363-11c5-484b-abfd-22b99c48aa82")
 			(units
 				(unit
 					(name "A")
@@ -7837,7 +7763,7 @@
 		)
 		(comp
 			(ref "Q506")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7872,9 +7798,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "be16a31b-5b28-4fd3-a75c-aca2a7e81d84")
+			(tstamps "c7a10959-a8c6-462a-b145-703a106568ec")
 			(units
 				(unit
 					(name "A")
@@ -7894,7 +7820,7 @@
 		)
 		(comp
 			(ref "Q507")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7929,9 +7855,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "4a2b407f-8146-477e-a842-518b801f740f")
+			(tstamps "3178d073-b5d7-4d99-a8fd-9edbdff719be")
 			(units
 				(unit
 					(name "A")
@@ -7951,7 +7877,7 @@
 		)
 		(comp
 			(ref "Q508")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -7986,9 +7912,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b8b9f915-8064-483e-a19f-81d865479753")
+			(tstamps "c6a4b2cb-a3bc-4d2f-9995-7d9086af20d9")
 			(units
 				(unit
 					(name "A")
@@ -8008,7 +7934,7 @@
 		)
 		(comp
 			(ref "Q509")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8043,9 +7969,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b4fa893e-db23-47b5-bd9d-fdf1e85b3799")
+			(tstamps "d3a87f42-9d07-4b86-81a1-4fded9327cfa")
 			(units
 				(unit
 					(name "A")
@@ -8065,7 +7991,7 @@
 		)
 		(comp
 			(ref "Q510")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8100,9 +8026,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2330c1f4-4274-4ca5-ba5d-f2ae200753cc")
+			(tstamps "06fe7905-44c1-4e0b-ae77-e0f461225b38")
 			(units
 				(unit
 					(name "A")
@@ -8122,7 +8048,7 @@
 		)
 		(comp
 			(ref "Q511")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8157,9 +8083,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "728823db-deb1-42f2-857c-40753ed9e346")
+			(tstamps "50537bfe-40b6-4080-b6b5-a4a6f6a843be")
 			(units
 				(unit
 					(name "A")
@@ -8179,7 +8105,7 @@
 		)
 		(comp
 			(ref "Q512")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8214,9 +8140,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "89d4a3a8-78eb-4f61-8900-3b23a2daada0")
+			(tstamps "13a68c44-667b-4cae-a237-654372c6b3a7")
 			(units
 				(unit
 					(name "A")
@@ -8236,7 +8162,7 @@
 		)
 		(comp
 			(ref "Q513")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8271,9 +8197,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "adc13168-3d5b-4567-b91c-fafa9e2c1a99")
+			(tstamps "99de9147-674a-431d-b2fc-22268f82c422")
 			(units
 				(unit
 					(name "A")
@@ -8293,7 +8219,7 @@
 		)
 		(comp
 			(ref "Q514")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8328,9 +8254,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a098f9f7-9a1e-45db-a20c-9bb00761c001")
+			(tstamps "2064eb10-2546-406f-8d9c-8aa6bf72ad6d")
 			(units
 				(unit
 					(name "A")
@@ -8350,7 +8276,7 @@
 		)
 		(comp
 			(ref "Q515")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8385,9 +8311,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "1df18f50-16c5-4dc5-926a-687f732f5259")
+			(tstamps "d9448a4c-d45f-41cd-adea-263292cc8b22")
 			(units
 				(unit
 					(name "A")
@@ -8407,7 +8333,7 @@
 		)
 		(comp
 			(ref "Q516")
-			(value "DMN6075S")
+			(value "SI2308 (60V/2A)")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf")
 			(description "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23")
@@ -8442,9 +8368,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "e963571f-0ce1-40ec-b49c-71d93e088178")
+			(tstamps "8a910ef1-b3e2-4ecf-ac39-b7af3966c495")
 			(units
 				(unit
 					(name "A")
@@ -8499,9 +8425,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "862383da-f8a3-48a3-bc08-ac7c672a3414")
+			(tstamps "cf3fa307-4e0c-4ebd-b9d8-dd4b56ac85ce")
 			(units
 				(unit
 					(name "A")
@@ -8553,9 +8479,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ab7e0716-dd1b-40db-b9ae-9ef94257c726")
+			(tstamps "1366acb5-d58d-4d31-8586-0f3a20fb4987")
 			(units
 				(unit
 					(name "A")
@@ -8607,9 +8533,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "fd3d19ec-5975-4764-980f-2f53430a4a6c")
+			(tstamps "ea78a2be-1e2c-47f6-9414-3fa12c73edc3")
 			(units
 				(unit
 					(name "A")
@@ -8661,9 +8587,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "4a219e39-ddee-45ef-970f-d67c8f763a20")
+			(tstamps "e902b360-eb2d-4d49-bae6-ee6536a60537")
 			(units
 				(unit
 					(name "A")
@@ -8715,9 +8641,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "68a0a5e6-cc75-46e2-b94d-a9e984fb07ac")
+			(tstamps "9c6d5ffb-25a0-4968-b5f4-bed06920e21e")
 			(units
 				(unit
 					(name "A")
@@ -8769,9 +8695,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9f5bed4d-86c0-42a4-9f3a-d03bc5708264")
+			(tstamps "c2d1f0fd-23d8-4f5c-b6d1-631106c6de44")
 			(units
 				(unit
 					(name "A")
@@ -8823,9 +8749,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f916d751-eee7-4793-a57c-e4542ad08a11")
+			(tstamps "85a0a5ce-a8f6-466a-a215-b937d3fceebc")
 			(units
 				(unit
 					(name "A")
@@ -8877,9 +8803,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9a87c123-2e54-44d9-9d81-d23bf67a173b")
+			(tstamps "031018af-cf08-4612-8cc2-4838d79b35fd")
 			(units
 				(unit
 					(name "A")
@@ -8931,9 +8857,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "6be6e05a-27dc-48ed-974c-cee51405909e")
+			(tstamps "874039bb-cef3-4a9c-94bb-15b9f1438341")
 			(units
 				(unit
 					(name "A")
@@ -8985,9 +8911,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "0527b675-e7d9-4acd-bdf4-be7da4e4c622")
+			(tstamps "050f447e-bfa3-4589-a150-dda5fe088ed6")
 			(units
 				(unit
 					(name "A")
@@ -9039,9 +8965,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "aa6a3af9-1463-4ea9-b4ff-85e0badb2d2e")
+			(tstamps "b4e77f08-8239-4bc3-9335-6cd508e5a5df")
 			(units
 				(unit
 					(name "A")
@@ -9093,9 +9019,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9252c58d-2b4d-457f-9d6b-281b08e5eab3")
+			(tstamps "98890481-fce1-4b7a-9c08-c97137784473")
 			(units
 				(unit
 					(name "A")
@@ -9147,9 +9073,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f0706e7c-a04c-4151-ae11-da60f636578a")
+			(tstamps "90340892-637a-447d-9487-91be4c2ddd73")
 			(units
 				(unit
 					(name "A")
@@ -9201,9 +9127,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "5dde2b45-6c7a-4b14-a5c9-434443519397")
+			(tstamps "a2701a6a-e231-479f-b57c-79b46d295078")
 			(units
 				(unit
 					(name "A")
@@ -9255,9 +9181,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "198a9ac0-6a40-4476-88b9-ba4efbfeef7a")
+			(tstamps "9ca19acd-6e1f-403c-8990-7f25af114746")
 			(units
 				(unit
 					(name "A")
@@ -9309,9 +9235,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a534d632-abcd-4d28-836c-b3746bda4f6c")
+			(tstamps "f90a8674-7e41-4d44-85fd-c1a5cfe7af94")
 			(units
 				(unit
 					(name "A")
@@ -9363,9 +9289,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "d68d8542-4c30-4318-be6c-b1aaf637ff6a")
+			(tstamps "2278c2de-0d02-4f55-a6de-0335323d2bec")
 			(units
 				(unit
 					(name "A")
@@ -9417,9 +9343,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "b5255ea6-4b5c-45bf-b6e3-0b239289b71e")
+			(tstamps "d64319a0-0881-4bfc-89d7-87a26a877a93")
 			(units
 				(unit
 					(name "A")
@@ -9471,9 +9397,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "250087ca-7e6e-4559-ace1-3e5a6bba37b9")
+			(tstamps "4a7e3e9d-56fb-4910-943b-677c7d43ae61")
 			(units
 				(unit
 					(name "A")
@@ -9525,9 +9451,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ccc9d805-89bc-41bd-a70b-c272f5d9f2aa")
+			(tstamps "93ad9708-e25f-4935-80b8-51f915d4ffce")
 			(units
 				(unit
 					(name "A")
@@ -9579,9 +9505,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "73a65739-f9be-4844-aeb3-9e54b784b75f")
+			(tstamps "b81e08f0-94fb-4952-accc-4e8d231bf266")
 			(units
 				(unit
 					(name "A")
@@ -9633,9 +9559,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ef297495-058a-486d-927d-5e02c1570bf3")
+			(tstamps "4fd72680-fd86-4229-b487-99070e2bcd3e")
 			(units
 				(unit
 					(name "A")
@@ -9687,9 +9613,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "7efce7bc-0c6e-4740-b0f4-8766de68da46")
+			(tstamps "444e40ff-1172-4c69-8dd8-40152b8e4bac")
 			(units
 				(unit
 					(name "A")
@@ -9741,9 +9667,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ed770f8a-bfba-4728-8964-997fa06f2cdb")
+			(tstamps "322c455b-fdb1-4be8-9ba7-92b2ea0d93fb")
 			(units
 				(unit
 					(name "A")
@@ -9795,9 +9721,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "1bff65fe-0da3-4573-8194-717294b049ae")
+			(tstamps "69c0b9f5-e2b1-419e-b29f-b531fb875263")
 			(units
 				(unit
 					(name "A")
@@ -9849,9 +9775,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "cf109c03-9516-4a8c-a577-8d434f0ccf36")
+			(tstamps "bb3c7bb5-b0ef-4ab7-ab0c-55c152e7ee43")
 			(units
 				(unit
 					(name "A")
@@ -9903,9 +9829,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "fac2a667-de81-4ab7-b397-d5e826786190")
+			(tstamps "1d3b0da2-bf65-4ec5-86e6-1fb86e863cc4")
 			(units
 				(unit
 					(name "A")
@@ -9957,9 +9883,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9d913504-1157-4270-905e-693f1e0a80e5")
+			(tstamps "a361e89b-6fff-4b12-9cc5-e6cb9834186c")
 			(units
 				(unit
 					(name "A")
@@ -10011,9 +9937,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "7a55c936-160c-4e92-b97e-6c23ef2da0f6")
+			(tstamps "67661d4c-4073-4b85-ba11-6cc990fa86bc")
 			(units
 				(unit
 					(name "A")
@@ -10065,9 +9991,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "5558a2a1-dd21-435c-b941-dc8151523b76")
+			(tstamps "36f81985-69f2-465c-b4f5-4e1ac1908d2f")
 			(units
 				(unit
 					(name "A")
@@ -10119,9 +10045,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a1473bfa-a316-4565-97fd-3dfa201a6530")
+			(tstamps "a9f8d3bc-b41c-452c-ab65-b1eb7a8d5cd9")
 			(units
 				(unit
 					(name "A")
@@ -10173,9 +10099,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f4c17efc-90a8-4e71-b863-af1d511aebd1")
+			(tstamps "36586918-f839-4e01-aa55-a48a5aa7fc3e")
 			(units
 				(unit
 					(name "A")
@@ -10227,9 +10153,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "cdf86a51-7e15-4384-a15d-f034d2164afd")
+			(tstamps "1f2a1f09-10a4-4388-8a3b-23b151e0f642")
 			(units
 				(unit
 					(name "A")
@@ -10281,9 +10207,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "1f305e98-1109-4d73-a413-490c0f60c468")
+			(tstamps "aeede8c6-4d35-4971-a944-12480e244c05")
 			(units
 				(unit
 					(name "A")
@@ -10335,9 +10261,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "8480de60-ac30-4aa9-a5ac-e1fece34fa15")
+			(tstamps "7e78b3ab-6557-4ccc-a9b2-51731d66973f")
 			(units
 				(unit
 					(name "A")
@@ -10389,9 +10315,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2e3f293a-925b-4115-bea8-2398510510b5")
+			(tstamps "fd442b06-b8d1-40fa-9569-013d836f9f23")
 			(units
 				(unit
 					(name "A")
@@ -10443,9 +10369,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "da6ad6e2-90d1-490b-9509-45f7148e1adb")
+			(tstamps "913750d5-58e8-4a0a-9029-88a51a53f26b")
 			(units
 				(unit
 					(name "A")
@@ -10497,9 +10423,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ce484dce-fca5-40b0-8e2d-97fe3ff779e4")
+			(tstamps "e6caf1c9-86a3-4315-be12-a8bdb48fea09")
 			(units
 				(unit
 					(name "A")
@@ -10551,9 +10477,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2d50375a-20b0-4679-adf9-2cde6a68906d")
+			(tstamps "2279fb98-cd16-40df-a664-b76f7f700cbf")
 			(units
 				(unit
 					(name "A")
@@ -10605,9 +10531,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "010174ea-b536-4066-89cc-dad0881bff30")
+			(tstamps "e9fc3628-ca4b-484c-8d7e-53e092266ca8")
 			(units
 				(unit
 					(name "A")
@@ -10659,9 +10585,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "d0ea5050-520e-484f-8052-e6785f993029")
+			(tstamps "fc22c71d-4896-4a99-9b8c-eb8bc6508c43")
 			(units
 				(unit
 					(name "A")
@@ -10713,9 +10639,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "6b217c7e-c759-446f-8673-e631344356a9")
+			(tstamps "7d7eabda-5ef7-477a-92e7-33589a8d0e72")
 			(units
 				(unit
 					(name "A")
@@ -10767,9 +10693,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "63e828bc-fa23-4b6d-b9ec-8140862202f8")
+			(tstamps "a50e54d9-d027-47cc-8f52-28c0dc20dadf")
 			(units
 				(unit
 					(name "A")
@@ -10821,9 +10747,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "8b685469-2fab-4e02-b924-cd134897b04d")
+			(tstamps "e7b384aa-e826-4104-8a43-27dcf768b950")
 			(units
 				(unit
 					(name "A")
@@ -10875,9 +10801,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "443b107f-8b74-4cd7-9098-eaa13cd3c95e")
+			(tstamps "46880b55-8f60-410f-b252-d7a1d1a0ac70")
 			(units
 				(unit
 					(name "A")
@@ -10929,9 +10855,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "977aa896-ba50-45d8-939b-56513cee1287")
+			(tstamps "7ee12053-dc08-444b-ad47-d2dcbf5bf893")
 			(units
 				(unit
 					(name "A")
@@ -10983,9 +10909,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "850ec850-3537-4780-b36f-8f9215ef9ee4")
+			(tstamps "92ae0de1-4ee7-4755-bc06-474d81c3fc49")
 			(units
 				(unit
 					(name "A")
@@ -11037,9 +10963,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ad4ff995-7f3c-4e0c-aae1-dcff4276c177")
+			(tstamps "775bbbb7-0577-4d1b-bc96-068bb1ae4760")
 			(units
 				(unit
 					(name "A")
@@ -11091,9 +11017,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a7e28707-3195-4c97-ae4e-e04fcca67f07")
+			(tstamps "368a3066-e486-4548-8986-57718231b003")
 			(units
 				(unit
 					(name "A")
@@ -11145,9 +11071,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "de3c3d47-28de-45fe-9a9b-633836244054")
+			(tstamps "d780d19f-5030-40de-917c-90451028677e")
 			(units
 				(unit
 					(name "A")
@@ -11199,9 +11125,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "e5f1d9f4-64ab-468d-9a60-d8ee01f0f501")
+			(tstamps "da77dc83-66b6-49ab-81a1-b8721874c90b")
 			(units
 				(unit
 					(name "A")
@@ -11253,9 +11179,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "85e1d5b7-7e7c-409e-a29e-b207e62b1c62")
+			(tstamps "64833a45-edd1-4ebc-a1f0-f5156a9bedf7")
 			(units
 				(unit
 					(name "A")
@@ -11307,9 +11233,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a79277b1-5eab-4b07-98a9-20f99a57d29e")
+			(tstamps "d3f3cd05-7c40-4b39-a85f-6afc2a6f1004")
 			(units
 				(unit
 					(name "A")
@@ -11361,9 +11287,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f69070c2-269b-4c0e-8216-b139d1c488e6")
+			(tstamps "99788bcc-e495-4aba-b079-4d9e3f04f49e")
 			(units
 				(unit
 					(name "A")
@@ -11415,9 +11341,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "02f4313d-64d2-44ba-aa89-b25b9f4ee801")
+			(tstamps "4d3b8443-2626-41ef-82f2-2eecbcd4d624")
 			(units
 				(unit
 					(name "A")
@@ -11469,9 +11395,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "169f1de9-542c-4964-982e-9e0c9db42e8a")
+			(tstamps "3303ffeb-51e3-4b57-a898-bc657b9229f9")
 			(units
 				(unit
 					(name "A")
@@ -11523,9 +11449,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "3c1eca78-bb5c-491a-9154-9685d08c7b08")
+			(tstamps "0439eec6-2ae9-4596-87c1-dc9acc680ac7")
 			(units
 				(unit
 					(name "A")
@@ -11577,9 +11503,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "d8429111-8331-400e-a571-ed85cea9e5c3")
+			(tstamps "870ad612-01ba-41fa-90f0-6b2faa57cb4e")
 			(units
 				(unit
 					(name "A")
@@ -11631,9 +11557,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "d5a0b2c2-74a9-4188-9e96-05d2ffa785f5")
+			(tstamps "a5f41433-d243-4dfb-8088-b45288863f1b")
 			(units
 				(unit
 					(name "A")
@@ -11685,9 +11611,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "eeccdc9b-66dd-46ec-b044-b8fc75aa8f8d")
+			(tstamps "d3dbc140-25aa-4bb8-9c71-da3d202bcf4b")
 			(units
 				(unit
 					(name "A")
@@ -11739,9 +11665,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a8d0a4fa-9092-4e7e-b5ec-846d3aec05ec")
+			(tstamps "dbc82cbf-1751-46f5-ae16-6b45c73161be")
 			(units
 				(unit
 					(name "A")
@@ -11793,9 +11719,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "a56151f3-da67-4073-b8eb-b4378fc1637e")
+			(tstamps "e236971a-4ec3-44cd-91a7-cc7c341e864f")
 			(units
 				(unit
 					(name "A")
@@ -11847,9 +11773,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "1de99f64-60a8-406c-85aa-d862963714ad")
+			(tstamps "8ee8b773-36fb-4a92-a532-3c0a8f64f578")
 			(units
 				(unit
 					(name "A")
@@ -11901,9 +11827,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9e727cb7-1c6f-4c15-9104-760af689b52b")
+			(tstamps "0196aa64-03ff-40c7-8b63-6866daa60e07")
 			(units
 				(unit
 					(name "A")
@@ -11955,9 +11881,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "9e9990f8-1334-4952-93a9-a1678ca77574")
+			(tstamps "5d5208e2-a03a-45f0-ac5e-abca0a8fe9cd")
 			(units
 				(unit
 					(name "A")
@@ -12015,9 +11941,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "c5bfc85d-f6dc-4ce2-85f0-8413557e4dc4")
+			(tstamps "ebf2b179-2f8d-4750-b6a7-a999c464e4d6")
 			(units
 				(unit
 					(name "A")
@@ -12075,9 +12001,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "3a0d0930-795f-46a6-9e35-59a4827e7aa0")
+			(tstamps "d64e5aa9-c804-45fc-9af1-bedee4f5fb81")
 			(units
 				(unit
 					(name "A")
@@ -12135,9 +12061,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "2d8cbe1a-c472-4357-9973-632d28163f2c")
+			(tstamps "debbfbde-490c-4b7f-ba77-3a22da2517f9")
 			(units
 				(unit
 					(name "A")
@@ -12195,9 +12121,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "991c8363-3212-4e0e-a756-a47e700e4ec8")
+			(tstamps "c15758d1-7bfa-4f10-b9e8-991784ba312f")
 			(units
 				(unit
 					(name "A")
@@ -12255,9 +12181,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "8190ab5f-727b-41df-99b7-06e98ba6dfb5")
+			(tstamps "a0ccc33a-4fcf-4896-a5ae-f1631a109ca2")
 			(units
 				(unit
 					(name "A")
@@ -12315,9 +12241,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "04906e73-e4ed-4902-b87e-6c675ca39fb4")
+			(tstamps "6e05d4a1-4853-47fc-8559-491b12e599a0")
 			(units
 				(unit
 					(name "A")
@@ -12375,9 +12301,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "f8b382ee-eb01-4eaa-a33a-60c79f0900cc")
+			(tstamps "4bdcb1ef-f444-4e9b-bcb8-babaeee0429f")
 			(units
 				(unit
 					(name "A")
@@ -12435,9 +12361,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "684fd502-dbbd-46d7-ba20-b53f00d53206")
+			(tstamps "d3185224-4abf-4cc8-a812-42327a2fece1")
 			(units
 				(unit
 					(name "A")
@@ -12495,9 +12421,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "44b59d15-b13b-466f-aba6-5199fa0ccc68")
+			(tstamps "6093c2d2-f27d-4bfc-ad29-98822151f3ac")
 			(units
 				(unit
 					(name "A")
@@ -12555,9 +12481,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "ee77920c-6a5c-4c00-9c68-6a7fd999768b")
+			(tstamps "8904b583-525e-4740-81d9-76387a4aea1d")
 			(units
 				(unit
 					(name "A")
@@ -12615,9 +12541,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "7fd5322c-f981-4aff-907b-987d2a4d5f88")
+			(tstamps "fc26aa72-963f-41a4-9663-95d166b59a70")
 			(units
 				(unit
 					(name "A")
@@ -12675,9 +12601,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "81458426-47e5-437c-a668-56ccc8c7adba")
+			(tstamps "67d2a87d-6963-4194-b823-2d897f08ea47")
 			(units
 				(unit
 					(name "A")
@@ -12735,9 +12661,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "c3ad95f2-f8ab-4400-8688-eb7294d79874")
+			(tstamps "fd1bfee5-d8ed-4caa-a53e-e003fb4480ae")
 			(units
 				(unit
 					(name "A")
@@ -12795,9 +12721,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "10750338-bd69-4be6-9a82-24e1b8dc5146")
+			(tstamps "84508fd5-c2e9-4bc7-bf34-3d6d195799e1")
 			(units
 				(unit
 					(name "A")
@@ -12855,9 +12781,9 @@
 			)
 			(sheetpath
 				(names "/16 ngo ra transistor/")
-				(tstamps "/6e42ed1c-9473-48f6-85df-66e09bc6ff15/")
+				(tstamps "/0cff33f5-9441-43c5-b319-8164c804d54e/")
 			)
-			(tstamps "50e1c28b-4841-434d-99c1-8e41d5e65657")
+			(tstamps "58273848-b3ea-4aae-8f82-95154e042154")
 			(units
 				(unit
 					(name "A")
@@ -12915,9 +12841,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "9daf1710-9307-412e-ac04-cac3997f39c9")
+			(tstamps "0036373a-39a5-40a1-8ad0-22431cbf2ddb")
 			(units
 				(unit
 					(name "A")
@@ -12969,9 +12895,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "b152845a-d81e-4731-9991-a7c575aaf21b")
+			(tstamps "b3d8ee0a-b7e1-4be6-8a71-b44a3d2e846b")
 			(units
 				(unit
 					(name "A")
@@ -13023,9 +12949,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "f931bb89-67cf-4c2d-87e4-29cb98886e0c")
+			(tstamps "43b4cbee-3b93-442a-ba8a-624b66a245a0")
 			(units
 				(unit
 					(name "A")
@@ -13077,9 +13003,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "48210f08-4d4b-4578-9b95-319876518496")
+			(tstamps "2fdd21b5-f041-4ba0-9b90-06aff740af12")
 			(units
 				(unit
 					(name "A")
@@ -13131,9 +13057,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "7e9d22a6-5ba8-43b5-b3ef-e357d5536c6f")
+			(tstamps "395ce4b9-ee88-4475-9a65-6ab8b325c2cf")
 			(units
 				(unit
 					(name "A")
@@ -13185,9 +13111,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "f764de2c-a92e-454c-9c8a-b9b5d932836d")
+			(tstamps "370e176b-7b5a-4336-9fdd-6a77175d009d")
 			(units
 				(unit
 					(name "A")
@@ -13239,9 +13165,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "7dbab6d0-4ce0-4527-93f5-2e154e716686")
+			(tstamps "3676888b-3cc6-4a09-9936-18ac7b280ae8")
 			(units
 				(unit
 					(name "A")
@@ -13293,9 +13219,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "1da656b4-babb-47e0-b694-920c359a196d")
+			(tstamps "5b811460-c103-4ca2-b50d-94953935cb3d")
 			(units
 				(unit
 					(name "A")
@@ -13347,9 +13273,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "23bf2077-e0e1-4b42-b525-f82945042eb5")
+			(tstamps "a479345b-70f7-4c3f-8c03-9774b5a480f3")
 			(units
 				(unit
 					(name "A")
@@ -13401,9 +13327,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "94afc29f-8e45-4e25-b73f-c77f60f4c7ff")
+			(tstamps "6f1c95e1-9c8b-4578-a862-9d1bbc89fbf6")
 			(units
 				(unit
 					(name "A")
@@ -13455,9 +13381,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "8294b85f-5ca4-4d17-aea7-c0b0a4dda576")
+			(tstamps "ef60af03-81d7-446d-a8e9-67bdc8356a88")
 			(units
 				(unit
 					(name "A")
@@ -13509,9 +13435,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "1c80b35b-f7b5-4b35-84ab-80ca421308f9")
+			(tstamps "2a6fb5d1-6ccf-429f-abdf-ce73b8cd04cc")
 			(units
 				(unit
 					(name "A")
@@ -13563,9 +13489,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "0a051b58-e635-496b-841e-6cbf9274f87c")
+			(tstamps "83e423f9-138e-456c-aa5e-6d0b1d6a7ba5")
 			(units
 				(unit
 					(name "A")
@@ -13617,9 +13543,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "67507021-71e3-4ac9-9490-a131987c753e")
+			(tstamps "f5ef0bf6-a5d9-440c-a878-689d2f6bd56d")
 			(units
 				(unit
 					(name "A")
@@ -13671,9 +13597,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "eab47e2b-62ed-4e49-bcea-c4038bce7474")
+			(tstamps "47d6ecf6-c4b1-49c2-bc8f-6f33bbb0242a")
 			(units
 				(unit
 					(name "A")
@@ -13725,9 +13651,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "cf5e1595-f690-4367-acc1-cf3672873cc1")
+			(tstamps "866d2787-e3cf-42f2-a805-197862e47b4a")
 			(units
 				(unit
 					(name "A")
@@ -13779,9 +13705,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "ab3618d4-9279-44ee-9511-41839c80e40f")
+			(tstamps "f7daf800-0f77-482a-9f29-3b73e829473d")
 			(units
 				(unit
 					(name "A")
@@ -13833,9 +13759,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "b41bc563-0b71-4bc0-90e0-467be5c4ad4a")
+			(tstamps "f93f613a-81cc-49c7-8e6c-f0f279db7884")
 			(units
 				(unit
 					(name "A")
@@ -13887,9 +13813,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "36763700-5f4f-46d1-b3be-1f3c1b537d08")
+			(tstamps "92feb154-0f25-46f4-bf44-6ae357bbd10b")
 			(units
 				(unit
 					(name "A")
@@ -13941,9 +13867,549 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "27f1d8f6-1122-43a0-8b93-bc66e3bd2f80")
+			(tstamps "102482b0-786b-4051-8fbd-527e0939258a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F701")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "39b270f0-2828-405f-a73c-f8e9a8204a57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F702")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "eb17bc91-1e25-43cf-936b-cda3e8213796")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F703")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "b7c1599f-45cc-411f-ace9-ca9b56d1466a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F704")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "b74861e7-61dd-40c3-bd9c-a09afa5dc0c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F705")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "ec76a1cc-25fd-4e04-84ac-8a8c8c96fcd8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F706")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "1e2cf177-51f2-422e-87eb-159f97082781")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F707")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "de4d235d-9f6c-42c9-b13f-27076c29e4f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F708")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "86ec8d26-cfa3-479c-90c9-c693fcb27099")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F709")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "3bfe74d7-4ba9-4d0a-ba79-1d5cb24972a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F710")
+			(value "PTC 50mA/30V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "Sheetname")
+				(value "10 ngo vao analog")
+			)
+			(property
+				(name "Sheetfile")
+				(value "analog.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/10 ngo vao analog/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
+			)
+			(tstamps "ba24ea00-128f-4926-b83d-1310271813bb")
 			(units
 				(unit
 					(name "A")
@@ -13960,7 +14426,7 @@
 		)
 		(comp
 			(ref "F711")
-			(value "MF-MSMF050-2 0.5A/60V")
+			(value "PTC 0.5A/60V (1812)")
 			(footprint "Fuse:Fuse_1812_4532Metric")
 			(description "Resettable fuse, polymeric positive temperature coefficient")
 			(fields
@@ -13995,9 +14461,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "97e660e9-eaa1-4a61-b7ab-18bddfcd034c")
+			(tstamps "7e43de98-78f0-44f5-817a-5c6f3d1767ad")
 			(units
 				(unit
 					(name "A")
@@ -14049,9 +14515,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "17a93fe7-dcec-4401-8f30-33bfb666de41")
+			(tstamps "9faf5908-eb30-41ea-b6a2-b3cecad72c7e")
 			(units
 				(unit
 					(name "A")
@@ -14127,9 +14593,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "a47f0e3c-e7fc-4103-a605-501a4ecf887c")
+			(tstamps "d52b12bd-3d18-4fc2-8638-b6c2421b306c")
 			(units
 				(unit
 					(name "A")
@@ -14158,12 +14624,12 @@
 		)
 		(comp
 			(ref "R701")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14193,9 +14659,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "37ea685c-7a58-48f8-a1fe-7f3b9a357154")
+			(tstamps "5e301dd5-596a-4f92-a89e-7da4938654ab")
 			(units
 				(unit
 					(name "A")
@@ -14247,9 +14713,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "2dcf82c8-b3ff-4f2d-a498-5f2fb6e3ac88")
+			(tstamps "bbe97445-008a-4257-b063-35a1967f22ce")
 			(units
 				(unit
 					(name "A")
@@ -14266,12 +14732,12 @@
 		)
 		(comp
 			(ref "R705")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14301,9 +14767,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "994e606d-9f88-495b-ad59-9fe88368b907")
+			(tstamps "a17b9b5e-7954-4f69-9595-920acdb2458f")
 			(units
 				(unit
 					(name "A")
@@ -14355,9 +14821,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "f97cf193-2602-4ffa-b13b-870a532ad937")
+			(tstamps "9556d97a-112c-458e-a4b5-21efee2fda57")
 			(units
 				(unit
 					(name "A")
@@ -14374,12 +14840,12 @@
 		)
 		(comp
 			(ref "R709")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14409,9 +14875,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "02850fa0-7fab-48bf-a602-34e5ce80acbe")
+			(tstamps "b79c4351-9f0b-4fe9-8d99-7d06f5865ffd")
 			(units
 				(unit
 					(name "A")
@@ -14463,9 +14929,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "40ba9ae6-2c4a-4a3a-9224-a7de85255684")
+			(tstamps "6e2d3f03-871c-485a-a428-794e0198a56c")
 			(units
 				(unit
 					(name "A")
@@ -14482,12 +14948,12 @@
 		)
 		(comp
 			(ref "R713")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14517,9 +14983,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "4af44a5e-000a-4d6c-9b5a-ca98e05416b2")
+			(tstamps "d16702e4-a4bd-4533-a9c0-d318e156d64c")
 			(units
 				(unit
 					(name "A")
@@ -14571,9 +15037,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "162bf0bd-9bed-44ac-8894-8eac8f28c4f1")
+			(tstamps "951ffb09-0397-42cd-88b3-c4f140abcb9d")
 			(units
 				(unit
 					(name "A")
@@ -14590,12 +15056,12 @@
 		)
 		(comp
 			(ref "R717")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14625,9 +15091,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "16a42328-f46a-4007-ad3b-3f632c61b609")
+			(tstamps "e4bd30eb-ead7-4d12-a812-c4cd0f0e58ae")
 			(units
 				(unit
 					(name "A")
@@ -14679,9 +15145,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "2e31cd9f-67d7-4698-b839-429242a847f0")
+			(tstamps "90b89e69-4dcf-43c1-b2d5-9841b7844538")
 			(units
 				(unit
 					(name "A")
@@ -14698,12 +15164,12 @@
 		)
 		(comp
 			(ref "R721")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14733,9 +15199,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "d13a8992-226a-467d-bd4f-4fd5fe211a14")
+			(tstamps "4158918e-044e-442d-b712-1247684ed2c6")
 			(units
 				(unit
 					(name "A")
@@ -14787,9 +15253,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "05329947-507e-4d14-a694-e216ff6a5466")
+			(tstamps "8fab90b2-e249-48d9-b85f-5f6811c9a6ad")
 			(units
 				(unit
 					(name "A")
@@ -14806,12 +15272,12 @@
 		)
 		(comp
 			(ref "R725")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14841,9 +15307,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "8d1b67fe-043a-44ee-ae6c-2ea8fdc091e6")
+			(tstamps "86cb7a5a-d71d-4cb7-8ff1-193118ab02a8")
 			(units
 				(unit
 					(name "A")
@@ -14895,9 +15361,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "b42fc744-5413-4c6b-9b9e-8cfe88194a8a")
+			(tstamps "39a74d97-5791-4ca2-bede-13f70a747ccb")
 			(units
 				(unit
 					(name "A")
@@ -14914,12 +15380,12 @@
 		)
 		(comp
 			(ref "R729")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14949,9 +15415,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "c6710b19-2765-4fea-b116-ebf3bc5332cc")
+			(tstamps "54281129-3e8c-4ca4-99bc-276ecbc32615")
 			(units
 				(unit
 					(name "A")
@@ -15003,9 +15469,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "15095a52-6f31-49f7-91bd-3499c7dc7190")
+			(tstamps "837eec33-4511-41bd-b2b6-48b095f19563")
 			(units
 				(unit
 					(name "A")
@@ -15022,12 +15488,12 @@
 		)
 		(comp
 			(ref "R733")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15057,9 +15523,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "2bc3f625-0079-4fb0-99a8-d9a1e6ec7075")
+			(tstamps "1db8a3fe-e51b-4090-bec9-c56b63cea7f2")
 			(units
 				(unit
 					(name "A")
@@ -15111,9 +15577,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "d44c11e8-40c9-4e33-aeae-4556f1139167")
+			(tstamps "2ee0de0a-8963-4a59-aea2-67e509430ec5")
 			(units
 				(unit
 					(name "A")
@@ -15130,12 +15596,12 @@
 		)
 		(comp
 			(ref "R737")
-			(value "120 0.1% 25ppm")
-			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(value "120 0.1% 25ppm 1W")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
 			(description "Resistor")
 			(fields
 				(field
-					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15165,9 +15631,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "ba80590b-c46b-46fd-95c0-e412246338c8")
+			(tstamps "41d04cd2-c72e-4367-9a1b-b53a88607bfe")
 			(units
 				(unit
 					(name "A")
@@ -15219,9 +15685,9 @@
 			)
 			(sheetpath
 				(names "/10 ngo vao analog/")
-				(tstamps "/b3419e11-0b39-4a8c-ad78-72e873a25840/")
+				(tstamps "/886895e5-df47-4993-aaf2-bbc6da89218b/")
 			)
-			(tstamps "938ffa85-7aef-4581-90a6-751087128097")
+			(tstamps "5f2d32e6-26bd-4d2f-a4ab-c4ce3ebda67f")
 			(units
 				(unit
 					(name "A")
@@ -15240,80 +15706,6 @@
 	(groups)
 	(variants)
 	(libparts
-		(libpart
-			(lib "Connector")
-			(part "Conn_ARM_JTAG_SWD_10")
-			(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
-			(docs "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
-			(footprints
-				(fp "PinHeader?2x05?P1.27mm*")
-			)
-			(fields
-				(field
-					(name "Reference") "J")
-				(field
-					(name "Value") "Conn_ARM_JTAG_SWD_10")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
-				(field
-					(name "Description") "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "VTref")
-					(type "power_in")
-				)
-				(pin
-					(num "2")
-					(name "SWDIO/TMS")
-					(type "bidirectional")
-				)
-				(pin
-					(num "3")
-					(name "GND")
-					(type "power_in")
-				)
-				(pin
-					(num "4")
-					(name "SWCLK/TCK")
-					(type "output")
-				)
-				(pin
-					(num "5")
-					(name "GND")
-					(type "passive")
-				)
-				(pin
-					(num "6")
-					(name "SWO/TDO")
-					(type "input")
-				)
-				(pin
-					(num "7")
-					(name "KEY")
-					(type "no_connect")
-				)
-				(pin
-					(num "8")
-					(name "NC/TDI")
-					(type "output")
-				)
-				(pin
-					(num "9")
-					(name "GNDDetect")
-					(type "passive")
-				)
-				(pin
-					(num "10")
-					(name "~{RESET}")
-					(type "open_collector")
-				)
-			)
-		)
 		(libpart
 			(lib "Connector")
 			(part "Screw_Terminal_01x02")
@@ -15581,6 +15973,55 @@
 				(pin
 					(num "SH")
 					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x05")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x05")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
 					(type "passive")
 				)
 			)
@@ -16024,9 +16465,9 @@
 		)
 		(libpart
 			(lib "Diode")
-			(part "SS16")
-			(description "60V 1A Schottky Diode, SMA")
-			(docs "https://www.vishay.com/docs/88746/ss12.pdf")
+			(part "SS310")
+			(description "100V 3A Schottky Diode, SMA")
+			(docs "https://www.microdiode.com/uploadfiles//PDF/SS32-THRU-SS3200-SMA.pdf")
 			(footprints
 				(fp "D*SMA*")
 			)
@@ -16034,13 +16475,13 @@
 				(field
 					(name "Reference") "D")
 				(field
-					(name "Value") "SS16")
+					(name "Value") "SS310")
 				(field
 					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+					(name "Datasheet") "https://www.microdiode.com/uploadfiles//PDF/SS32-THRU-SS3200-SMA.pdf")
 				(field
-					(name "Description") "60V 1A Schottky Diode, SMA")
+					(name "Description") "100V 3A Schottky Diode, SMA")
 			)
 			(pins
 				(pin
@@ -16051,47 +16492,6 @@
 				(pin
 					(num "2")
 					(name "A")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Filter")
-			(part "Choke_CommonMode_FerriteCore_1234")
-			(description "Generic common-mode choke, ferrite core, 1234 pin order")
-			(fields
-				(field
-					(name "Reference") "FL")
-				(field
-					(name "Value") "Choke_CommonMode_FerriteCore_1234")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic common-mode choke, ferrite core, 1234 pin order")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "2")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "3")
-					(type "passive")
-				)
-				(pin
-					(num "4")
-					(name "4")
 					(type "passive")
 				)
 			)
@@ -17012,54 +17412,49 @@
 		)
 		(libpart
 			(lib "Regulator_Switching")
-			(part "LMR16006YQ5")
-			(description "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Fixed 5.0V output voltage, SOT-23-6 package")
-			(docs "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
+			(part "LM2596S-5")
+			(description "5V 3A Step-Down Voltage Regulator, TO-263")
+			(docs "http://www.ti.com/lit/ds/symlink/lm2596.pdf")
 			(footprints
-				(fp "SOT?23*")
+				(fp "TO?263*")
 			)
 			(fields
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "LMR16006YQ5")
+					(name "Value") "LM2596S-5")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+					(name "Footprint") "Package_TO_SOT_SMD:TO-263-5_TabPin3")
 				(field
-					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf")
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm2596.pdf")
 				(field
-					(name "Description") "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Fixed 5.0V output voltage, SOT-23-6 package")
+					(name "Description") "5V 3A Step-Down Voltage Regulator, TO-263")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "CB")
-					(type "input")
-				)
-				(pin
-					(num "2")
-					(name "GND")
-					(type "power_in")
-				)
-				(pin
-					(num "3")
-					(name "FB")
-					(type "input")
-				)
-				(pin
-					(num "4")
-					(name "~{SHDN}")
-					(type "input")
-				)
-				(pin
-					(num "5")
 					(name "VIN")
 					(type "power_in")
 				)
 				(pin
-					(num "6")
-					(name "SW")
+					(num "2")
+					(name "OUT")
 					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "~{ON}/OFF")
+					(type "input")
 				)
 			)
 		)
@@ -17223,16 +17618,16 @@
 			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
 		)
 		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
 			(logical "Device")
 			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
 		)
 		(library
 			(logical "Diode")
 			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
-		)
-		(library
-			(logical "Filter")
-			(uri "${KICAD10_SYMBOL_DIR}/Filter.kicad_sym")
 		)
 		(library
 			(logical "Interface_USB")
@@ -17289,12 +17684,12 @@
 			(name "+3.3VA")
 			(class "Supply")
 			(node
-				(ref "C113")
+				(ref "C112")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "C114")
+				(ref "C113")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -17331,12 +17726,12 @@
 			(name "+3V3")
 			(class "Supply")
 			(node
-				(ref "C111")
+				(ref "C110")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "C112")
+				(ref "C111")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -17403,8 +17798,8 @@
 			(node
 				(ref "J201")
 				(pin "1")
-				(pinfunction "VTref_1")
-				(pintype "power_in")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
 			)
 			(node
 				(ref "J401")
@@ -17516,7 +17911,7 @@
 			(name "+5V")
 			(class "Power")
 			(node
-				(ref "C110")
+				(ref "C109")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -17580,14 +17975,8 @@
 			)
 			(node
 				(ref "U101")
-				(pin "4")
-				(pinfunction "~{SHDN}_4")
-				(pintype "input")
-			)
-			(node
-				(ref "U101")
-				(pin "5")
-				(pinfunction "VIN_5")
+				(pin "1")
+				(pinfunction "VIN_1")
 				(pintype "power_in")
 			)
 		)
@@ -17596,15 +17985,30 @@
 			(name "/10 ngo vao analog/AI1_IN")
 			(class "Default")
 			(node
-				(ref "D701")
-				(pin "2")
-				(pinfunction "A2_2")
+				(ref "F701")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
 				(ref "J701")
 				(pin "1")
 				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/10 ngo vao analog/AI1_P")
+			(class "Default")
+			(node
+				(ref "D701")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F701")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17619,8 +18023,24 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "7")
 			(name "/10 ngo vao analog/AI2_IN")
+			(class "Default")
+			(node
+				(ref "F702")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/10 ngo vao analog/AI2_P")
 			(class "Default")
 			(node
 				(ref "D702")
@@ -17629,9 +18049,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
+				(ref "F702")
 				(pin "2")
-				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -17646,8 +18065,24 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "9")
 			(name "/10 ngo vao analog/AI3_IN")
+			(class "Default")
+			(node
+				(ref "F703")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/10 ngo vao analog/AI3_P")
 			(class "Default")
 			(node
 				(ref "D703")
@@ -17656,9 +18091,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(ref "F703")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17673,8 +18107,24 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "11")
 			(name "/10 ngo vao analog/AI4_IN")
+			(class "Default")
+			(node
+				(ref "F704")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/10 ngo vao analog/AI4_P")
 			(class "Default")
 			(node
 				(ref "D704")
@@ -17683,9 +18133,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "4")
-				(pinfunction "Pin_4_4")
+				(ref "F704")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17700,8 +18149,24 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "13")
 			(name "/10 ngo vao analog/AI5_IN")
+			(class "Default")
+			(node
+				(ref "F705")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/10 ngo vao analog/AI5_P")
 			(class "Default")
 			(node
 				(ref "D705")
@@ -17710,9 +18175,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "5")
-				(pinfunction "Pin_5_5")
+				(ref "F705")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17727,8 +18191,24 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "15")
 			(name "/10 ngo vao analog/AI6_IN")
+			(class "Default")
+			(node
+				(ref "F706")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/10 ngo vao analog/AI6_P")
 			(class "Default")
 			(node
 				(ref "D706")
@@ -17737,9 +18217,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "6")
-				(pinfunction "Pin_6_6")
+				(ref "F706")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17754,8 +18233,24 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "17")
 			(name "/10 ngo vao analog/AI7_IN")
+			(class "Default")
+			(node
+				(ref "F707")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/10 ngo vao analog/AI7_P")
 			(class "Default")
 			(node
 				(ref "D707")
@@ -17764,9 +18259,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "7")
-				(pinfunction "Pin_7_7")
+				(ref "F707")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17781,8 +18275,24 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "19")
 			(name "/10 ngo vao analog/AI8_IN")
+			(class "Default")
+			(node
+				(ref "F708")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/10 ngo vao analog/AI8_P")
 			(class "Default")
 			(node
 				(ref "D708")
@@ -17791,9 +18301,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "8")
-				(pinfunction "Pin_8_8")
+				(ref "F708")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17808,8 +18317,24 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "21")
 			(name "/10 ngo vao analog/AI9_IN")
+			(class "Default")
+			(node
+				(ref "F709")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/10 ngo vao analog/AI9_P")
 			(class "Default")
 			(node
 				(ref "D709")
@@ -17818,9 +18343,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "9")
-				(pinfunction "Pin_9_9")
+				(ref "F709")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17835,8 +18359,24 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "23")
 			(name "/10 ngo vao analog/AI10_IN")
+			(class "Default")
+			(node
+				(ref "F710")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/10 ngo vao analog/AI10_P")
 			(class "Default")
 			(node
 				(ref "D710")
@@ -17845,9 +18385,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J701")
-				(pin "10")
-				(pinfunction "Pin_10_10")
+				(ref "F710")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -17862,7 +18401,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "25")
 			(name "/10 ngo vao analog/V24_LOOP")
 			(class "Power")
 			(node
@@ -17890,7 +18429,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "26")
 			(name "/16 ngo ra transistor/COM_OUT")
 			(class "Power")
 			(node
@@ -18099,7 +18638,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "27")
 			(name "/16 ngo ra transistor/V24_OUT")
 			(class "Power")
 			(node
@@ -18215,15 +18754,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J501")
+				(ref "F501")
 				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J502")
-				(pin "2")
-				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -18388,7 +18920,29 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "28")
+			(name "/16 ngo ra transistor/VOUT_IN")
+			(class "Default")
+			(node
+				(ref "F501")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J501")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J502")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
 			(name "/16 ngo ra transistor/Y1")
 			(class "Power")
 			(node
@@ -18417,7 +18971,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "30")
 			(name "/16 ngo ra transistor/Y2")
 			(class "Power")
 			(node
@@ -18446,7 +19000,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "31")
 			(name "/16 ngo ra transistor/Y3")
 			(class "Power")
 			(node
@@ -18475,7 +19029,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "32")
 			(name "/16 ngo ra transistor/Y4")
 			(class "Power")
 			(node
@@ -18504,7 +19058,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "33")
 			(name "/16 ngo ra transistor/Y5")
 			(class "Power")
 			(node
@@ -18533,7 +19087,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "34")
 			(name "/16 ngo ra transistor/Y6")
 			(class "Power")
 			(node
@@ -18562,7 +19116,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "35")
 			(name "/16 ngo ra transistor/Y7")
 			(class "Power")
 			(node
@@ -18591,7 +19145,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "36")
 			(name "/16 ngo ra transistor/Y8")
 			(class "Power")
 			(node
@@ -18620,7 +19174,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "37")
 			(name "/16 ngo ra transistor/Y9")
 			(class "Power")
 			(node
@@ -18649,7 +19203,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "38")
 			(name "/16 ngo ra transistor/Y10")
 			(class "Power")
 			(node
@@ -18678,7 +19232,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "39")
 			(name "/16 ngo ra transistor/Y11")
 			(class "Power")
 			(node
@@ -18707,7 +19261,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "40")
 			(name "/16 ngo ra transistor/Y12")
 			(class "Power")
 			(node
@@ -18736,7 +19290,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "41")
 			(name "/16 ngo ra transistor/Y13")
 			(class "Power")
 			(node
@@ -18765,7 +19319,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "42")
 			(name "/16 ngo ra transistor/Y14")
 			(class "Power")
 			(node
@@ -18794,7 +19348,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "43")
 			(name "/16 ngo ra transistor/Y15")
 			(class "Power")
 			(node
@@ -18823,7 +19377,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "44")
 			(name "/16 ngo ra transistor/Y16")
 			(class "Power")
 			(node
@@ -18852,7 +19406,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "45")
 			(name "/MCU STM32F407VET6/BOOT1")
 			(class "Default")
 			(node
@@ -18868,7 +19422,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "46")
 			(name "/MCU STM32F407VET6/ERR_A")
 			(class "Default")
 			(node
@@ -18884,7 +19438,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "47")
 			(name "/MCU STM32F407VET6/LED_ERR")
 			(class "Default")
 			(node
@@ -18900,7 +19454,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "48")
 			(name "/MCU STM32F407VET6/LED_RUN")
 			(class "Default")
 			(node
@@ -18916,7 +19470,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "49")
 			(name "/MCU STM32F407VET6/OSC_IN")
 			(class "Default")
 			(node
@@ -18938,7 +19492,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "50")
 			(name "/MCU STM32F407VET6/OSC_OUT")
 			(class "Default")
 			(node
@@ -18960,7 +19514,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "51")
 			(name "/MCU STM32F407VET6/RUN_A")
 			(class "Default")
 			(node
@@ -18976,14 +19530,14 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "52")
 			(name "/MCU STM32F407VET6/SWCLK")
 			(class "Default")
 			(node
 				(ref "J201")
-				(pin "4")
-				(pinfunction "SWCLK/TCK_4")
-				(pintype "output")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
 			)
 			(node
 				(ref "U200")
@@ -18993,14 +19547,14 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "53")
 			(name "/MCU STM32F407VET6/SWDIO")
 			(class "Default")
 			(node
 				(ref "J201")
 				(pin "2")
-				(pinfunction "SWDIO/TMS_2")
-				(pintype "bidirectional")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
 			)
 			(node
 				(ref "U200")
@@ -19010,24 +19564,7 @@
 			)
 		)
 		(net
-			(code "43")
-			(name "/MCU STM32F407VET6/SWO")
-			(class "Default")
-			(node
-				(ref "J201")
-				(pin "6")
-				(pinfunction "SWO/TDO_6")
-				(pintype "input")
-			)
-			(node
-				(ref "U200")
-				(pin "89")
-				(pinfunction "PB3_89")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "44")
+			(code "54")
 			(name "/MCU STM32F407VET6/VCAP1")
 			(class "Default")
 			(node
@@ -19043,7 +19580,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "55")
 			(name "/MCU STM32F407VET6/VCAP2")
 			(class "Default")
 			(node
@@ -19059,7 +19596,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "56")
 			(name "/MCU STM32F407VET6/VREF_3V0")
 			(class "Default")
 			(node
@@ -19086,16 +19623,16 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "57")
 			(name "/Nguon 24VDC/+5V_BUCK")
 			(class "Power")
 			(node
-				(ref "C108")
+				(ref "C107")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "C109")
+				(ref "C108")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -19106,43 +19643,22 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L102")
+				(ref "L101")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "U101")
-				(pin "3")
-				(pinfunction "FB_3")
+				(pin "4")
+				(pinfunction "FB_4")
 				(pintype "input")
 			)
 		)
 		(net
-			(code "48")
-			(name "/Nguon 24VDC/BUCK_CB")
-			(class "Default")
-			(node
-				(ref "C107")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U101")
-				(pin "1")
-				(pinfunction "CB_1")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "49")
+			(code "58")
 			(name "/Nguon 24VDC/BUCK_SW")
 			(class "Power")
-			(node
-				(ref "C107")
-				(pin "2")
-				(pintype "passive")
-			)
 			(node
 				(ref "D104")
 				(pin "1")
@@ -19150,43 +19666,20 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L102")
+				(ref "L101")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
 				(ref "U101")
-				(pin "6")
-				(pinfunction "SW_6")
+				(pin "2")
+				(pinfunction "OUT_2")
 				(pintype "output")
 			)
 		)
 		(net
-			(code "50")
-			(name "/Nguon 24VDC/GND_IN")
-			(class "Power")
-			(node
-				(ref "D102")
-				(pin "1")
-				(pinfunction "A1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J101")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L101")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "51")
+			(code "59")
 			(name "/Nguon 24VDC/LED33_A")
 			(class "Default")
 			(node
@@ -19202,7 +19695,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "60")
 			(name "/Nguon 24VDC/PWR_LED_A")
 			(class "Default")
 			(node
@@ -19218,8 +19711,30 @@
 			)
 		)
 		(net
-			(code "53")
-			(name "/Nguon 24VDC/VIN_CM")
+			(code "61")
+			(name "/Nguon 24VDC/VIN_F")
+			(class "Power")
+			(node
+				(ref "D101")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D102")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F101")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "62")
+			(name "/Nguon 24VDC/VIN_P")
 			(class "Power")
 			(node
 				(ref "C101")
@@ -19232,58 +19747,19 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "FB101")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "L101")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "54")
-			(name "/Nguon 24VDC/VIN_F")
-			(class "Power")
-			(node
-				(ref "D101")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "F101")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "55")
-			(name "/Nguon 24VDC/VIN_P")
-			(class "Power")
-			(node
 				(ref "D101")
 				(pin "1")
 				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "D102")
-				(pin "2")
-				(pinfunction "A2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "L101")
+				(ref "FB101")
 				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "56")
+			(code "63")
 			(name "/Nguon 24VDC/VIN_RAW")
 			(class "Power")
 			(node
@@ -19299,7 +19775,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "64")
 			(name "/USB nap code/BOOT_AUTO")
 			(class "Default")
 			(node
@@ -19316,7 +19792,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "65")
 			(name "/USB nap code/BOOT_J")
 			(class "Default")
 			(node
@@ -19332,7 +19808,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "66")
 			(name "/USB nap code/BOOT_N")
 			(class "Default")
 			(node
@@ -19353,7 +19829,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "67")
 			(name "/USB nap code/CC1")
 			(class "Default")
 			(node
@@ -19369,7 +19845,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "68")
 			(name "/USB nap code/CC2")
 			(class "Default")
 			(node
@@ -19385,7 +19861,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "69")
 			(name "/USB nap code/CH_DTR")
 			(class "Default")
 			(node
@@ -19407,7 +19883,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "70")
 			(name "/USB nap code/CH_RTS")
 			(class "Default")
 			(node
@@ -19429,7 +19905,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "71")
 			(name "/USB nap code/Q1_B")
 			(class "Default")
 			(node
@@ -19445,7 +19921,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "72")
 			(name "/USB nap code/Q2_B")
 			(class "Default")
 			(node
@@ -19461,7 +19937,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "73")
 			(name "/USB nap code/Q3_B")
 			(class "Default")
 			(node
@@ -19477,7 +19953,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "74")
 			(name "/USB nap code/USB_DM")
 			(class "Default")
 			(node
@@ -19512,7 +19988,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "75")
 			(name "/USB nap code/USB_DP")
 			(class "Default")
 			(node
@@ -19547,7 +20023,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "76")
 			(name "/USB nap code/USB_SHIELD")
 			(class "Default")
 			(node
@@ -19568,7 +20044,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "77")
 			(name "/USB nap code/VBUS_C")
 			(class "Power")
 			(node
@@ -19602,7 +20078,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "78")
 			(name "AI1_ADC")
 			(class "Default")
 			(node
@@ -19623,7 +20099,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "79")
 			(name "AI2_ADC")
 			(class "Default")
 			(node
@@ -19644,7 +20120,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "80")
 			(name "AI3_ADC")
 			(class "Default")
 			(node
@@ -19665,7 +20141,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "81")
 			(name "AI4_ADC")
 			(class "Default")
 			(node
@@ -19686,7 +20162,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "82")
 			(name "AI5_ADC")
 			(class "Default")
 			(node
@@ -19707,7 +20183,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "83")
 			(name "AI6_ADC")
 			(class "Default")
 			(node
@@ -19728,7 +20204,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "84")
 			(name "AI7_ADC")
 			(class "Default")
 			(node
@@ -19749,7 +20225,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "85")
 			(name "AI8_ADC")
 			(class "Default")
 			(node
@@ -19770,7 +20246,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "86")
 			(name "AI9_ADC")
 			(class "Default")
 			(node
@@ -19791,7 +20267,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "87")
 			(name "AI10_ADC")
 			(class "Default")
 			(node
@@ -19812,7 +20288,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "88")
 			(name "BOOT0")
 			(class "Default")
 			(node
@@ -19839,7 +20315,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "89")
 			(name "DO1")
 			(class "Default")
 			(node
@@ -19855,7 +20331,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "90")
 			(name "DO2")
 			(class "Default")
 			(node
@@ -19871,7 +20347,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "91")
 			(name "DO3")
 			(class "Default")
 			(node
@@ -19887,7 +20363,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "92")
 			(name "DO4")
 			(class "Default")
 			(node
@@ -19903,7 +20379,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "93")
 			(name "DO5")
 			(class "Default")
 			(node
@@ -19919,7 +20395,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "94")
 			(name "DO6")
 			(class "Default")
 			(node
@@ -19935,7 +20411,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "95")
 			(name "DO7")
 			(class "Default")
 			(node
@@ -19951,7 +20427,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "96")
 			(name "DO8")
 			(class "Default")
 			(node
@@ -19967,7 +20443,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "97")
 			(name "DO9")
 			(class "Default")
 			(node
@@ -19983,7 +20459,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "98")
 			(name "DO10")
 			(class "Default")
 			(node
@@ -19999,7 +20475,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "99")
 			(name "DO11")
 			(class "Default")
 			(node
@@ -20015,7 +20491,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "100")
 			(name "DO12")
 			(class "Default")
 			(node
@@ -20031,7 +20507,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "101")
 			(name "DO13")
 			(class "Default")
 			(node
@@ -20047,7 +20523,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "102")
 			(name "DO14")
 			(class "Default")
 			(node
@@ -20063,7 +20539,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "103")
 			(name "DO15")
 			(class "Default")
 			(node
@@ -20079,7 +20555,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "104")
 			(name "DO16")
 			(class "Default")
 			(node
@@ -20095,7 +20571,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "105")
 			(name "ETH_CS")
 			(class "Default")
 			(node
@@ -20112,7 +20588,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "106")
 			(name "ETH_INT")
 			(class "Default")
 			(node
@@ -20134,7 +20610,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "107")
 			(name "ETH_MISO")
 			(class "Default")
 			(node
@@ -20151,7 +20627,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "108")
 			(name "ETH_MOSI")
 			(class "Default")
 			(node
@@ -20168,7 +20644,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "109")
 			(name "ETH_RST")
 			(class "Default")
 			(node
@@ -20190,7 +20666,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "110")
 			(name "ETH_SCK")
 			(class "Default")
 			(node
@@ -20207,7 +20683,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "111")
 			(name "GND")
 			(class "Supply")
 			(node
@@ -20241,6 +20717,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C108")
 				(pin "2")
 				(pintype "passive")
@@ -20267,11 +20748,6 @@
 			)
 			(node
 				(ref "C113")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C114")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -20436,6 +20912,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D102")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "D103")
 				(pin "1")
 				(pinfunction "K_1")
@@ -20526,21 +21008,15 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J201")
-				(pin "3")
-				(pinfunction "GND_3")
-				(pintype "power_in")
-			)
-			(node
-				(ref "J201")
-				(pin "5")
-				(pinfunction "GND_5")
+				(ref "J101")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "J201")
-				(pin "9")
-				(pinfunction "GNDDetect_9")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -20601,12 +21077,6 @@
 				(ref "J703")
 				(pin "6")
 				(pinfunction "Pin_6_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "L101")
-				(pin "4")
-				(pinfunction "4_4")
 				(pintype "passive")
 			)
 			(node
@@ -20692,9 +21162,15 @@
 			)
 			(node
 				(ref "U101")
-				(pin "2")
-				(pinfunction "GND_2")
+				(pin "3")
+				(pinfunction "GND_3")
 				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "5")
+				(pinfunction "~{ON}/OFF_5")
+				(pintype "input")
 			)
 			(node
 				(ref "U102")
@@ -20844,7 +21320,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "112")
 			(name "NRST")
 			(class "Default")
 			(node
@@ -20854,9 +21330,9 @@
 			)
 			(node
 				(ref "J201")
-				(pin "10")
-				(pinfunction "~{RESET}_10")
-				(pintype "open_collector")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
 			)
 			(node
 				(ref "Q301")
@@ -20878,7 +21354,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "113")
 			(name "Net-(D502-A)")
 			(class "Default")
 			(node
@@ -20894,7 +21370,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "114")
 			(name "Net-(D504-A)")
 			(class "Default")
 			(node
@@ -20910,7 +21386,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "115")
 			(name "Net-(D506-A)")
 			(class "Default")
 			(node
@@ -20926,7 +21402,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "116")
 			(name "Net-(D508-A)")
 			(class "Default")
 			(node
@@ -20942,7 +21418,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "117")
 			(name "Net-(D510-A)")
 			(class "Default")
 			(node
@@ -20958,7 +21434,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "118")
 			(name "Net-(D512-A)")
 			(class "Default")
 			(node
@@ -20974,7 +21450,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "119")
 			(name "Net-(D514-A)")
 			(class "Default")
 			(node
@@ -20990,7 +21466,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "120")
 			(name "Net-(D516-A)")
 			(class "Default")
 			(node
@@ -21006,7 +21482,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "121")
 			(name "Net-(D518-A)")
 			(class "Default")
 			(node
@@ -21022,7 +21498,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "122")
 			(name "Net-(D520-A)")
 			(class "Default")
 			(node
@@ -21038,7 +21514,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "123")
 			(name "Net-(D522-A)")
 			(class "Default")
 			(node
@@ -21054,7 +21530,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "124")
 			(name "Net-(D524-A)")
 			(class "Default")
 			(node
@@ -21070,7 +21546,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "125")
 			(name "Net-(D526-A)")
 			(class "Default")
 			(node
@@ -21086,7 +21562,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "126")
 			(name "Net-(D528-A)")
 			(class "Default")
 			(node
@@ -21102,7 +21578,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "127")
 			(name "Net-(D530-A)")
 			(class "Default")
 			(node
@@ -21118,7 +21594,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "128")
 			(name "Net-(D532-A)")
 			(class "Default")
 			(node
@@ -21134,7 +21610,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "129")
 			(name "Net-(Q501-G)")
 			(class "Default")
 			(node
@@ -21155,7 +21631,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "130")
 			(name "Net-(Q502-G)")
 			(class "Default")
 			(node
@@ -21176,7 +21652,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "131")
 			(name "Net-(Q503-G)")
 			(class "Default")
 			(node
@@ -21197,7 +21673,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "132")
 			(name "Net-(Q504-G)")
 			(class "Default")
 			(node
@@ -21218,7 +21694,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "133")
 			(name "Net-(Q505-G)")
 			(class "Default")
 			(node
@@ -21239,7 +21715,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "134")
 			(name "Net-(Q506-G)")
 			(class "Default")
 			(node
@@ -21260,7 +21736,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "135")
 			(name "Net-(Q507-G)")
 			(class "Default")
 			(node
@@ -21281,7 +21757,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "136")
 			(name "Net-(Q508-G)")
 			(class "Default")
 			(node
@@ -21302,7 +21778,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "137")
 			(name "Net-(Q509-G)")
 			(class "Default")
 			(node
@@ -21323,7 +21799,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "138")
 			(name "Net-(Q510-G)")
 			(class "Default")
 			(node
@@ -21344,7 +21820,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "139")
 			(name "Net-(Q511-G)")
 			(class "Default")
 			(node
@@ -21365,7 +21841,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "140")
 			(name "Net-(Q512-G)")
 			(class "Default")
 			(node
@@ -21386,7 +21862,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "141")
 			(name "Net-(Q513-G)")
 			(class "Default")
 			(node
@@ -21407,7 +21883,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "142")
 			(name "Net-(Q514-G)")
 			(class "Default")
 			(node
@@ -21428,7 +21904,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "143")
 			(name "Net-(Q515-G)")
 			(class "Default")
 			(node
@@ -21449,7 +21925,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "144")
 			(name "Net-(Q516-G)")
 			(class "Default")
 			(node
@@ -21470,7 +21946,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "145")
 			(name "Net-(R501-Pad2)")
 			(class "Default")
 			(node
@@ -21485,7 +21961,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "146")
 			(name "Net-(R502-Pad2)")
 			(class "Default")
 			(node
@@ -21500,7 +21976,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "147")
 			(name "Net-(R505-Pad2)")
 			(class "Default")
 			(node
@@ -21515,7 +21991,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "148")
 			(name "Net-(R506-Pad2)")
 			(class "Default")
 			(node
@@ -21530,7 +22006,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "149")
 			(name "Net-(R509-Pad2)")
 			(class "Default")
 			(node
@@ -21545,7 +22021,7 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "150")
 			(name "Net-(R510-Pad2)")
 			(class "Default")
 			(node
@@ -21560,7 +22036,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "151")
 			(name "Net-(R513-Pad2)")
 			(class "Default")
 			(node
@@ -21575,7 +22051,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "152")
 			(name "Net-(R514-Pad2)")
 			(class "Default")
 			(node
@@ -21590,7 +22066,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "153")
 			(name "Net-(R517-Pad2)")
 			(class "Default")
 			(node
@@ -21605,7 +22081,7 @@
 			)
 		)
 		(net
-			(code "147")
+			(code "154")
 			(name "Net-(R518-Pad2)")
 			(class "Default")
 			(node
@@ -21620,7 +22096,7 @@
 			)
 		)
 		(net
-			(code "148")
+			(code "155")
 			(name "Net-(R521-Pad2)")
 			(class "Default")
 			(node
@@ -21635,7 +22111,7 @@
 			)
 		)
 		(net
-			(code "149")
+			(code "156")
 			(name "Net-(R522-Pad2)")
 			(class "Default")
 			(node
@@ -21650,7 +22126,7 @@
 			)
 		)
 		(net
-			(code "150")
+			(code "157")
 			(name "Net-(R525-Pad2)")
 			(class "Default")
 			(node
@@ -21665,7 +22141,7 @@
 			)
 		)
 		(net
-			(code "151")
+			(code "158")
 			(name "Net-(R526-Pad2)")
 			(class "Default")
 			(node
@@ -21680,7 +22156,7 @@
 			)
 		)
 		(net
-			(code "152")
+			(code "159")
 			(name "Net-(R529-Pad2)")
 			(class "Default")
 			(node
@@ -21695,7 +22171,7 @@
 			)
 		)
 		(net
-			(code "153")
+			(code "160")
 			(name "Net-(R530-Pad2)")
 			(class "Default")
 			(node
@@ -21710,7 +22186,7 @@
 			)
 		)
 		(net
-			(code "154")
+			(code "161")
 			(name "Net-(R533-Pad2)")
 			(class "Default")
 			(node
@@ -21725,7 +22201,7 @@
 			)
 		)
 		(net
-			(code "155")
+			(code "162")
 			(name "Net-(R534-Pad2)")
 			(class "Default")
 			(node
@@ -21740,7 +22216,7 @@
 			)
 		)
 		(net
-			(code "156")
+			(code "163")
 			(name "Net-(R537-Pad2)")
 			(class "Default")
 			(node
@@ -21755,7 +22231,7 @@
 			)
 		)
 		(net
-			(code "157")
+			(code "164")
 			(name "Net-(R538-Pad2)")
 			(class "Default")
 			(node
@@ -21770,7 +22246,7 @@
 			)
 		)
 		(net
-			(code "158")
+			(code "165")
 			(name "Net-(R541-Pad2)")
 			(class "Default")
 			(node
@@ -21785,7 +22261,7 @@
 			)
 		)
 		(net
-			(code "159")
+			(code "166")
 			(name "Net-(R542-Pad2)")
 			(class "Default")
 			(node
@@ -21800,7 +22276,7 @@
 			)
 		)
 		(net
-			(code "160")
+			(code "167")
 			(name "Net-(R545-Pad2)")
 			(class "Default")
 			(node
@@ -21815,7 +22291,7 @@
 			)
 		)
 		(net
-			(code "161")
+			(code "168")
 			(name "Net-(R546-Pad2)")
 			(class "Default")
 			(node
@@ -21830,7 +22306,7 @@
 			)
 		)
 		(net
-			(code "162")
+			(code "169")
 			(name "Net-(R549-Pad2)")
 			(class "Default")
 			(node
@@ -21845,7 +22321,7 @@
 			)
 		)
 		(net
-			(code "163")
+			(code "170")
 			(name "Net-(R550-Pad2)")
 			(class "Default")
 			(node
@@ -21860,7 +22336,7 @@
 			)
 		)
 		(net
-			(code "164")
+			(code "171")
 			(name "Net-(R553-Pad2)")
 			(class "Default")
 			(node
@@ -21875,7 +22351,7 @@
 			)
 		)
 		(net
-			(code "165")
+			(code "172")
 			(name "Net-(R554-Pad2)")
 			(class "Default")
 			(node
@@ -21890,7 +22366,7 @@
 			)
 		)
 		(net
-			(code "166")
+			(code "173")
 			(name "Net-(R557-Pad2)")
 			(class "Default")
 			(node
@@ -21905,7 +22381,7 @@
 			)
 		)
 		(net
-			(code "167")
+			(code "174")
 			(name "Net-(R558-Pad2)")
 			(class "Default")
 			(node
@@ -21920,7 +22396,7 @@
 			)
 		)
 		(net
-			(code "168")
+			(code "175")
 			(name "Net-(R561-Pad2)")
 			(class "Default")
 			(node
@@ -21935,7 +22411,7 @@
 			)
 		)
 		(net
-			(code "169")
+			(code "176")
 			(name "Net-(R562-Pad2)")
 			(class "Default")
 			(node
@@ -21950,7 +22426,7 @@
 			)
 		)
 		(net
-			(code "170")
+			(code "177")
 			(name "UART1_RX")
 			(class "Default")
 			(node
@@ -21967,7 +22443,7 @@
 			)
 		)
 		(net
-			(code "171")
+			(code "178")
 			(name "UART1_TX")
 			(class "Default")
 			(node
@@ -21984,7 +22460,7 @@
 			)
 		)
 		(net
-			(code "172")
+			(code "179")
 			(name "VBUS")
 			(class "Power")
 			(node
@@ -22011,29 +22487,7 @@
 			)
 		)
 		(net
-			(code "173")
-			(name "unconnected-(J201-KEY-Pad7)")
-			(class "Default")
-			(node
-				(ref "J201")
-				(pin "7")
-				(pinfunction "KEY_7")
-				(pintype "no_connect")
-			)
-		)
-		(net
-			(code "174")
-			(name "unconnected-(J201-NC{slash}TDI-Pad8)")
-			(class "Default")
-			(node
-				(ref "J201")
-				(pin "8")
-				(pinfunction "NC/TDI_8")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "175")
+			(code "180")
 			(name "unconnected-(J301-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -22044,7 +22498,7 @@
 			)
 		)
 		(net
-			(code "176")
+			(code "181")
 			(name "unconnected-(J301-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -22055,7 +22509,7 @@
 			)
 		)
 		(net
-			(code "177")
+			(code "182")
 			(name "unconnected-(J401-NC-Pad10)")
 			(class "Default")
 			(node
@@ -22066,7 +22520,7 @@
 			)
 		)
 		(net
-			(code "178")
+			(code "183")
 			(name "unconnected-(U200-PA4-Pad29)")
 			(class "Default")
 			(node
@@ -22077,7 +22531,7 @@
 			)
 		)
 		(net
-			(code "179")
+			(code "184")
 			(name "unconnected-(U200-PA5-Pad30)")
 			(class "Default")
 			(node
@@ -22088,7 +22542,7 @@
 			)
 		)
 		(net
-			(code "180")
+			(code "185")
 			(name "unconnected-(U200-PA6-Pad31)")
 			(class "Default")
 			(node
@@ -22099,7 +22553,7 @@
 			)
 		)
 		(net
-			(code "181")
+			(code "186")
 			(name "unconnected-(U200-PA7-Pad32)")
 			(class "Default")
 			(node
@@ -22110,7 +22564,7 @@
 			)
 		)
 		(net
-			(code "182")
+			(code "187")
 			(name "unconnected-(U200-PA8-Pad67)")
 			(class "Default")
 			(node
@@ -22121,7 +22575,7 @@
 			)
 		)
 		(net
-			(code "183")
+			(code "188")
 			(name "unconnected-(U200-PA11-Pad70)")
 			(class "Default")
 			(node
@@ -22132,7 +22586,7 @@
 			)
 		)
 		(net
-			(code "184")
+			(code "189")
 			(name "unconnected-(U200-PA12-Pad71)")
 			(class "Default")
 			(node
@@ -22143,7 +22597,7 @@
 			)
 		)
 		(net
-			(code "185")
+			(code "190")
 			(name "unconnected-(U200-PA15-Pad77)")
 			(class "Default")
 			(node
@@ -22154,7 +22608,7 @@
 			)
 		)
 		(net
-			(code "186")
+			(code "191")
 			(name "unconnected-(U200-PB0-Pad35)")
 			(class "Default")
 			(node
@@ -22165,7 +22619,7 @@
 			)
 		)
 		(net
-			(code "187")
+			(code "192")
 			(name "unconnected-(U200-PB1-Pad36)")
 			(class "Default")
 			(node
@@ -22176,7 +22630,18 @@
 			)
 		)
 		(net
-			(code "188")
+			(code "193")
+			(name "unconnected-(U200-PB3-Pad89)")
+			(class "Default")
+			(node
+				(ref "U200")
+				(pin "89")
+				(pinfunction "PB3_89")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "194")
 			(name "unconnected-(U200-PB10-Pad47)")
 			(class "Default")
 			(node
@@ -22187,7 +22652,7 @@
 			)
 		)
 		(net
-			(code "189")
+			(code "195")
 			(name "unconnected-(U200-PB11-Pad48)")
 			(class "Default")
 			(node
@@ -22198,7 +22663,7 @@
 			)
 		)
 		(net
-			(code "190")
+			(code "196")
 			(name "unconnected-(U200-PC6-Pad63)")
 			(class "Default")
 			(node
@@ -22209,7 +22674,7 @@
 			)
 		)
 		(net
-			(code "191")
+			(code "197")
 			(name "unconnected-(U200-PC7-Pad64)")
 			(class "Default")
 			(node
@@ -22220,7 +22685,7 @@
 			)
 		)
 		(net
-			(code "192")
+			(code "198")
 			(name "unconnected-(U200-PC8-Pad65)")
 			(class "Default")
 			(node
@@ -22231,7 +22696,7 @@
 			)
 		)
 		(net
-			(code "193")
+			(code "199")
 			(name "unconnected-(U200-PC9-Pad66)")
 			(class "Default")
 			(node
@@ -22242,7 +22707,7 @@
 			)
 		)
 		(net
-			(code "194")
+			(code "200")
 			(name "unconnected-(U200-PC10-Pad78)")
 			(class "Default")
 			(node
@@ -22253,7 +22718,7 @@
 			)
 		)
 		(net
-			(code "195")
+			(code "201")
 			(name "unconnected-(U200-PC11-Pad79)")
 			(class "Default")
 			(node
@@ -22264,7 +22729,7 @@
 			)
 		)
 		(net
-			(code "196")
+			(code "202")
 			(name "unconnected-(U200-PC12-Pad80)")
 			(class "Default")
 			(node
@@ -22275,7 +22740,7 @@
 			)
 		)
 		(net
-			(code "197")
+			(code "203")
 			(name "unconnected-(U200-PC13-Pad7)")
 			(class "Default")
 			(node
@@ -22286,7 +22751,7 @@
 			)
 		)
 		(net
-			(code "198")
+			(code "204")
 			(name "unconnected-(U200-PC14-Pad8)")
 			(class "Default")
 			(node
@@ -22297,7 +22762,7 @@
 			)
 		)
 		(net
-			(code "199")
+			(code "205")
 			(name "unconnected-(U200-PC15-Pad9)")
 			(class "Default")
 			(node
@@ -22308,7 +22773,7 @@
 			)
 		)
 		(net
-			(code "200")
+			(code "206")
 			(name "unconnected-(U200-PD10-Pad57)")
 			(class "Default")
 			(node
@@ -22319,7 +22784,7 @@
 			)
 		)
 		(net
-			(code "201")
+			(code "207")
 			(name "unconnected-(U200-PD11-Pad58)")
 			(class "Default")
 			(node
@@ -22330,7 +22795,7 @@
 			)
 		)
 		(net
-			(code "202")
+			(code "208")
 			(name "unconnected-(U200-PD14-Pad61)")
 			(class "Default")
 			(node
@@ -22341,7 +22806,7 @@
 			)
 		)
 		(net
-			(code "203")
+			(code "209")
 			(name "unconnected-(U200-PD15-Pad62)")
 			(class "Default")
 			(node
@@ -22352,7 +22817,7 @@
 			)
 		)
 		(net
-			(code "204")
+			(code "210")
 			(name "unconnected-(U200-PE2-Pad1)")
 			(class "Default")
 			(node
@@ -22363,7 +22828,7 @@
 			)
 		)
 		(net
-			(code "205")
+			(code "211")
 			(name "unconnected-(U200-PE3-Pad2)")
 			(class "Default")
 			(node
@@ -22374,7 +22839,7 @@
 			)
 		)
 		(net
-			(code "206")
+			(code "212")
 			(name "unconnected-(U200-PE4-Pad3)")
 			(class "Default")
 			(node
@@ -22385,7 +22850,7 @@
 			)
 		)
 		(net
-			(code "207")
+			(code "213")
 			(name "unconnected-(U200-PE5-Pad4)")
 			(class "Default")
 			(node
@@ -22396,7 +22861,7 @@
 			)
 		)
 		(net
-			(code "208")
+			(code "214")
 			(name "unconnected-(U200-PE6-Pad5)")
 			(class "Default")
 			(node
@@ -22407,7 +22872,7 @@
 			)
 		)
 		(net
-			(code "209")
+			(code "215")
 			(name "unconnected-(U200-PE7-Pad38)")
 			(class "Default")
 			(node
@@ -22418,7 +22883,7 @@
 			)
 		)
 		(net
-			(code "210")
+			(code "216")
 			(name "unconnected-(U200-PE8-Pad39)")
 			(class "Default")
 			(node
@@ -22429,7 +22894,7 @@
 			)
 		)
 		(net
-			(code "211")
+			(code "217")
 			(name "unconnected-(U200-PE9-Pad40)")
 			(class "Default")
 			(node
@@ -22440,7 +22905,7 @@
 			)
 		)
 		(net
-			(code "212")
+			(code "218")
 			(name "unconnected-(U200-PE10-Pad41)")
 			(class "Default")
 			(node
@@ -22451,7 +22916,7 @@
 			)
 		)
 		(net
-			(code "213")
+			(code "219")
 			(name "unconnected-(U200-PE11-Pad42)")
 			(class "Default")
 			(node
@@ -22462,7 +22927,7 @@
 			)
 		)
 		(net
-			(code "214")
+			(code "220")
 			(name "unconnected-(U200-PE12-Pad43)")
 			(class "Default")
 			(node
@@ -22473,7 +22938,7 @@
 			)
 		)
 		(net
-			(code "215")
+			(code "221")
 			(name "unconnected-(U200-PE13-Pad44)")
 			(class "Default")
 			(node
@@ -22484,7 +22949,7 @@
 			)
 		)
 		(net
-			(code "216")
+			(code "222")
 			(name "unconnected-(U200-PE14-Pad45)")
 			(class "Default")
 			(node
@@ -22495,7 +22960,7 @@
 			)
 		)
 		(net
-			(code "217")
+			(code "223")
 			(name "unconnected-(U200-PE15-Pad46)")
 			(class "Default")
 			(node
@@ -22506,7 +22971,7 @@
 			)
 		)
 		(net
-			(code "218")
+			(code "224")
 			(name "unconnected-(U302-NC-Pad7)")
 			(class "Default")
 			(node
@@ -22517,7 +22982,7 @@
 			)
 		)
 		(net
-			(code "219")
+			(code "225")
 			(name "unconnected-(U302-NC-Pad8)")
 			(class "Default")
 			(node
@@ -22528,7 +22993,7 @@
 			)
 		)
 		(net
-			(code "220")
+			(code "226")
 			(name "unconnected-(U302-R232-Pad15)")
 			(class "Default")
 			(node
@@ -22539,7 +23004,7 @@
 			)
 		)
 		(net
-			(code "221")
+			(code "227")
 			(name "unconnected-(U302-~{CTS}-Pad9)")
 			(class "Default")
 			(node
@@ -22550,7 +23015,7 @@
 			)
 		)
 		(net
-			(code "222")
+			(code "228")
 			(name "unconnected-(U302-~{DCD}-Pad12)")
 			(class "Default")
 			(node
@@ -22561,7 +23026,7 @@
 			)
 		)
 		(net
-			(code "223")
+			(code "229")
 			(name "unconnected-(U302-~{DSR}-Pad10)")
 			(class "Default")
 			(node
@@ -22572,7 +23037,7 @@
 			)
 		)
 		(net
-			(code "224")
+			(code "230")
 			(name "unconnected-(U302-~{RI}-Pad11)")
 			(class "Default")
 			(node
